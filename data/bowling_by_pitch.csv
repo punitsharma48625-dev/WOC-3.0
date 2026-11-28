@@ -233,7 +233,7 @@ ODI,Alana King,A King,Australia Women,auto,12,12,522,87.0,433,26,4.98,16.65,20.0
 ODI,Alana King,A King,DummyT20,auto,35,35,1939,323.17,1836,70,5.68,26.23,27.7,Australia,Female,Active
 ODI,Alana King,A King,DummyT20,turner,70,70,3636,606.0,3529,110,5.82,32.08,33.05,Australia,Female,Active
 ODI,Alana King,A King,Dummystrikeodi,auto,24,24,1137,189.5,1176,35,6.21,33.6,32.49,Australia,Female,Active
-ODI,Alana King,A King,Phantom Strikers,auto,264,264,11016,1836.0,11019,394,6.0,27.97,27.96,Australia,Female,Active
+ODI,Alana King,A King,Phantom Strikers,auto,279,279,11641,1940.17,11732,422,6.05,27.8,27.59,Australia,Female,Active
 ODI,Alana King,A King,Phantom Strikers,balanced,21,21,942,157.0,889,31,5.66,28.68,30.39,Australia,Female,Active
 ODI,Alana King,A King,Phantom Strikers,flat,15,15,566,94.33,601,28,6.37,21.46,20.21,Australia,Female,Active
 ODI,Alana King,A King,Phantom Strikers,slow,4,4,174,29.0,145,8,5.0,18.13,21.75,Australia,Female,Active
@@ -324,7 +324,7 @@ ODI,Annabel Sutherland,A Sutherland,Player coverage B · ODI,auto,50,50,2751,458
 ODI,Aphisara Suwanchonrathi,A Suwanchonrathi,Player coverage A · ODI,auto,36,36,1300,216.67,1196,46,5.52,26.0,28.26,Thailand,Female,Active
 ODI,Aphisara Suwanchonrathi,A Suwanchonrathi,Player coverage B · ODI,auto,34,34,1012,168.67,998,39,5.92,25.59,25.95,Thailand,Female,Active
 ODI,Andrew Symonds,A Symonds,IH-ODI-1,auto,29,29,922,153.67,961,11,6.25,87.36,83.82,Australia,Male,Retired
-ODI,Andrew Symonds,A Symonds,Inferno Hawks,auto,9,9,198,33.0,233,3,7.06,77.67,66.0,Australia,Male,Retired
+ODI,Andrew Symonds,A Symonds,Inferno Hawks,auto,11,11,234,39.0,275,3,7.05,91.67,78.0,Australia,Male,Retired
 ODI,Andrew Symonds,A Symonds,Player coverage A · ODI,auto,63,63,3612,602.0,3176,71,5.28,44.73,50.87,Australia,Male,Retired
 ODI,Andrew Symonds,A Symonds,Player coverage B · ODI,auto,37,37,2106,351.0,1787,45,5.09,39.71,46.8,Australia,Male,Retired
 ODI,Alice Tector,A Tector,Player coverage A · ODI,auto,51,51,2602,433.67,2495,54,5.75,46.2,48.19,Ireland,Female,Active
@@ -414,7 +414,7 @@ ODI,Adrian Mascarenhas,AD Mascarenhas,Player coverage B · ODI,auto,49,49,2745,4
 ODI,Angelo Mathews,AD Mathews,Colts Cricket Club,auto,66,66,1685,280.83,1312,57,4.67,23.02,29.56,Sri Lanka,Male,Active
 ODI,Angelo Mathews,AD Mathews,Player coverage A · ODI,auto,20,20,1069,178.17,912,24,5.12,38.0,44.54,Sri Lanka,Male,Active
 ODI,Angelo Mathews,AD Mathews,Player coverage B · ODI,auto,12,12,676,112.67,507,19,4.5,26.68,35.58,Sri Lanka,Male,Active
-ODI,Andre Russell,AD Russell,Adolf CC,auto,74,74,2166,361.0,2230,62,6.18,35.97,34.94,West Indies,Male,Active
+ODI,Andre Russell,AD Russell,Adolf CC,auto,91,91,2760,460.0,2849,83,6.19,34.33,33.25,West Indies,Male,Active
 ODI,Andre Russell,AD Russell,Player coverage A · ODI,auto,50,50,2801,466.83,2523,74,5.4,34.09,37.85,West Indies,Male,Active
 ODI,Andre Russell,AD Russell,Player coverage B · ODI,auto,50,50,2740,456.67,2553,69,5.59,37.0,39.71,West Indies,Male,Active
 ODI,Andre Russell,AD Russell,adolf,auto,7,7,369,61.5,442,7,7.19,63.14,52.71,West Indies,Male,Active
@@ -560,7 +560,7 @@ ODI,Ashmead Nedd,AR Nedd,Player coverage A · ODI,auto,50,50,2998,499.67,2460,72
 ODI,Ashmead Nedd,AR Nedd,Player coverage B · ODI,auto,50,50,2986,497.67,2676,64,5.38,41.81,46.66,West Indies,Male,Active
 ODI,Ashley Nurse,AR Nurse,Player coverage A · ODI,auto,45,45,2582,430.33,2275,58,5.29,39.22,44.52,West Indies,Male,Retired
 ODI,Ashley Nurse,AR Nurse,Player coverage B · ODI,auto,53,53,3003,500.5,2569,87,5.13,29.53,34.52,West Indies,Male,Retired
-ODI,Axar Patel,AR Patel,Celestial Dragons,auto,354,354,14509,2418.17,13286,324,5.49,41.01,44.78,India,Male,Active
+ODI,Axar Patel,AR Patel,Celestial Dragons,auto,372,372,15169,2528.17,13894,348,5.5,39.93,43.59,India,Male,Active
 ODI,Axar Patel,AR Patel,Celestial Dragons,flat,15,15,644,107.33,631,11,5.88,57.36,58.55,India,Male,Active
 ODI,Axar Patel,AR Patel,Celestial Dragons,slow,4,4,156,26.0,112,5,4.31,22.4,31.2,India,Male,Active
 ODI,Axar Patel,AR Patel,Player coverage A · ODI,auto,45,45,2700,450.0,1899,58,4.22,32.74,46.55,India,Male,Active
@@ -1021,7 +1021,7 @@ ODI,Benjamin Stokes,BA Stokes,PWO,auto,1062,1062,38555,6425.83,42870,855,6.67,50
 ODI,Benjamin Stokes,BA Stokes,PWO,turner,29,29,901,150.17,868,19,5.78,45.68,47.42,England,Male,Active
 ODI,Benjamin Stokes,BA Stokes,PWT20,auto,49,49,2103,350.5,2424,49,6.92,49.47,42.92,England,Male,Active
 ODI,Benjamin Stokes,BA Stokes,PWT20,turner,7,7,378,63.0,439,9,6.97,48.78,42.0,England,Male,Active
-ODI,Benjamin Stokes,BA Stokes,Phantom Wolves,auto,212,212,5810,968.33,7244,174,7.48,41.63,33.39,England,Male,Active
+ODI,Benjamin Stokes,BA Stokes,Phantom Wolves,auto,227,227,6101,1016.83,7640,189,7.51,40.42,32.28,England,Male,Active
 ODI,Benjamin Stokes,BA Stokes,Player coverage A · ODI,auto,14,14,725,120.83,690,14,5.71,49.29,51.79,England,Male,Active
 ODI,Benjamin Stokes,BA Stokes,Player coverage B · ODI,auto,3,3,168,28.0,175,1,6.25,175.0,168.0,England,Male,Active
 ODI,Benjamin Stokes,BA Stokes,flappyodi,auto,150,150,5857,976.17,6481,120,6.64,54.01,48.81,England,Male,Active
@@ -1159,7 +1159,7 @@ ODI,Dasanayaka Kumari,BMSM Kumari,Player coverage A · ODI,auto,55,55,3185,530.8
 ODI,Dasanayaka Kumari,BMSM Kumari,Player coverage B · ODI,auto,45,45,2603,433.83,1940,52,4.47,37.31,50.06,Sri Lanka,Female,Active
 ODI,BNJ Lockrose,BNJ Lockrose,Player coverage A · ODI,auto,44,44,2323,387.17,2050,47,5.29,43.62,49.43,New Zealand,Male,Active
 ODI,BNJ Lockrose,BNJ Lockrose,Player coverage B · ODI,auto,55,55,2928,488.0,2694,56,5.52,48.11,52.29,New Zealand,Male,Active
-ODI,BO Coad,BO Coad,Celestial Dragons,auto,196,196,9924,1654.0,9055,237,5.47,38.21,41.87,England,Male,Active
+ODI,BO Coad,BO Coad,Celestial Dragons,auto,214,214,10675,1779.17,9757,255,5.48,38.26,41.86,England,Male,Active
 ODI,BO Coad,BO Coad,Celestial Dragons,flat,15,15,798,133.0,804,17,6.05,47.29,46.94,England,Male,Active
 ODI,BO Coad,BO Coad,Celestial Dragons,slow,4,4,191,31.83,132,8,4.15,16.5,23.88,England,Male,Active
 ODI,BO Coad,BO Coad,Player coverage A · ODI,auto,2,2,120,20.0,84,1,4.2,84.0,120.0,England,Male,Active
@@ -1247,7 +1247,7 @@ ODI,Christabel Chatonzwa,C Chatonzwa,Player coverage A · ODI,auto,51,51,2879,47
 ODI,Christabel Chatonzwa,C Chatonzwa,Player coverage B · ODI,auto,49,49,2765,460.83,2464,77,5.35,32.0,35.91,Zimbabwe,Female,Active
 ODI,Cooper Connolly,C Connolly,Australia,auto,51,51,2097,349.5,2177,43,6.23,50.63,48.77,Australia,Male,Active
 ODI,Cooper Connolly,C Connolly,Australia,flat,1,1,48,8.0,41,2,5.13,20.5,24.0,Australia,Male,Active
-ODI,Cooper Connolly,C Connolly,Inferno Hawks,auto,132,132,3431,571.83,3665,80,6.41,45.81,42.89,Australia,Male,Active
+ODI,Cooper Connolly,C Connolly,Inferno Hawks,auto,146,146,3767,627.83,4039,88,6.43,45.9,42.81,Australia,Male,Active
 ODI,Cooper Connolly,C Connolly,Player coverage A · ODI,auto,13,13,639,106.5,590,15,5.54,39.33,42.6,Australia,Male,Active
 ODI,Cooper Connolly,C Connolly,Player coverage B · ODI,auto,8,8,336,56.0,283,7,5.05,40.43,48.0,Australia,Male,Active
 ODI,Cooper Connolly,C Connolly,Western Australia,auto,78,78,2660,443.33,2606,86,5.88,30.3,30.93,Australia,Male,Active
@@ -1260,7 +1260,7 @@ ODI,Chamath Gomez,C Gomez,Player coverage B · ODI,auto,42,42,2144,357.33,2191,5
 ODI,Cameron Green,C Green,Australia,auto,51,51,1999,333.17,2195,57,6.59,38.51,35.07,Australia,Male,Active
 ODI,Cameron Green,C Green,Australia,flat,1,1,36,6.0,29,1,4.83,29.0,36.0,Australia,Male,Active
 ODI,Cameron Green,C Green,Australia Goat,auto,1,1,36,6.0,19,0,3.17,,,Australia,Male,Active
-ODI,Cameron Green,C Green,Imperial Eagles,auto,67,67,2141,356.83,2605,52,7.3,50.1,41.17,Australia,Male,Active
+ODI,Cameron Green,C Green,Imperial Eagles,auto,86,86,2726,454.33,3352,69,7.38,48.58,39.51,Australia,Male,Active
 ODI,Cameron Green,C Green,Player coverage A · ODI,auto,46,46,2167,361.17,2163,58,5.99,37.29,37.36,Australia,Male,Active
 ODI,Cameron Green,C Green,Player coverage B · ODI,auto,52,52,2505,417.5,2505,53,6.0,47.26,47.26,Australia,Male,Active
 ODI,Cameron Green,C Green,arya1,flat,1,1,30,5.0,48,0,9.6,,,Australia,Male,Active
@@ -1406,7 +1406,7 @@ ODI,Calvin Harrison,CG Harrison,Player coverage B · ODI,auto,47,47,2790,465.0,2
 ODI,Courtney Sippel,CG Sippel,Player coverage A · ODI,auto,47,47,2227,371.17,2105,62,5.67,33.95,35.92,Australia,Male,Active
 ODI,Courtney Sippel,CG Sippel,Player coverage B · ODI,auto,50,50,2358,393.0,2337,63,5.95,37.1,37.43,Australia,Male,Active
 ODI,Christopher Gayle,CH Gayle,Dummystrikeodi,auto,4,4,96,16.0,113,0,7.06,,,West Indies,Male,Retired
-ODI,Christopher Gayle,CH Gayle,Phantom Strikers,auto,380,380,10656,1776.0,8833,177,4.97,49.9,60.2,West Indies,Male,Retired
+ODI,Christopher Gayle,CH Gayle,Phantom Strikers,auto,395,395,11063,1843.83,9239,186,5.01,49.67,59.48,West Indies,Male,Retired
 ODI,Christopher Gayle,CH Gayle,Phantom Strikers,balanced,21,21,606,101.0,498,9,4.93,55.33,67.33,West Indies,Male,Retired
 ODI,Christopher Gayle,CH Gayle,Phantom Strikers,flat,14,14,408,68.0,389,8,5.72,48.63,51.0,West Indies,Male,Retired
 ODI,Christopher Gayle,CH Gayle,Phantom Strikers,slow,4,4,120,20.0,105,1,5.25,105.0,120.0,West Indies,Male,Retired
@@ -1619,7 +1619,7 @@ ODI,Pothotuwa Lakshan,D Lakshan,Player coverage B · ODI,auto,15,15,711,118.5,67
 ODI,Lokumarakkalage Madushanka,D Madushanka,Colts Cricket Club,auto,68,68,2648,441.33,2467,149,5.59,16.56,17.77,Sri Lanka,Male,Active
 ODI,Lokumarakkalage Madushanka,D Madushanka,Player coverage A · ODI,auto,15,15,739,123.17,720,18,5.85,40.0,41.06,Sri Lanka,Male,Active
 ODI,Lokumarakkalage Madushanka,D Madushanka,Player coverage B · ODI,auto,17,17,828,138.0,835,35,6.05,23.86,23.66,Sri Lanka,Male,Active
-ODI,Lokumarakkalage Madushanka,D Madushanka,Vortex CC,auto,16,16,789,131.5,886,29,6.74,30.55,27.21,Sri Lanka,Male,Active
+ODI,Lokumarakkalage Madushanka,D Madushanka,Vortex CC,auto,34,34,1781,296.83,2196,60,7.4,36.6,29.68,Sri Lanka,Male,Active
 ODI,Lokumarakkalage Madushanka,D Madushanka,nurul odi,balanced,36,36,1378,229.67,1655,47,7.21,35.21,29.32,Sri Lanka,Male,Active
 ODI,Lokumarakkalage Madushanka,D Madushanka,vortex odi spin,auto,105,105,5649,941.5,6405,211,6.8,30.36,26.77,Sri Lanka,Male,Active
 ODI,Lokumarakkalage Madushanka,D Madushanka,vortex odi spin,balanced,21,21,1151,191.83,1265,41,6.59,30.85,28.07,Sri Lanka,Male,Active
@@ -1673,7 +1673,7 @@ ODI,David Wiese,D Wiese,Player coverage A · ODI,auto,72,72,4258,709.67,3709,79,
 ODI,David Wiese,D Wiese,Player coverage B · ODI,auto,78,78,4530,755.0,3860,123,5.11,31.38,36.83,Namibia,Male,Active
 ODI,Desi Wulandari,D Wulandari,Player coverage A · ODI,auto,42,42,1260,210.0,1206,46,5.74,26.22,27.39,Indonesia,Female,Active
 ODI,Desi Wulandari,D Wulandari,Player coverage B · ODI,auto,35,35,1235,205.83,1095,54,5.32,20.28,22.87,Indonesia,Female,Active
-ODI,Dane van Niekerk,D van Niekerk,Imperial Eagles,auto,67,67,3082,513.67,3031,83,5.9,36.52,37.13,South Africa,Female,Active
+ODI,Dane van Niekerk,D van Niekerk,Imperial Eagles,auto,86,86,3919,653.17,3878,106,5.94,36.58,36.97,South Africa,Female,Active
 ODI,Dane van Niekerk,D van Niekerk,Player coverage A · ODI,auto,48,48,2677,446.17,1858,60,4.16,30.97,44.62,South Africa,Female,Active
 ODI,Dane van Niekerk,D van Niekerk,Player coverage B · ODI,auto,52,52,2896,482.67,1950,87,4.04,22.41,33.29,South Africa,Female,Active
 ODI,Dane van Niekerk,D van Niekerk,arya2,balanced,1,1,42,7.0,30,0,4.29,,,South Africa,Female,Active
@@ -1694,7 +1694,7 @@ ODI,Dara Paramitha,DAL Paramitha,Player coverage B · ODI,auto,65,65,3828,638.0,
 ODI,Deepti Sharma,DB Sharma,Player coverage A · ODI,auto,54,54,3197,532.83,2240,92,4.2,24.35,34.75,India,Female,Active
 ODI,Deepti Sharma,DB Sharma,Player coverage B · ODI,auto,46,46,2760,460.0,2003,54,4.35,37.09,51.11,India,Female,Active
 ODI,Deepti Sharma,DB Sharma,SC-ODI,auto,22,22,1031,171.83,985,29,5.73,33.97,35.55,India,Female,Active
-ODI,Deepti Sharma,DB Sharma,Super Conquerors,auto,121,121,6423,1070.5,6388,147,5.97,43.46,43.69,India,Female,Active
+ODI,Deepti Sharma,DB Sharma,Super Conquerors,auto,141,141,7459,1243.17,7470,175,6.01,42.69,42.62,India,Female,Active
 ODI,Daren Powell,DBL Powell,Player coverage A · ODI,auto,50,50,2976,496.0,2534,80,5.11,31.68,37.2,West Indies,Male,Retired
 ODI,Daren Powell,DBL Powell,Player coverage B · ODI,auto,50,50,2845,474.17,2548,61,5.37,41.77,46.64,West Indies,Male,Retired
 ODI,David Delany,DC Delany,Leinster Lightning,auto,50,50,1975,329.17,2174,80,6.6,27.18,24.69,Ireland,Male,Active
@@ -1896,7 +1896,7 @@ ODI,Dale Steyn,DW Steyn,Flappy's Taskforce,auto,53,53,2828,471.33,2726,73,5.78,3
 ODI,Dale Steyn,DW Steyn,PWO,auto,681,681,27730,4621.67,27293,693,5.91,39.38,40.01,South Africa,Male,Retired
 ODI,Dale Steyn,DW Steyn,PWO,turner,35,35,1307,217.83,1138,29,5.22,39.24,45.07,South Africa,Male,Retired
 ODI,Dale Steyn,DW Steyn,PWT20,auto,7,7,326,54.33,336,6,6.18,56.0,54.33,South Africa,Male,Retired
-ODI,Dale Steyn,DW Steyn,Phantom Wolves,auto,248,248,10373,1728.83,10012,290,5.79,34.52,35.77,South Africa,Male,Retired
+ODI,Dale Steyn,DW Steyn,Phantom Wolves,auto,268,268,11219,1869.83,10853,311,5.8,34.9,36.07,South Africa,Male,Retired
 ODI,Dale Steyn,DW Steyn,Player coverage A · ODI,auto,7,7,367,61.17,298,6,4.87,49.67,61.17,South Africa,Male,Retired
 ODI,Dale Steyn,DW Steyn,Player coverage B · ODI,auto,6,6,300,50.0,241,11,4.82,21.91,27.27,South Africa,Male,Retired
 ODI,Dale Steyn,DW Steyn,SAGOATS,auto,7,7,270,45.0,270,7,6.0,38.57,38.57,South Africa,Male,Retired
@@ -1990,7 +1990,7 @@ ODI,Erin Osborne,EA Osborne,Player coverage B · ODI,auto,53,53,2813,468.83,2143
 ODI,Ellyse Perry,EA Perry,Australia Women,auto,9,9,174,29.0,158,8,5.45,19.75,21.75,Australia,Female,Active
 ODI,Ellyse Perry,EA Perry,Player coverage A · ODI,auto,45,45,2328,388.0,1892,66,4.88,28.67,35.27,Australia,Female,Active
 ODI,Ellyse Perry,EA Perry,Player coverage B · ODI,auto,44,44,2263,377.17,1732,74,4.59,23.41,30.58,Australia,Female,Active
-ODI,Ellyse Perry,EA Perry,Super Conquerors,auto,119,119,2948,491.33,3161,57,6.43,55.46,51.72,Australia,Female,Active
+ODI,Ellyse Perry,EA Perry,Super Conquerors,auto,139,139,3536,589.33,3926,65,6.66,60.4,54.4,Australia,Female,Active
 ODI,Ellyse Perry,EA Perry,gg3,auto,10,10,282,47.0,348,13,7.4,26.77,21.69,Australia,Female,Active
 ODI,Elizabeth Russell,EA Russell,Player coverage A · ODI,auto,56,56,3106,517.67,2959,75,5.72,39.45,41.41,England,Male,Retired
 ODI,Elizabeth Russell,EA Russell,Player coverage B · ODI,auto,44,44,2347,391.17,2262,45,5.78,50.27,52.16,England,Male,Retired
@@ -2260,7 +2260,7 @@ ODI,Grant Elliott,GD Elliott,Player coverage B · ODI,auto,48,48,2341,390.17,225
 ODI,Glenn McGrath,GD McGrath,AusODI,auto,23,23,1206,201.0,1029,41,5.12,25.1,29.41,Australia,Male,Retired
 ODI,Glenn McGrath,GD McGrath,AusODI,balanced,96,96,5015,835.83,4448,131,5.32,33.95,38.28,Australia,Male,Retired
 ODI,Glenn McGrath,GD McGrath,AusODI,turner,73,73,3857,642.83,3510,89,5.46,39.44,43.34,Australia,Male,Retired
-ODI,Glenn McGrath,GD McGrath,Imperial Eagles,auto,67,67,3227,537.83,3018,92,5.61,32.8,35.08,Australia,Male,Retired
+ODI,Glenn McGrath,GD McGrath,Imperial Eagles,auto,86,86,4043,673.83,3806,110,5.65,34.6,36.75,Australia,Male,Retired
 ODI,Glenn McGrath,GD McGrath,Player coverage A · ODI,auto,42,42,2460,410.0,1768,59,4.31,29.97,41.69,Australia,Male,Retired
 ODI,Glenn McGrath,GD McGrath,Player coverage B · ODI,auto,48,48,2792,465.33,2025,80,4.35,25.31,34.9,Australia,Male,Retired
 ODI,Glenn McGrath,GD McGrath,arya2,balanced,1,1,36,6.0,26,1,4.33,26.0,36.0,Australia,Male,Retired
@@ -2472,7 +2472,7 @@ ODI,Hardik Pandya,HH Pandya,IndiaODI,turner,124,124,6239,1039.83,7120,164,6.85,4
 ODI,Hardik Pandya,HH Pandya,Player coverage A · ODI,auto,38,38,1912,318.67,1651,72,5.18,22.93,26.56,India,Male,Active
 ODI,Hardik Pandya,HH Pandya,Player coverage B · ODI,auto,25,25,1206,201.0,1048,32,5.21,32.75,37.69,India,Male,Active
 ODI,Hardik Pandya,HH Pandya,Testing,auto,210,210,7850,1308.33,8697,249,6.65,34.93,31.53,India,Male,Active
-ODI,Hardik Pandya,HH Pandya,Vortex CC,auto,16,16,803,133.83,911,20,6.81,45.55,40.15,India,Male,Active
+ODI,Hardik Pandya,HH Pandya,Vortex CC,auto,34,34,1813,302.17,2079,42,6.88,49.5,43.17,India,Male,Active
 ODI,Hardik Pandya,HH Pandya,amrit99,auto,1,1,30,5.0,23,3,4.6,7.67,10.0,India,Male,Active
 ODI,Hardik Pandya,HH Pandya,vortex odi spin,auto,21,21,974,162.33,1141,25,7.03,45.64,38.96,India,Male,Active
 ODI,Hardik Pandya,HH Pandya,vortex odi spin,balanced,28,28,1462,243.67,1841,35,7.56,52.6,41.77,India,Male,Active
@@ -2495,7 +2495,7 @@ ODI,Henry Brookes,HJH Brookes,Player coverage B · ODI,auto,7,7,360,60.0,355,10,
 ODI,Hamish Bennett,HK Bennett,Player coverage A · ODI,auto,52,52,3000,500.0,2635,81,5.27,32.53,37.04,New Zealand,Male,Retired
 ODI,Hamish Bennett,HK Bennett,Player coverage B · ODI,auto,48,48,2742,457.0,2286,85,5.0,26.89,32.26,New Zealand,Male,Retired
 ODI,Hayley Matthews,HK Matthews,Dummystrikeodi,auto,24,24,1295,215.83,1253,32,5.81,39.16,40.47,West Indies,Female,Active
-ODI,Hayley Matthews,HK Matthews,Phantom Strikers,auto,417,417,21553,3592.17,20627,659,5.74,31.3,32.71,West Indies,Female,Active
+ODI,Hayley Matthews,HK Matthews,Phantom Strikers,auto,434,434,22411,3735.17,21599,683,5.78,31.62,32.81,West Indies,Female,Active
 ODI,Hayley Matthews,HK Matthews,Phantom Strikers,balanced,21,21,1101,183.5,1031,32,5.62,32.22,34.41,West Indies,Female,Active
 ODI,Hayley Matthews,HK Matthews,Phantom Strikers,flat,15,15,751,125.17,754,25,6.02,30.16,30.04,West Indies,Female,Active
 ODI,Hayley Matthews,HK Matthews,Phantom Strikers,slow,4,4,228,38.0,184,8,4.84,23.0,28.5,West Indies,Female,Active
@@ -2741,7 +2741,7 @@ ODI,Mohammad Khan,Imran Khan (2),Player coverage A · ODI,auto,48,48,2519,419.83
 ODI,Mohammad Khan,Imran Khan (2),Player coverage B · ODI,auto,51,51,2713,452.17,2538,61,5.61,41.61,44.48,Pakistan,Male,Retired
 ODI,Imran Qayyum,Imran Qayyum,Player coverage A · ODI,auto,48,48,2853,475.5,2276,67,4.79,33.97,42.58,England,Male,Retired
 ODI,Imran Qayyum,Imran Qayyum,Player coverage B · ODI,auto,52,52,3008,501.33,2351,58,4.69,40.53,51.86,England,Male,Retired
-ODI,Mohammad Tahir,Imran Tahir,Celestial Dragons,auto,329,329,16564,2760.67,15128,536,5.48,28.22,30.9,South Africa,Male,Active
+ODI,Mohammad Tahir,Imran Tahir,Celestial Dragons,auto,347,347,17349,2891.5,15908,559,5.5,28.46,31.04,South Africa,Male,Active
 ODI,Mohammad Tahir,Imran Tahir,Celestial Dragons,flat,15,15,699,116.5,704,21,6.04,33.52,33.29,South Africa,Male,Active
 ODI,Mohammad Tahir,Imran Tahir,Celestial Dragons,slow,4,4,156,26.0,125,4,4.81,31.25,39.0,South Africa,Male,Active
 ODI,Mohammad Tahir,Imran Tahir,Player coverage A · ODI,auto,46,46,2726,454.33,2087,76,4.59,27.46,35.87,South Africa,Male,Active
@@ -2945,7 +2945,7 @@ ODI,Jack Prestwidge,JA Prestwidge,Player coverage A · ODI,auto,46,46,2585,430.8
 ODI,Jack Prestwidge,JA Prestwidge,Player coverage B · ODI,auto,54,54,2878,479.67,2845,82,5.93,34.7,35.1,Australia,Male,Retired
 ODI,JA Richards,JA Richards,Player coverage A · ODI,auto,54,54,3121,520.17,2661,83,5.12,32.06,37.6,England,Male,Active
 ODI,JA Richards,JA Richards,Player coverage B · ODI,auto,46,46,2597,432.83,2084,47,4.81,44.34,55.26,England,Male,Active
-ODI,Jhye Richardson,JA Richardson,Celestial Dragons,auto,120,120,4670,778.33,5042,152,6.48,33.17,30.72,Australia,Male,Active
+ODI,Jhye Richardson,JA Richardson,Celestial Dragons,auto,138,138,5293,882.17,5779,175,6.55,33.02,30.25,Australia,Male,Active
 ODI,Jhye Richardson,JA Richardson,Celestial Dragons,flat,15,15,610,101.67,725,20,7.13,36.25,30.5,Australia,Male,Active
 ODI,Jhye Richardson,JA Richardson,Celestial Dragons,slow,4,4,138,23.0,132,5,5.74,26.4,27.6,Australia,Male,Active
 ODI,Jhye Richardson,JA Richardson,Player coverage A · ODI,auto,46,46,2721,453.5,2353,84,5.19,28.01,32.39,Australia,Male,Active
@@ -2987,7 +2987,7 @@ ODI,Jonathan Cook,JD Cook,Player coverage A · ODI,auto,56,56,2803,467.17,2461,8
 ODI,Jonathan Cook,JD Cook,Player coverage B · ODI,auto,44,44,2029,338.17,1752,52,5.18,33.69,39.02,Australia,Male,Retired
 ODI,JD Gibson,JD Gibson,Player coverage A · ODI,auto,21,21,696,116.0,882,18,7.6,49.0,38.67,New Zealand,Male,Retired
 ODI,JD Gibson,JD Gibson,Player coverage B · ODI,auto,21,21,689,114.83,864,25,7.52,34.56,27.56,New Zealand,Male,Retired
-ODI,JD Libby,JD Libby,Celestial Dragons,auto,30,30,859,143.17,851,18,5.94,47.28,47.72,England,Male,Active
+ODI,JD Libby,JD Libby,Celestial Dragons,auto,47,47,1285,214.17,1265,30,5.91,42.17,42.83,England,Male,Active
 ODI,JD Libby,JD Libby,Player coverage A · ODI,auto,1,1,18,3.0,9,0,3.0,,,England,Male,Active
 ODI,JD Libby,JD Libby,cd50,auto,3,3,67,11.17,100,1,8.96,100.0,67.0,England,Male,Active
 ODI,JD Libby,JD Libby,kanya,auto,1,1,6,1.0,10,0,10.0,,,England,Male,Active
@@ -3070,7 +3070,7 @@ ODI,Jasprit Bumrah,JJ Bumrah,IndiaODI,turner,124,124,6873,1145.5,6109,156,5.33,3
 ODI,Jasprit Bumrah,JJ Bumrah,Player coverage A · ODI,auto,20,20,1122,187.0,950,30,5.08,31.67,37.4,India,Male,Active
 ODI,Jasprit Bumrah,JJ Bumrah,Player coverage B · ODI,auto,38,38,2019,336.5,1406,76,4.18,18.5,26.57,India,Male,Active
 ODI,Jasprit Bumrah,JJ Bumrah,SC-ODI,auto,22,22,989,164.83,916,29,5.56,31.59,34.1,India,Male,Active
-ODI,Jasprit Bumrah,JJ Bumrah,Super Conquerors,auto,143,143,7119,1186.5,6526,193,5.5,33.81,36.89,India,Male,Active
+ODI,Jasprit Bumrah,JJ Bumrah,Super Conquerors,auto,163,163,8177,1362.83,7650,221,5.61,34.62,37.0,India,Male,Active
 ODI,Jasprit Bumrah,JJ Bumrah,Testing,auto,210,210,10585,1764.17,9745,331,5.52,29.44,31.98,India,Male,Active
 ODI,Jasprit Bumrah,JJ Bumrah,amrit99,auto,1,1,38,6.33,38,3,6.0,12.67,12.67,India,Male,Active
 ODI,Jasprit Bumrah,JJ Bumrah,gg3,auto,10,10,454,75.67,432,16,5.71,27.0,28.38,India,Male,Active
@@ -3210,7 +3210,7 @@ ODI,Jason Behrendorff,JP Behrendorff,Player coverage B · ODI,auto,8,8,432,72.0,
 ODI,Jason Behrendorff,JP Behrendorff,Western Australia,auto,78,78,3718,619.67,3325,120,5.37,27.71,30.98,Australia,Male,Active
 ODI,Jean-Paul Duminy,JP Duminy,Player coverage A · ODI,auto,59,59,3195,532.5,3041,72,5.71,42.24,44.38,South Africa,Male,Retired
 ODI,Jean-Paul Duminy,JP Duminy,Player coverage B · ODI,auto,40,40,2128,354.67,1929,46,5.44,41.93,46.26,South Africa,Male,Retired
-ODI,James Faulkner,JP Faulkner,Imperial Eagles,auto,67,67,2857,476.17,3049,67,6.4,45.51,42.64,Australia,Male,Retired
+ODI,James Faulkner,JP Faulkner,Imperial Eagles,auto,86,86,3569,594.83,3872,88,6.51,44.0,40.56,Australia,Male,Retired
 ODI,James Faulkner,JP Faulkner,Player coverage A · ODI,auto,55,55,2927,487.83,2506,66,5.14,37.97,44.35,Australia,Male,Retired
 ODI,James Faulkner,JP Faulkner,Player coverage B · ODI,auto,44,44,2295,382.5,1847,61,4.83,30.28,37.62,Australia,Male,Retired
 ODI,James Faulkner,JP Faulkner,arya2,balanced,1,1,42,7.0,22,2,3.14,11.0,21.0,Australia,Male,Retired
@@ -3240,7 +3240,7 @@ ODI,Jackson Coleman,JR Coleman,Player coverage A · ODI,auto,49,49,2190,365.0,18
 ODI,Jackson Coleman,JR Coleman,Player coverage B · ODI,auto,43,43,1910,318.33,1640,47,5.15,34.89,40.64,Australia,Male,Retired
 ODI,Josh Hazlewood,JR Hazlewood,Amrit,auto,8,8,426,71.0,431,10,6.07,43.1,42.6,Australia,Male,Active
 ODI,Josh Hazlewood,JR Hazlewood,Australia Goat,auto,6,6,312,52.0,276,8,5.31,34.5,39.0,Australia,Male,Active
-ODI,Josh Hazlewood,JR Hazlewood,Imperial Eagles,auto,66,66,3544,590.67,3610,87,6.11,41.49,40.74,Australia,Male,Active
+ODI,Josh Hazlewood,JR Hazlewood,Imperial Eagles,auto,85,85,4502,750.33,4626,117,6.17,39.54,38.48,Australia,Male,Active
 ODI,Josh Hazlewood,JR Hazlewood,Player coverage A · ODI,auto,43,43,2518,419.67,1995,55,4.75,36.27,45.78,Australia,Male,Active
 ODI,Josh Hazlewood,JR Hazlewood,Player coverage B · ODI,auto,51,51,3031,505.17,2222,67,4.4,33.16,45.24,Australia,Male,Active
 ODI,Josh Hazlewood,JR Hazlewood,Shillong Dragons,auto,3,3,180,30.0,156,4,5.2,39.0,45.0,Australia,Male,Active
@@ -3266,7 +3266,7 @@ ODI,Jeremiah Louis,JS Louis,Player coverage A · ODI,auto,52,52,2890,481.67,2660
 ODI,Jeremiah Louis,JS Louis,Player coverage B · ODI,auto,48,48,2760,460.0,2626,62,5.71,42.35,44.52,West Indies,Male,Active
 ODI,Joel Paris,JS Paris,PWO,auto,1272,1272,66646,11107.67,64034,1984,5.76,32.28,33.59,Australia,Male,Active
 ODI,Joel Paris,JS Paris,PWO,turner,35,35,1721,286.83,1540,56,5.37,27.5,30.73,Australia,Male,Active
-ODI,Joel Paris,JS Paris,Phantom Wolves,auto,214,214,11639,1939.83,10879,316,5.61,34.43,36.83,Australia,Male,Active
+ODI,Joel Paris,JS Paris,Phantom Wolves,auto,234,234,12767,2127.83,11962,342,5.62,34.98,37.33,Australia,Male,Active
 ODI,Joel Paris,JS Paris,Player coverage A · ODI,auto,45,45,2672,445.33,2160,87,4.85,24.83,30.71,Australia,Male,Active
 ODI,Joel Paris,JS Paris,Player coverage B · ODI,auto,55,55,3210,535.0,2546,97,4.76,26.25,33.09,Australia,Male,Active
 ODI,Joel Paris,JS Paris,flappyodi,auto,150,150,7838,1306.33,7719,243,5.91,31.77,32.26,Australia,Male,Active
@@ -3416,7 +3416,7 @@ ODI,Khary Pierre,K Pierre,Player coverage A · ODI,auto,52,52,3103,517.17,2199,5
 ODI,Khary Pierre,K Pierre,Player coverage B · ODI,auto,48,48,2859,476.5,2119,56,4.45,37.84,51.05,West Indies,Male,Active
 ODI,Kelvin Pitman,K Pitman,Player coverage A · ODI,auto,46,46,2388,398.0,2480,67,6.23,37.01,35.64,West Indies,Male,Retired
 ODI,Kelvin Pitman,K Pitman,Player coverage B · ODI,auto,53,53,2773,462.17,2838,72,6.14,39.42,38.51,West Indies,Male,Retired
-ODI,Kagiso Rabada,K Rabada,Adolf CC,auto,119,119,5553,925.5,5499,167,5.94,32.93,33.25,South Africa,Male,Active
+ODI,Kagiso Rabada,K Rabada,Adolf CC,auto,136,136,6426,1071.0,6596,187,6.16,35.27,34.36,South Africa,Male,Active
 ODI,Kagiso Rabada,K Rabada,Player coverage A · ODI,auto,51,51,3024,504.0,2470,82,4.9,30.12,36.88,South Africa,Male,Active
 ODI,Kagiso Rabada,K Rabada,Player coverage B · ODI,auto,49,49,2934,489.0,2438,68,4.99,35.85,43.15,South Africa,Male,Active
 ODI,Kagiso Rabada,K Rabada,adolfbc,auto,1,1,60,10.0,85,1,8.5,85.0,60.0,South Africa,Male,Active
@@ -3455,7 +3455,7 @@ ODI,Kayley Knight,KA Knight,Player coverage B · ODI,auto,56,56,3306,551.0,3036,
 ODI,Katie Levick,KA Levick,Durham Women,auto,165,165,9151,1525.17,8112,288,5.32,28.17,31.77,England,Female,Active
 ODI,Katie Levick,KA Levick,Northern Diamonds Women,auto,155,155,7984,1330.67,6384,252,4.8,25.33,31.68,England,Female,Active
 ODI,Keshav Maharaj,KA Maharaj,IF-1,auto,2,2,108,18.0,95,1,5.28,95.0,108.0,South Africa,Male,Active
-ODI,Keshav Maharaj,KA Maharaj,Inferno Hawks,auto,151,151,8001,1333.5,7197,184,5.4,39.11,43.48,South Africa,Male,Active
+ODI,Keshav Maharaj,KA Maharaj,Inferno Hawks,auto,168,168,8865,1477.5,8057,202,5.45,39.89,43.89,South Africa,Male,Active
 ODI,Keshav Maharaj,KA Maharaj,Player coverage A · ODI,auto,56,56,3272,545.33,2403,79,4.41,30.42,41.42,South Africa,Male,Active
 ODI,Keshav Maharaj,KA Maharaj,Player coverage B · ODI,auto,44,44,2533,422.17,1913,50,4.53,38.26,50.66,South Africa,Male,Active
 ODI,Kieron Pollard,KA Pollard,Phantom Strikers,auto,2,2,31,5.17,38,1,7.35,38.0,31.0,West Indies,Male,Active
@@ -3502,6 +3502,7 @@ ODI,Kandage Fernando,KHRK Fernando,Player coverage A · ODI,auto,38,38,1630,271.
 ODI,Kandage Fernando,KHRK Fernando,Player coverage B · ODI,auto,36,36,1327,221.17,1203,49,5.44,24.55,27.08,Sri Lanka,Male,Retired
 ODI,Kyle Simmonds,KI Simmonds,Player coverage A · ODI,auto,46,46,2413,402.17,1887,59,4.69,31.98,40.9,South Africa,Male,Active
 ODI,Kyle Simmonds,KI Simmonds,Player coverage B · ODI,auto,53,53,2793,465.5,2243,74,4.82,30.31,37.74,South Africa,Male,Active
+ODI,Kariyawasam Asalanka,KIC Asalanka,Phantom Strikers,auto,2,2,42,7.0,39,0,5.57,,,Sri Lanka,Male,Active
 ODI,Kariyawasam Asalanka,KIC Asalanka,Player coverage A · ODI,auto,51,51,3011,501.83,2737,62,5.45,44.15,48.56,Sri Lanka,Male,Active
 ODI,Kariyawasam Asalanka,KIC Asalanka,Player coverage B · ODI,auto,49,49,2901,483.5,2736,54,5.66,50.67,53.72,Sri Lanka,Male,Active
 ODI,Kyle Abbott,KJ Abbott,Hampshire,auto,92,92,4692,782.0,4359,126,5.57,34.6,37.24,South Africa,Male,Active
@@ -3670,7 +3671,7 @@ ODI,Krish Bhagat,Krish Bhagat,Player coverage A · ODI,auto,40,40,2202,367.0,223
 ODI,Krish Bhagat,Krish Bhagat,Player coverage B · ODI,auto,60,60,3090,515.0,2825,82,5.49,34.45,37.68,India,Male,Active
 ODI,Krishna Chandran,Krishna Chandran,Player coverage A · ODI,auto,75,75,3978,663.0,3896,100,5.88,38.96,39.78,United Arab Emirates,Male,Retired
 ODI,Krishna Chandran,Krishna Chandran,Player coverage B · ODI,auto,74,74,4149,691.5,4274,80,6.18,53.42,51.86,United Arab Emirates,Male,Retired
-ODI,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,auto,120,120,6035,1005.83,5784,176,5.75,32.86,34.29,India,Male,Active
+ODI,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,auto,137,137,7021,1170.17,6819,198,5.83,34.44,35.46,India,Male,Active
 ODI,Kuldeep Yadav,Kuldeep Yadav,India,auto,122,122,6942,1157.0,6641,183,5.74,36.29,37.93,India,Male,Active
 ODI,Kuldeep Yadav,Kuldeep Yadav,India,flat,1,1,48,8.0,70,0,8.75,,,India,Male,Active
 ODI,Kuldeep Yadav,Kuldeep Yadav,Player coverage A · ODI,auto,49,49,2894,482.33,2339,80,4.85,29.24,36.17,India,Male,Active
@@ -3965,7 +3966,7 @@ ODI,Marco Jansen,M Jansen,Player coverage A · ODI,auto,56,56,3173,528.83,3101,9
 ODI,Marco Jansen,M Jansen,Player coverage B · ODI,auto,39,39,2194,365.67,2243,53,6.13,42.32,41.4,South Africa,Male,Active
 ODI,Mansi Joshi,M Joshi,Player coverage A · ODI,auto,43,43,2465,410.83,1850,59,4.5,31.36,41.78,India,Female,Retired
 ODI,Mansi Joshi,M Joshi,Player coverage B · ODI,auto,57,57,3200,533.33,2579,86,4.84,29.99,37.21,India,Female,Retired
-ODI,Marizanne Kapp,M Kapp,Adolf CC,auto,106,106,3927,654.5,3430,112,5.24,30.63,35.06,South Africa,Female,Active
+ODI,Marizanne Kapp,M Kapp,Adolf CC,auto,123,123,4551,758.5,4068,122,5.36,33.34,37.3,South Africa,Female,Active
 ODI,Marizanne Kapp,M Kapp,Player coverage A · ODI,auto,54,54,3124,520.67,2136,93,4.1,22.97,33.59,South Africa,Female,Active
 ODI,Marizanne Kapp,M Kapp,Player coverage B · ODI,auto,46,46,2670,445.0,1992,51,4.48,39.06,52.35,South Africa,Female,Active
 ODI,Marizanne Kapp,M Kapp,adolfbc,auto,1,1,48,8.0,42,3,5.25,14.0,16.0,South Africa,Female,Active
@@ -4081,7 +4082,7 @@ ODI,Mitchell Starc,MA Starc,KasiiODI,auto,1,1,48,8.0,43,3,5.38,14.33,16.0,Austra
 ODI,Mitchell Starc,MA Starc,Player coverage A · ODI,auto,18,18,966,161.0,807,27,5.01,29.89,35.78,Australia,Male,Active
 ODI,Mitchell Starc,MA Starc,Player coverage B · ODI,auto,25,25,1453,242.17,1303,35,5.38,37.23,41.51,Australia,Male,Active
 ODI,Mitchell Starc,MA Starc,SC-ODI,auto,22,22,809,134.83,822,27,6.1,30.44,29.96,Australia,Male,Active
-ODI,Mitchell Starc,MA Starc,Super Conquerors,auto,105,105,4077,679.5,4597,131,6.77,35.09,31.12,Australia,Male,Active
+ODI,Mitchell Starc,MA Starc,Super Conquerors,auto,125,125,5054,842.33,5784,159,6.87,36.38,31.79,Australia,Male,Active
 ODI,Mitchell Starc,MA Starc,testing-xi-1,auto,57,57,3023,503.83,3647,79,7.24,46.16,38.27,Australia,Male,Active
 ODI,Martin Suji,MA Suji,Player coverage A · ODI,auto,83,83,4938,823.0,3925,75,4.77,52.33,65.84,Kenya,Male,Retired
 ODI,Martin Suji,MA Suji,Player coverage B · ODI,auto,66,66,3900,650.0,3081,72,4.74,42.79,54.17,Kenya,Male,Retired
@@ -4189,7 +4190,7 @@ ODI,MJ Gibson,MJ Gibson,Player coverage A · ODI,auto,53,53,2295,382.5,2484,64,6
 ODI,MJ Gibson,MJ Gibson,Player coverage B · ODI,auto,46,46,1988,331.33,2066,58,6.24,35.62,34.28,New Zealand,Male,Active
 ODI,Matthew Henry,MJ Henry,IF-1,auto,2,2,109,18.17,107,2,5.89,53.5,54.5,New Zealand,Male,Active
 ODI,Matthew Henry,MJ Henry,IH-ODI-1,auto,31,31,1609,268.17,1667,56,6.22,29.77,28.73,New Zealand,Male,Active
-ODI,Matthew Henry,MJ Henry,Inferno Hawks,auto,151,151,7768,1294.67,8376,228,6.47,36.74,34.07,New Zealand,Male,Active
+ODI,Matthew Henry,MJ Henry,Inferno Hawks,auto,168,168,8686,1447.67,9296,256,6.42,36.31,33.93,New Zealand,Male,Active
 ODI,Matthew Henry,MJ Henry,Player coverage A · ODI,auto,51,51,2781,463.5,2435,73,5.25,33.36,38.1,New Zealand,Male,Active
 ODI,Matthew Henry,MJ Henry,Player coverage B · ODI,auto,49,49,2739,456.5,2179,89,4.77,24.48,30.78,New Zealand,Male,Active
 ODI,Matthew Henry,MJ Henry,amrit99,auto,1,1,30,5.0,46,0,9.2,,,New Zealand,Male,Active
@@ -4217,14 +4218,14 @@ ODI,MJ Nofal,MJ Nofal,Player coverage A · ODI,auto,37,37,1706,284.33,1456,50,5.
 ODI,MJ Nofal,MJ Nofal,Player coverage B · ODI,auto,45,45,2277,379.5,1917,57,5.05,33.63,39.95,New Zealand,Male,Retired
 ODI,Mitchell Owen,MJ Owen,PWO,auto,212,212,7091,1181.83,8604,162,7.28,53.11,43.77,Australia,Male,Active
 ODI,Mitchell Owen,MJ Owen,PWT20,auto,54,54,1398,233.0,1757,25,7.54,70.28,55.92,Australia,Male,Active
-ODI,Mitchell Owen,MJ Owen,Phantom Wolves,auto,107,107,2870,478.33,3488,54,7.29,64.59,53.15,Australia,Male,Active
+ODI,Mitchell Owen,MJ Owen,Phantom Wolves,auto,127,127,3416,569.33,4152,67,7.29,61.97,50.99,Australia,Male,Active
 ODI,Mitchell Owen,MJ Owen,Tasmania,auto,122,122,3502,583.67,3861,91,6.62,42.43,38.48,Australia,Male,Active
 ODI,Mitchell Owen,MJ Owen,flappyodi,auto,133,133,3883,647.17,4617,85,7.13,54.32,45.68,Australia,Male,Active
 ODI,Matthew Potts,MJ Potts,Player coverage A · ODI,auto,52,52,3015,502.5,2813,82,5.6,34.3,36.77,England,Male,Active
 ODI,Matthew Potts,MJ Potts,Player coverage B · ODI,auto,48,48,2830,471.67,2580,70,5.47,36.86,40.43,England,Male,Active
 ODI,MJ Robbins,MJ Robbins,Player coverage A · ODI,auto,52,52,2417,402.83,2403,46,5.97,52.24,52.54,England,Female,Active
 ODI,MJ Robbins,MJ Robbins,Player coverage B · ODI,auto,48,48,2251,375.17,1955,51,5.21,38.33,44.14,England,Female,Active
-ODI,Mitchell Santner,MJ Santner,Adolf CC,auto,17,17,821,136.83,658,18,4.81,36.56,45.61,New Zealand,Male,Active
+ODI,Mitchell Santner,MJ Santner,Adolf CC,auto,34,34,1771,295.17,1536,37,5.2,41.51,47.86,New Zealand,Male,Active
 ODI,Mitchell Santner,MJ Santner,KasiiODI,auto,1,1,60,10.0,81,0,8.1,,,New Zealand,Male,Active
 ODI,Mitchell Santner,MJ Santner,Player coverage A · ODI,auto,54,54,3233,538.83,2348,69,4.36,34.03,46.86,New Zealand,Male,Active
 ODI,Mitchell Santner,MJ Santner,Player coverage B · ODI,auto,46,46,2736,456.0,1997,70,4.38,28.53,39.09,New Zealand,Male,Active
@@ -4346,7 +4347,7 @@ ODI,Mannat Kashyap,MS Kashyap,Player coverage A · ODI,auto,7,7,228,38.0,204,7,5
 ODI,Mannat Kashyap,MS Kashyap,Player coverage B · ODI,auto,4,4,120,20.0,51,5,2.55,10.2,24.0,India,Female,Retired
 ODI,Michael Kasprowicz,MS Kasprowicz,Player coverage A · ODI,auto,52,52,2996,499.33,2325,100,4.66,23.25,29.96,Australia,Male,Retired
 ODI,Michael Kasprowicz,MS Kasprowicz,Player coverage B · ODI,auto,48,48,2687,447.83,1949,101,4.35,19.3,26.6,Australia,Male,Retired
-ODI,Michael Kasprowicz,MS Kasprowicz,Vortex CC,auto,16,16,878,146.33,708,27,4.84,26.22,32.52,Australia,Male,Retired
+ODI,Michael Kasprowicz,MS Kasprowicz,Vortex CC,auto,34,34,1910,318.33,1694,49,5.32,34.57,38.98,Australia,Male,Retired
 ODI,Michael Kasprowicz,MS Kasprowicz,odi2,balanced,98,98,4828,804.67,4608,130,5.73,35.45,37.14,Australia,Male,Retired
 ODI,Michael Kasprowicz,MS Kasprowicz,odi2,turner,89,89,4333,722.17,4323,109,5.99,39.66,39.75,Australia,Male,Retired
 ODI,Mudhsuden Panesar,MS Panesar,Player coverage A · ODI,auto,42,42,2376,396.0,1810,43,4.57,42.09,55.26,England,Male,Retired
@@ -4472,7 +4473,7 @@ ODI,Mohammad Abbas,Mohammad Abbas,Player coverage B · ODI,auto,58,58,3264,544.0
 ODI,Mohammad Ali,Mohammad Ali,Player coverage A · ODI,auto,50,50,2849,474.83,2495,68,5.25,36.69,41.9,Pakistan,Male,Active
 ODI,Mohammad Ali,Mohammad Ali,Player coverage B · ODI,auto,50,50,2923,487.17,2363,64,4.85,36.92,45.67,Pakistan,Male,Active
 ODI,Mohammad Amir,Mohammad Amir,IF-1,auto,2,2,114,19.0,108,3,5.68,36.0,38.0,Pakistan,Male,Active
-ODI,Mohammad Amir,Mohammad Amir,Inferno Hawks,auto,151,151,7789,1298.17,7479,193,5.76,38.75,40.36,Pakistan,Male,Active
+ODI,Mohammad Amir,Mohammad Amir,Inferno Hawks,auto,168,168,8718,1453.0,8427,214,5.8,39.38,40.74,Pakistan,Male,Active
 ODI,Mohammad Amir,Mohammad Amir,Player coverage A · ODI,auto,46,46,2604,434.0,1897,59,4.37,32.15,44.14,Pakistan,Male,Active
 ODI,Mohammad Amir,Mohammad Amir,Player coverage B · ODI,auto,54,54,3156,526.0,2434,77,4.63,31.61,40.99,Pakistan,Male,Active
 ODI,Mohammad Khan,Mohammad Amir Khan,Player coverage A · ODI,auto,57,57,3300,550.0,3369,59,6.13,57.1,55.93,Pakistan,Male,Active
@@ -4546,7 +4547,7 @@ ODI,Mohammed Nadeem,Mohammed Nadeem,Player coverage B · ODI,auto,75,75,4443,740
 ODI,Mohammed Ahmed,Mohammed Shami,KasiiODI,auto,1,1,54,9.0,52,1,5.78,52.0,54.0,India,Male,Active
 ODI,Mohammed Ahmed,Mohammed Shami,Player coverage A · ODI,auto,45,45,2557,426.17,2148,73,5.04,29.42,35.03,India,Male,Active
 ODI,Mohammed Ahmed,Mohammed Shami,Player coverage B · ODI,auto,55,55,3000,500.0,2537,102,5.07,24.87,29.41,India,Male,Active
-ODI,Mohammed Ahmed,Mohammed Shami,Vortex CC,auto,48,48,2651,441.83,2680,102,6.07,26.27,25.99,India,Male,Active
+ODI,Mohammed Ahmed,Mohammed Shami,Vortex CC,auto,66,66,3701,616.83,3867,139,6.27,27.82,26.63,India,Male,Active
 ODI,Mohammed Ahmed,Mohammed Shami,arya1,flat,1,1,42,7.0,40,4,5.71,10.0,10.5,India,Male,Active
 ODI,Mohammed Siraj,Mohammed Siraj,Imperial Eagles,auto,8,8,409,68.17,416,11,6.1,37.82,37.18,India,Male,Active
 ODI,Mohammed Siraj,Mohammed Siraj,Player coverage A · ODI,auto,48,48,2849,474.83,2243,78,4.72,28.76,36.53,India,Male,Active
@@ -4631,7 +4632,7 @@ ODI,Muslim Ashraf,Muslim Yar,Player coverage B · ODI,auto,75,75,3954,659.0,3462
 ODI,Mustafizur Rahman,Mustafizur Rahman,BangT20Alltime,auto,7,7,414,69.0,424,8,6.14,53.0,51.75,Bangladesh,Male,Active
 ODI,Mustafizur Rahman,Mustafizur Rahman,Player coverage A · ODI,auto,46,46,2684,447.33,2220,68,4.96,32.65,39.47,Bangladesh,Male,Active
 ODI,Mustafizur Rahman,Mustafizur Rahman,Player coverage B · ODI,auto,54,54,3114,519.0,2501,67,4.82,37.33,46.48,Bangladesh,Male,Active
-ODI,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,auto,68,68,2482,413.67,2557,65,6.18,39.34,38.18,Bangladesh,Male,Active
+ODI,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,auto,88,88,3270,545.0,3477,80,6.38,43.46,40.88,Bangladesh,Male,Active
 ODI,Mustapha Yusuf,Mustapha Yusuf,Player coverage A · ODI,auto,24,24,511,85.17,617,17,7.24,36.29,30.06,Nigeria,Male,Retired
 ODI,Mustapha Yusuf,Mustapha Yusuf,Player coverage B · ODI,auto,40,40,1102,183.67,1397,43,7.61,32.49,25.63,Nigeria,Male,Retired
 ODI,Muhammad Raza,Muzahir Raza,Player coverage A · ODI,auto,83,83,4555,759.17,4467,83,5.88,53.82,54.88,Oman,Male,Active
@@ -4828,7 +4829,7 @@ ODI,Nicholas Winter,NP Winter,Player coverage A · ODI,auto,51,51,2525,420.83,23
 ODI,Nicholas Winter,NP Winter,Player coverage B · ODI,auto,48,48,2406,401.0,2216,66,5.53,33.58,36.45,Australia,Male,Retired
 ODI,Nicholas Kirton,NR Kirton,Player coverage A · ODI,auto,56,56,2405,400.83,2276,75,5.68,30.35,32.07,Canada,Male,Active
 ODI,Nicholas Kirton,NR Kirton,Player coverage B · ODI,auto,67,67,2727,454.5,2342,70,5.15,33.46,38.96,Canada,Male,Active
-ODI,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,auto,348,348,13394,2232.33,14564,316,6.52,46.09,42.39,England,Female,Active
+ODI,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,auto,366,366,13984,2330.67,15222,326,6.53,46.69,42.9,England,Female,Active
 ODI,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,flat,15,15,598,99.67,646,23,6.48,28.09,26.0,England,Female,Active
 ODI,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,slow,4,4,144,24.0,117,3,4.88,39.0,48.0,England,Female,Active
 ODI,Natalie Sciver-Brunt,NR Sciver,Player coverage A · ODI,auto,47,47,2510,418.33,2097,48,5.01,43.69,52.29,England,Female,Active
@@ -5207,13 +5208,13 @@ ODI,Peter Borren,PW Borren,Player coverage A · ODI,auto,60,60,3362,560.33,2981,
 ODI,Peter Borren,PW Borren,Player coverage B · ODI,auto,89,89,5035,839.17,4620,102,5.51,45.29,49.36,Netherlands,Male,Retired
 ODI,Pieter Mulder,PWA Mulder,PWO,auto,193,193,6794,1132.33,7502,143,6.63,52.46,47.51,South Africa,Male,Active
 ODI,Pieter Mulder,PWA Mulder,PWT20,auto,75,75,2931,488.5,3223,80,6.6,40.29,36.64,South Africa,Male,Active
-ODI,Pieter Mulder,PWA Mulder,Phantom Wolves,auto,102,102,4383,730.5,4963,94,6.79,52.8,46.63,South Africa,Male,Active
+ODI,Pieter Mulder,PWA Mulder,Phantom Wolves,auto,122,122,5205,867.5,5914,111,6.82,53.28,46.89,South Africa,Male,Active
 ODI,Pieter Mulder,PWA Mulder,Player coverage A · ODI,auto,50,50,2976,496.0,2728,77,5.5,35.43,38.65,South Africa,Male,Active
 ODI,Pieter Mulder,PWA Mulder,Player coverage B · ODI,auto,50,50,2993,498.83,2726,73,5.46,37.34,41.0,South Africa,Male,Active
 ODI,Pieter Mulder,PWA Mulder,pwo2,auto,42,42,1386,231.0,1515,44,6.56,34.43,31.5,South Africa,Male,Active
 ODI,Piumi Badalge,PWDM Badalge,Player coverage A · ODI,auto,27,27,1134,189.0,1018,36,5.39,28.28,31.5,Sri Lanka,Female,Active
 ODI,Piumi Badalge,PWDM Badalge,Player coverage B · ODI,auto,27,27,1208,201.33,1128,37,5.6,30.49,32.65,Sri Lanka,Female,Active
-ODI,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,auto,341,341,14942,2490.33,15181,429,6.1,35.39,34.83,Sri Lanka,Male,Active
+ODI,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,auto,359,359,15634,2605.67,15927,438,6.11,36.36,35.69,Sri Lanka,Male,Active
 ODI,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,flat,15,15,755,125.83,819,28,6.51,29.25,26.96,Sri Lanka,Male,Active
 ODI,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,slow,4,4,162,27.0,145,5,5.37,29.0,32.4,Sri Lanka,Male,Active
 ODI,Pinnaduwage de Silva,PWH de Silva,Player coverage A · ODI,auto,59,59,3438,573.0,2795,104,4.88,26.88,33.06,Sri Lanka,Male,Active
@@ -5397,7 +5398,7 @@ ODI,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,balanced,149,149,8640,1440.0,7507,207
 ODI,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,flat,2,2,117,19.5,88,3,4.51,29.33,39.0,India,Male,Active
 ODI,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,green,7,7,408,68.0,326,7,4.79,46.57,58.29,India,Male,Active
 ODI,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,turner,124,124,7213,1202.17,6318,188,5.26,33.61,38.37,India,Male,Active
-ODI,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,auto,149,149,7358,1226.33,6962,148,5.68,47.04,49.72,India,Male,Active
+ODI,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,auto,166,166,8259,1376.5,7871,173,5.72,45.5,47.74,India,Male,Active
 ODI,Ravindrasinh Jadeja,RA Jadeja,Player coverage A · ODI,auto,15,15,858,143.0,710,20,4.97,35.5,42.9,India,Male,Active
 ODI,Ravindrasinh Jadeja,RA Jadeja,Player coverage B · ODI,auto,16,16,900,150.0,851,18,5.67,47.28,50.0,India,Male,Active
 ODI,Ravindrasinh Jadeja,RA Jadeja,Shillong Dragons,auto,3,3,180,30.0,141,4,4.7,35.25,45.0,India,Male,Active
@@ -5575,7 +5576,7 @@ ODI,Rishiv Joshi,RR Joshi,Player coverage B · ODI,auto,70,70,4053,675.5,4021,82
 ODI,RR O'Donnell,RR O'Donnell,Player coverage A · ODI,auto,35,35,1463,243.83,1366,36,5.6,37.94,40.64,New Zealand,Male,Active
 ODI,RR O'Donnell,RR O'Donnell,Player coverage B · ODI,auto,49,49,2127,354.5,1966,57,5.55,34.49,37.32,New Zealand,Male,Active
 ODI,Rakep Patel,RR Patel,Dummystrikeodi,auto,23,23,713,118.83,567,24,4.77,23.63,29.71,Kenya,Male,Active
-ODI,Rakep Patel,RR Patel,Phantom Strikers,auto,47,47,1477,246.17,1028,67,4.18,15.34,22.04,Kenya,Male,Active
+ODI,Rakep Patel,RR Patel,Phantom Strikers,auto,64,64,1989,331.5,1371,90,4.14,15.23,22.1,Kenya,Male,Active
 ODI,Rakep Patel,RR Patel,strikersodi,auto,194,194,6510,1085.0,4189,298,3.86,14.06,21.85,Kenya,Male,Active
 ODI,Ross Pawson,RR Pawson,Player coverage A · ODI,auto,49,49,2354,392.33,2386,67,6.08,35.61,35.13,Australia,Male,Active
 ODI,Ross Pawson,RR Pawson,Player coverage B · ODI,auto,47,47,1927,321.17,2058,54,6.41,38.11,35.69,Australia,Male,Active
@@ -5727,7 +5728,7 @@ ODI,S Conners,S Conners,Player coverage A · ODI,auto,47,47,2709,451.5,2543,64,5
 ODI,S Conners,S Conners,Player coverage B · ODI,auto,53,53,2993,498.83,3024,74,6.06,40.86,40.45,England,Male,Active
 ODI,Sophie Day,S Day,Player coverage A · ODI,auto,45,45,1679,279.83,1322,65,4.72,20.34,25.83,Australia,Female,Active
 ODI,Sophie Day,S Day,Player coverage B · ODI,auto,54,54,2026,337.67,1675,84,4.96,19.94,24.12,Australia,Female,Active
-ODI,Sophie Day,S Day,Vortex CC,auto,48,48,2342,390.33,2289,75,5.86,30.52,31.23,Australia,Female,Active
+ODI,Sophie Day,S Day,Vortex CC,auto,66,66,3280,546.67,3354,100,6.14,33.54,32.8,Australia,Female,Active
 ODI,Sophie Day,S Day,vortex odi spin,auto,126,126,6074,1012.33,5862,197,5.79,29.76,30.83,Australia,Female,Active
 ODI,Sophie Day,S Day,vortex odi spin,balanced,54,54,2654,442.33,2646,80,5.98,33.08,33.17,Australia,Female,Active
 ODI,Sophie Day,S Day,vortex odi spin,turner,14,14,614,102.33,507,24,4.95,21.13,25.58,Australia,Female,Active
@@ -5800,7 +5801,7 @@ ODI,Kumarage Fernando,S Lakshan,Player coverage B · ODI,auto,54,54,2832,472.0,2
 ODI,Sandeep Lamichhane,S Lamichhane,Player coverage A · ODI,auto,65,65,3810,635.0,3125,130,4.92,24.04,29.31,Nepal,Male,Active
 ODI,Sandeep Lamichhane,S Lamichhane,Player coverage B · ODI,auto,71,71,4182,697.0,3498,136,5.02,25.72,30.75,Nepal,Male,Active
 ODI,Sandeep Lamichhane,S Lamichhane,SC-ODI,auto,22,22,1053,175.5,946,30,5.39,31.53,35.1,Nepal,Male,Active
-ODI,Sandeep Lamichhane,S Lamichhane,Super Conquerors,auto,143,143,7864,1310.67,7228,223,5.51,32.41,35.26,Nepal,Male,Active
+ODI,Sandeep Lamichhane,S Lamichhane,Super Conquerors,auto,163,163,8986,1497.67,8438,256,5.63,32.96,35.1,Nepal,Male,Active
 ODI,Suleeporn Laomi,S Laomi,Player coverage A · ODI,auto,71,71,4173,695.5,3556,105,5.11,33.87,39.74,Thailand,Female,Active
 ODI,Suleeporn Laomi,S Laomi,Player coverage B · ODI,auto,79,79,4589,764.83,4020,124,5.26,32.42,37.01,Thailand,Female,Active
 ODI,Soraya Lateh,S Lateh,Player coverage A · ODI,auto,82,82,4758,793.0,3437,114,4.33,30.15,41.74,Thailand,Female,Retired
@@ -5988,7 +5989,7 @@ ODI,Stuart Meaker,SC Meaker,Player coverage B · ODI,auto,48,48,2765,460.83,2709
 ODI,Shakera Selman,SC Selman,Player coverage A · ODI,auto,43,43,2030,338.33,1603,58,4.74,27.64,35.0,West Indies,Female,Retired
 ODI,Shakera Selman,SC Selman,Player coverage B · ODI,auto,57,57,2734,455.67,2166,68,4.75,31.85,40.21,West Indies,Female,Retired
 ODI,Sean Williams,SC Williams,IF-1,auto,2,2,78,13.0,100,0,7.69,,,Zimbabwe,Male,Active
-ODI,Sean Williams,SC Williams,Inferno Hawks,auto,147,147,5160,860.0,5437,105,6.32,51.78,49.14,Zimbabwe,Male,Active
+ODI,Sean Williams,SC Williams,Inferno Hawks,auto,164,164,5805,967.5,6174,118,6.38,52.32,49.19,Zimbabwe,Male,Active
 ODI,Sean Williams,SC Williams,Player coverage A · ODI,auto,46,46,2682,447.0,2308,56,5.16,41.21,47.89,Zimbabwe,Male,Active
 ODI,Sean Williams,SC Williams,Player coverage B · ODI,auto,54,54,2988,498.0,2323,77,4.66,30.17,38.81,Zimbabwe,Male,Active
 ODI,Shadley van Schalkwyk,SC van Schalkwyk,Player coverage A · ODI,auto,70,70,4114,685.67,4090,82,5.96,49.88,50.17,United States of America,Male,Active
@@ -6005,7 +6006,7 @@ ODI,Shaun Udal,SD Udal,Player coverage A · ODI,auto,53,53,3144,524.0,2610,52,4.
 ODI,Shaun Udal,SD Udal,Player coverage B · ODI,auto,47,47,2808,468.0,2256,63,4.82,35.81,44.57,England,Male,Retired
 ODI,Sarah Aley,SE Aley,Player coverage A · ODI,auto,53,53,2985,497.5,2577,67,5.18,38.46,44.55,Australia,Female,Retired
 ODI,Sarah Aley,SE Aley,Player coverage B · ODI,auto,47,47,2618,436.33,2158,55,4.95,39.24,47.6,Australia,Female,Retired
-ODI,Shane Bond,SE Bond,Phantom Strikers,auto,264,264,11146,1857.67,11124,353,5.99,31.51,31.58,New Zealand,Male,Retired
+ODI,Shane Bond,SE Bond,Phantom Strikers,auto,281,281,11827,1971.17,11858,375,6.02,31.62,31.54,New Zealand,Male,Retired
 ODI,Shane Bond,SE Bond,Phantom Strikers,balanced,21,21,896,149.33,888,30,5.95,29.6,29.87,New Zealand,Male,Retired
 ODI,Shane Bond,SE Bond,Phantom Strikers,flat,15,15,624,104.0,700,20,6.73,35.0,31.2,New Zealand,Male,Retired
 ODI,Shane Bond,SE Bond,Phantom Strikers,slow,4,4,174,29.0,130,2,4.48,65.0,87.0,New Zealand,Male,Retired
@@ -6167,7 +6168,7 @@ ODI,Simon Jones,SP Jones,Player coverage A · ODI,auto,42,42,2185,364.17,2071,55
 ODI,Simon Jones,SP Jones,Player coverage B · ODI,auto,56,56,2887,481.17,2867,58,5.96,49.43,49.78,England,Male,Retired
 ODI,Sanjay Krishnamurthi,SP Krishnamurthi,Player coverage A · ODI,auto,60,60,2832,472.0,2469,66,5.23,37.41,42.91,United States of America,Male,Active
 ODI,Sanjay Krishnamurthi,SP Krishnamurthi,Player coverage B · ODI,auto,69,69,2886,481.0,2437,77,5.07,31.65,37.48,United States of America,Male,Active
-ODI,Sunil Narine,SP Narine,Imperial Eagles,auto,60,60,3210,535.0,2562,95,4.79,26.97,33.79,West Indies,Male,Active
+ODI,Sunil Narine,SP Narine,Imperial Eagles,auto,79,79,4102,683.67,3355,127,4.91,26.42,32.3,West Indies,Male,Active
 ODI,Sunil Narine,SP Narine,Player coverage A · ODI,auto,44,44,2484,414.0,1590,86,3.84,18.49,28.88,West Indies,Male,Active
 ODI,Sunil Narine,SP Narine,Player coverage B · ODI,auto,46,46,2603,433.83,1613,64,3.72,25.2,40.67,West Indies,Male,Active
 ODI,Sunil Narine,SP Narine,arya1,flat,1,1,48,8.0,34,0,4.25,,,West Indies,Male,Active
@@ -6186,7 +6187,7 @@ ODI,Simon Harmer,SR Harmer,Essex,auto,73,73,4001,666.83,3270,87,4.9,37.59,45.99,
 ODI,Simon Harmer,SR Harmer,PWO,auto,503,503,26006,4334.33,22337,522,5.15,42.79,49.82,South Africa,Male,Active
 ODI,Simon Harmer,SR Harmer,PWO,turner,35,35,1698,283.0,1354,44,4.78,30.77,38.59,South Africa,Male,Active
 ODI,Simon Harmer,SR Harmer,PWT20,auto,47,47,1975,329.17,1960,36,5.95,54.44,54.86,South Africa,Male,Active
-ODI,Simon Harmer,SR Harmer,Phantom Wolves,auto,256,256,13469,2244.83,11395,278,5.08,40.99,48.45,South Africa,Male,Active
+ODI,Simon Harmer,SR Harmer,Phantom Wolves,auto,276,276,14579,2429.83,12400,295,5.1,42.03,49.42,South Africa,Male,Active
 ODI,Simon Harmer,SR Harmer,Player coverage A · ODI,auto,10,10,600,100.0,517,14,5.17,36.93,42.86,South Africa,Male,Active
 ODI,Simon Harmer,SR Harmer,Player coverage B · ODI,auto,6,6,348,58.0,300,4,5.17,75.0,87.0,South Africa,Male,Active
 ODI,Sita Magar,SR Magar,Player coverage A · ODI,auto,72,72,4257,709.5,3123,73,4.4,42.78,58.32,Nepal,Female,Active
@@ -6205,7 +6206,7 @@ ODI,Shane Watson,SR Watson,AusODI,turner,73,73,2860,476.67,2883,60,6.05,48.05,47
 ODI,Shane Watson,SR Watson,Australia Goat,auto,5,5,174,29.0,165,5,5.69,33.0,34.8,Australia,Male,Retired
 ODI,Shane Watson,SR Watson,Flappy's Taskforce,auto,53,53,2608,434.67,2823,64,6.49,44.11,40.75,Australia,Male,Retired
 ODI,Shane Watson,SR Watson,IH-ODI-1,auto,31,31,1088,181.33,1144,23,6.31,49.74,47.3,Australia,Male,Retired
-ODI,Shane Watson,SR Watson,Inferno Hawks,auto,23,23,618,103.0,566,21,5.5,26.95,29.43,Australia,Male,Retired
+ODI,Shane Watson,SR Watson,Inferno Hawks,auto,26,26,702,117.0,674,24,5.76,28.08,29.25,Australia,Male,Retired
 ODI,Shane Watson,SR Watson,Player coverage A · ODI,auto,13,13,720,120.0,594,23,4.95,25.83,31.3,Australia,Male,Retired
 ODI,Shane Watson,SR Watson,Player coverage B · ODI,auto,7,7,364,60.67,353,13,5.82,27.15,28.0,Australia,Male,Retired
 ODI,Shane Watson,SR Watson,testing-xi-1,auto,56,56,2107,351.17,2178,62,6.2,35.13,33.98,Australia,Male,Retired
@@ -6306,7 +6307,7 @@ ODI,Sadia Yousuf,Sadia Yousuf,Player coverage B · ODI,auto,48,48,2853,475.5,197
 ODI,Saeed Ajmal,Saeed Ajmal,PWO,auto,999,999,41537,6922.83,36224,1203,5.23,30.11,34.53,Pakistan,Male,Retired
 ODI,Saeed Ajmal,Saeed Ajmal,PWO,turner,31,31,962,160.33,797,37,4.97,21.54,26.0,Pakistan,Male,Retired
 ODI,Saeed Ajmal,Saeed Ajmal,PWT20,auto,82,82,3706,617.67,3339,117,5.41,28.54,31.68,Pakistan,Male,Retired
-ODI,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,auto,186,186,5780,963.33,5292,187,5.49,28.3,30.91,Pakistan,Male,Retired
+ODI,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,auto,205,205,6391,1065.17,5833,217,5.48,26.88,29.45,Pakistan,Male,Retired
 ODI,Saeed Ajmal,Saeed Ajmal,Player coverage A · ODI,auto,54,54,3160,526.67,2161,75,4.1,28.81,42.13,Pakistan,Male,Retired
 ODI,Saeed Ajmal,Saeed Ajmal,Player coverage B · ODI,auto,46,46,2676,446.0,1834,73,4.11,25.12,36.66,Pakistan,Male,Retired
 ODI,Saeed Ajmal,Saeed Ajmal,flappyodi,auto,150,150,7667,1277.83,6204,250,4.86,24.82,30.67,Pakistan,Male,Retired
@@ -6402,7 +6403,7 @@ ODI,Kazi Hossain,Shahadat Hossain,Player coverage A · ODI,auto,47,47,2754,459.0
 ODI,Kazi Hossain,Shahadat Hossain,Player coverage B · ODI,auto,53,53,2976,496.0,2959,62,5.97,47.73,48.0,Bangladesh,Male,Retired
 ODI,Shahbaz Ahmed,Shahbaz Ahmed,Player coverage A · ODI,auto,39,39,2297,382.83,2080,47,5.43,44.26,48.87,India,Male,Active
 ODI,Shahbaz Ahmed,Shahbaz Ahmed,Player coverage B · ODI,auto,61,61,3618,603.0,2927,78,4.85,37.53,46.38,India,Male,Active
-ODI,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,auto,17,17,574,95.67,604,18,6.31,33.56,31.89,Pakistan,Male,Active
+ODI,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,auto,34,34,1349,224.83,1508,47,6.71,32.09,28.7,Pakistan,Male,Active
 ODI,Shaheen Afridi,Shaheen Shah Afridi,KasiiODI,auto,1,1,48,8.0,43,5,5.38,8.6,9.6,Pakistan,Male,Active
 ODI,Shaheen Afridi,Shaheen Shah Afridi,Player coverage A · ODI,auto,48,48,2700,450.0,2463,85,5.47,28.98,31.76,Pakistan,Male,Active
 ODI,Shaheen Afridi,Shaheen Shah Afridi,Player coverage B · ODI,auto,51,51,2910,485.0,2645,95,5.45,27.84,30.63,Pakistan,Male,Active
@@ -6651,7 +6652,7 @@ ODI,Timm van der Gugten,T van der Gugten,Player coverage A · ODI,auto,76,76,447
 ODI,Timm van der Gugten,T van der Gugten,Player coverage B · ODI,auto,74,74,4388,731.33,3499,94,4.78,37.22,46.68,Netherlands,Male,Active
 ODI,Trent Boult,TA Boult,Dummy,auto,350,350,19548,3258.0,17742,632,5.45,28.07,30.93,New Zealand,Male,Active
 ODI,Trent Boult,TA Boult,Dummystrikeodi,auto,24,24,1219,203.17,1240,28,6.1,44.29,43.54,New Zealand,Male,Active
-ODI,Trent Boult,TA Boult,Phantom Strikers,auto,215,215,9612,1602.0,10127,336,6.32,30.14,28.61,New Zealand,Male,Active
+ODI,Trent Boult,TA Boult,Phantom Strikers,auto,232,232,10317,1719.5,10961,362,6.37,30.28,28.5,New Zealand,Male,Active
 ODI,Trent Boult,TA Boult,Phantom Strikers,balanced,21,21,1032,172.0,1028,35,5.98,29.37,29.49,New Zealand,Male,Active
 ODI,Trent Boult,TA Boult,Phantom Strikers,flat,15,15,630,105.0,677,22,6.45,30.77,28.64,New Zealand,Male,Active
 ODI,Trent Boult,TA Boult,Phantom Strikers,slow,4,4,179,29.83,125,4,4.19,31.25,44.75,New Zealand,Male,Active
@@ -6922,7 +6923,7 @@ ODI,Usman Rafiq,Usman Rafiq,Player coverage B · ODI,auto,82,82,4436,739.33,4225
 ODI,Usman Shinwari,Usman Shinwari,Player coverage A · ODI,auto,38,38,2280,380.0,2004,81,5.27,24.74,28.15,Pakistan,Male,Retired
 ODI,Usman Shinwari,Usman Shinwari,Player coverage B · ODI,auto,62,62,3640,606.67,3082,126,5.08,24.46,28.89,Pakistan,Male,Retired
 ODI,Usman Tariq,Usman Tariq,Dummystrikeodi,auto,24,24,845,140.83,752,22,5.34,34.18,38.41,Pakistan,Male,Active
-ODI,Usman Tariq,Usman Tariq,Phantom Strikers,auto,316,316,10421,1736.83,9099,277,5.24,32.85,37.62,Pakistan,Male,Active
+ODI,Usman Tariq,Usman Tariq,Phantom Strikers,auto,333,333,10965,1827.5,9653,288,5.28,33.52,38.07,Pakistan,Male,Active
 ODI,Usman Tariq,Usman Tariq,Phantom Strikers,flat,15,15,448,74.67,404,6,5.41,67.33,74.67,Pakistan,Male,Active
 ODI,Usman Tariq,Usman Tariq,Phantom Strikers,slow,4,4,120,20.0,83,3,4.15,27.67,40.0,Pakistan,Male,Active
 ODI,Usman Tariq,Usman Tariq,Player coverage A · ODI,auto,43,43,2368,394.67,1761,70,4.46,25.16,33.83,Pakistan,Male,Active
@@ -7414,6 +7415,7 @@ T20,Alex Griffiths,A Griffiths,Player coverage A · T20,auto,42,42,934,155.67,11
 T20,Alex Griffiths,A Griffiths,Player coverage B · T20,auto,38,38,874,145.67,1031,28,7.08,36.82,31.21,England,Female,Active
 T20,Alex Griffiths,A Griffiths,Somerset Women,auto,121,121,1881,313.5,2622,74,8.36,35.43,25.42,England,Female,Active
 T20,Alex Griffiths,A Griffiths,Western Storm Women,auto,44,44,653,108.83,878,20,8.07,43.9,32.65,England,Female,Active
+T20,Anju Gurung,A Gurung,Bhutan Women,auto,15,15,294,49.0,466,16,9.51,29.13,18.38,Bhutan,Female,Active
 T20,Anju Gurung,A Gurung,Falcons Women,auto,52,52,1099,183.17,1485,49,8.11,30.31,22.43,Bhutan,Female,Active
 T20,Anju Gurung,A Gurung,Player coverage A · T20,auto,112,112,2613,435.5,2278,117,5.23,19.47,22.33,Bhutan,Female,Active
 T20,Anju Gurung,A Gurung,Player coverage B · T20,auto,136,136,3144,524.0,2772,162,5.29,17.11,19.41,Bhutan,Female,Active
@@ -7560,8 +7562,9 @@ T20,Andrew Symonds,A Symonds,IF-1,auto,1,1,12,2.0,10,0,5.0,,,Australia,Male,Reti
 T20,Andrew Symonds,A Symonds,IH-ODI-1,auto,1,1,6,1.0,17,1,17.0,17.0,6.0,Australia,Male,Retired
 T20,Andrew Symonds,A Symonds,IH-T20-1,auto,31,31,469,78.17,816,14,10.44,58.29,33.5,Australia,Male,Retired
 T20,Andrew Symonds,A Symonds,IH-T20-1,balanced,1,1,18,3.0,12,2,4.0,6.0,9.0,Australia,Male,Retired
-T20,Andrew Symonds,A Symonds,Inferno Hawks,auto,72,72,1221,203.5,2010,41,9.88,49.02,29.78,Australia,Male,Retired
-T20,Andrew Symonds,A Symonds,Inferno Hawks,flat,24,24,420,70.0,679,15,9.7,45.27,28.0,Australia,Male,Retired
+T20,Andrew Symonds,A Symonds,Inferno Hawks,auto,86,86,1450,241.67,2421,53,10.02,45.68,27.36,Australia,Male,Retired
+T20,Andrew Symonds,A Symonds,Inferno Hawks,balanced,1,1,6,1.0,10,0,10.0,,,Australia,Male,Retired
+T20,Andrew Symonds,A Symonds,Inferno Hawks,flat,25,25,444,74.0,711,18,9.61,39.5,24.67,Australia,Male,Retired
 T20,Andrew Symonds,A Symonds,Inferno Hawks,green,2,2,18,3.0,17,0,5.67,,,Australia,Male,Retired
 T20,Andrew Symonds,A Symonds,Inferno Hawks,turner,9,9,158,26.33,246,3,9.34,82.0,52.67,Australia,Male,Retired
 T20,Andrew Symonds,A Symonds,Player coverage A · T20,auto,274,274,6088,1014.67,7778,273,7.67,28.49,22.3,Australia,Male,Retired
@@ -7587,7 +7590,7 @@ T20,Amanda-Jade Wellington,A Wellington,cd20,slow,7,7,151,25.17,186,12,7.39,15.5
 T20,Amanda-Jade Wellington,A Wellington,cd20,turner,22,22,476,79.33,729,28,9.19,26.04,17.0,Australia,Female,Active
 T20,Amanda-Jade Wellington,A Wellington,nambia,auto,54,54,1218,203.0,1607,73,7.92,22.01,16.68,Australia,Female,Active
 T20,Amanda-Jade Wellington,A Wellington,nambia,green,7,7,163,27.17,218,8,8.02,27.25,20.38,Australia,Female,Active
-T20,Adam Zampa,A Zampa,Australia,auto,96,96,2225,370.83,2965,136,8.0,21.8,16.36,Australia,Male,Active
+T20,Adam Zampa,A Zampa,Australia,auto,126,126,2927,487.83,3809,183,7.81,20.81,15.99,Australia,Male,Active
 T20,Adam Zampa,A Zampa,Australia,slow,1,1,24,4.0,22,2,5.5,11.0,12.0,Australia,Male,Active
 T20,Adam Zampa,A Zampa,Australia Goat,auto,12,12,260,43.33,285,18,6.58,15.83,14.44,Australia,Male,Active
 T20,Adam Zampa,A Zampa,Australia Goat,slow,1,1,19,3.17,24,1,7.58,24.0,19.0,Australia,Male,Active
@@ -7653,7 +7656,8 @@ T20,Athapaththu Athapaththu,AC Jayangani,Sydney Thunder Women,auto,119,119,2603,
 T20,Amelia Kerr,AC Kerr,MI London Women,auto,89,89,2007,334.5,2204,117,6.59,18.84,17.15,New Zealand,Female,Active
 T20,Amelia Kerr,AC Kerr,Mumbai Indians Women,auto,152,152,3467,577.83,4270,201,7.39,21.24,17.25,New Zealand,Female,Active
 T20,Amelia Kerr,AC Kerr,Sydney Sixers Women,auto,112,112,2505,417.5,2734,170,6.55,16.08,14.74,New Zealand,Female,Active
-T20,Amelia Kerr,AC Kerr,Vortex CC,auto,106,106,2372,395.33,3406,107,8.62,31.83,22.17,New Zealand,Female,Active
+T20,Amelia Kerr,AC Kerr,Vortex CC,auto,111,111,2480,413.33,3604,109,8.72,33.06,22.75,New Zealand,Female,Active
+T20,Amelia Kerr,AC Kerr,Vortex CC,flat,16,16,353,58.83,539,19,9.16,28.37,18.58,New Zealand,Female,Active
 T20,Amelia Kerr,AC Kerr,nv,auto,3,3,72,12.0,93,1,7.75,93.0,72.0,New Zealand,Female,Active
 T20,AC Lenham,AC Lenham,Player coverage A · T20,auto,312,312,7018,1169.67,8580,336,7.34,25.54,20.89,England,Male,Active
 T20,AC Lenham,AC Lenham,Player coverage B · T20,auto,294,294,6612,1102.0,8155,336,7.4,24.27,19.68,England,Male,Active
@@ -7674,9 +7678,9 @@ T20,Angelo Mathews,AD Mathews,Kandy Royals,auto,9,9,108,18.0,134,7,7.44,19.14,15
 T20,Angelo Mathews,AD Mathews,Player coverage A · T20,auto,229,229,4355,725.83,5530,235,7.62,23.53,18.53,Sri Lanka,Male,Active
 T20,Angelo Mathews,AD Mathews,Player coverage B · T20,auto,252,252,4715,785.83,5795,239,7.37,24.25,19.73,Sri Lanka,Male,Active
 T20,Andre Russell,AD Russell,Abu Dhabi Knight Riders,auto,81,81,1252,208.67,1981,80,9.49,24.76,15.65,West Indies,Male,Active
-T20,Andre Russell,AD Russell,Adolf CC,auto,121,121,1543,257.17,2526,71,9.82,35.58,21.73,West Indies,Male,Active
+T20,Andre Russell,AD Russell,Adolf CC,auto,124,124,1573,262.17,2566,71,9.79,36.14,22.15,West Indies,Male,Active
 T20,Andre Russell,AD Russell,Adolf CC,balanced,3,3,36,6.0,58,2,9.67,29.0,18.0,West Indies,Male,Active
-T20,Andre Russell,AD Russell,Adolf CC,flat,7,7,85,14.17,128,1,9.04,128.0,85.0,West Indies,Male,Active
+T20,Andre Russell,AD Russell,Adolf CC,flat,22,22,319,53.17,573,9,10.78,63.67,35.44,West Indies,Male,Active
 T20,Andre Russell,AD Russell,Best,auto,86,86,1195,199.17,2166,60,10.88,36.1,19.92,West Indies,Male,Active
 T20,Andre Russell,AD Russell,Best,flat,1,1,18,3.0,30,2,10.0,15.0,9.0,West Indies,Male,Active
 T20,Andre Russell,AD Russell,Jamaica Kingsmen,auto,121,121,2383,397.17,3424,156,8.62,21.95,15.28,West Indies,Male,Active
@@ -7858,7 +7862,7 @@ T20,Axar Patel,AR Patel,Celestial Dragons,flat,7,7,126,21.0,192,5,9.14,38.4,25.2
 T20,Axar Patel,AR Patel,Celestial Dragons,turner,14,14,241,40.17,284,13,7.07,21.85,18.54,India,Male,Active
 T20,Axar Patel,AR Patel,Delhi Capitals,auto,313,313,7467,1244.5,10514,245,8.45,42.91,30.48,India,Male,Active
 T20,Axar Patel,AR Patel,Delhi Capitals All-time,auto,2,2,36,6.0,41,2,6.83,20.5,18.0,India,Male,Active
-T20,Axar Patel,AR Patel,India,auto,510,510,11280,1880.0,14635,499,7.78,29.33,22.61,India,Male,Active
+T20,Axar Patel,AR Patel,India,auto,525,525,11628,1938.0,15119,524,7.8,28.85,22.19,India,Male,Active
 T20,Axar Patel,AR Patel,India,balanced,15,15,324,54.0,436,16,8.07,27.25,20.25,India,Male,Active
 T20,Axar Patel,AR Patel,India,flat,69,69,1554,259.0,2141,56,8.27,38.23,27.75,India,Male,Active
 T20,Axar Patel,AR Patel,India,turner,45,45,954,159.0,1136,45,7.14,25.24,21.2,India,Male,Active
@@ -7897,11 +7901,11 @@ T20,Alpesh Ramjani,AR Ramjani,SC-T20,flat,1,1,24,4.0,25,3,6.25,8.33,8.0,Uganda,M
 T20,Alpesh Ramjani,AR Ramjani,SC-T20,green,1,1,24,4.0,40,1,10.0,40.0,24.0,Uganda,Male,Active
 T20,Alpesh Ramjani,AR Ramjani,SUPER CONQUERORS,auto,8,8,192,32.0,167,10,5.22,16.7,19.2,Uganda,Male,Active
 T20,Alpesh Ramjani,AR Ramjani,SUPER CONQUERORS,slow,1,1,24,4.0,26,0,6.5,,,Uganda,Male,Active
-T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,auto,423,423,9978,1663.0,10876,582,6.54,18.69,17.14,Uganda,Male,Active
+T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,auto,501,501,11806,1967.67,13120,678,6.67,19.35,17.41,Uganda,Male,Active
 T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,balanced,15,15,360,60.0,511,24,8.52,21.29,15.0,Uganda,Male,Active
-T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,flat,1,1,24,4.0,19,1,4.75,19.0,24.0,Uganda,Male,Active
-T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,green,15,15,349,58.17,381,18,6.55,21.17,19.39,Uganda,Male,Active
-T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,turner,16,16,378,63.0,393,22,6.24,17.86,17.18,Uganda,Male,Active
+T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,flat,21,21,482,80.33,673,20,8.38,33.65,24.1,Uganda,Male,Active
+T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,green,16,16,373,62.17,417,18,6.71,23.17,20.72,Uganda,Male,Active
+T20,Alpesh Ramjani,AR Ramjani,Super Conquerors,turner,17,17,396,66.0,418,22,6.33,19.0,18.0,Uganda,Male,Active
 T20,Angela Reakes,AR Reakes,Player coverage A · T20,auto,102,102,1977,329.5,2162,104,6.56,20.79,19.01,Australia,Female,Retired
 T20,Angela Reakes,AR Reakes,Player coverage B · T20,auto,108,108,2111,351.83,2309,111,6.56,20.8,19.02,Australia,Female,Retired
 T20,AR Schaw,AR Schaw,Player coverage A · T20,auto,301,301,6617,1102.83,9132,346,8.28,26.39,19.12,New Zealand,Male,Active
@@ -8008,10 +8012,11 @@ T20,Aayan Khan,Aayan Afzal Khan,Gulf Giants,auto,115,115,2285,380.83,2307,129,6.
 T20,Aayan Khan,Aayan Afzal Khan,Player coverage A · T20,auto,251,251,5958,993.0,6357,383,6.4,16.6,15.56,United Arab Emirates,Male,Active
 T20,Aayan Khan,Aayan Afzal Khan,Player coverage B · T20,auto,237,237,5665,944.17,6092,358,6.45,17.02,15.82,United Arab Emirates,Male,Active
 T20,Muhammad Afridi,Abbas Afridi,Karachi Kings,auto,118,118,2554,425.67,3950,197,9.28,20.05,12.96,Pakistan,Male,Active
-T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,auto,272,272,4900,816.67,8087,337,9.9,24.0,14.54,Pakistan,Male,Active
+T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,auto,375,375,6779,1129.83,11280,493,9.98,22.88,13.75,Pakistan,Male,Active
 T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,balanced,89,89,1523,253.83,2544,103,10.02,24.7,14.79,Pakistan,Male,Active
-T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,flat,146,146,2551,425.17,4709,178,11.08,26.46,14.33,Pakistan,Male,Active
-T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,turner,30,30,497,82.83,792,24,9.56,33.0,20.71,Pakistan,Male,Active
+T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,flat,148,148,2593,432.17,4761,184,11.02,25.88,14.09,Pakistan,Male,Active
+T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,green,1,1,23,3.83,27,4,7.04,6.75,5.75,Pakistan,Male,Active
+T20,Muhammad Afridi,Abbas Afridi,Phantom Strikers,turner,31,31,509,84.83,808,26,9.52,31.08,19.58,Pakistan,Male,Active
 T20,Muhammad Afridi,Abbas Afridi,Player coverage A · T20,auto,242,242,5485,914.17,6994,396,7.65,17.66,13.85,Pakistan,Male,Active
 T20,Muhammad Afridi,Abbas Afridi,Player coverage B · T20,auto,249,249,5720,953.33,7448,400,7.81,18.62,14.3,Pakistan,Male,Active
 T20,Pappanayil Basith,Abdul Basith,Kerala,auto,28,28,261,43.5,365,13,8.39,28.08,20.08,India,Male,Active
@@ -8044,7 +8049,7 @@ T20,Abhiraj Singh,Abhiraj Singh,Player coverage A · T20,auto,135,135,2381,396.8
 T20,Abhiraj Singh,Abhiraj Singh,Player coverage B · T20,auto,156,156,2663,443.83,3131,163,7.05,19.21,16.34,Singapore,Male,Retired
 T20,Abhishek Sharma,Abhishek Sharma,Amrit,auto,9,9,96,16.0,121,2,7.56,60.5,48.0,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,Amrit,flat,2,2,12,2.0,26,0,13.0,,,India,Male,Active
-T20,Abhishek Sharma,Abhishek Sharma,India,auto,480,480,5712,952.0,9052,203,9.51,44.59,28.14,India,Male,Active
+T20,Abhishek Sharma,Abhishek Sharma,India,auto,493,493,5862,977.0,9350,207,9.57,45.17,28.32,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,India,balanced,14,14,162,27.0,241,10,8.93,24.1,16.2,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,India,flat,66,66,787,131.17,1257,35,9.58,35.91,22.49,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,India,turner,42,42,504,84.0,796,25,9.48,31.84,20.16,India,Male,Active
@@ -8059,11 +8064,11 @@ T20,Abhishek Sharma,Abhishek Sharma,SC-T20,balanced,1,1,6,1.0,15,0,15.0,,,India,
 T20,Abhishek Sharma,Abhishek Sharma,SC-T20,green,1,1,6,1.0,11,0,11.0,,,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,Shillong Dragons,auto,1,1,12,2.0,15,0,7.5,,,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,Sunrisers Hyderabad,auto,297,297,3868,644.67,6105,121,9.47,50.45,31.97,India,Male,Active
-T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,auto,321,321,3508,584.67,5732,101,9.8,56.75,34.73,India,Male,Active
+T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,auto,372,372,3992,665.33,6599,112,9.92,58.92,35.64,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,balanced,11,11,126,21.0,255,2,12.14,127.5,63.0,India,Male,Active
-T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,flat,1,1,12,2.0,14,1,7.0,14.0,12.0,India,Male,Active
-T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,green,10,10,96,16.0,157,1,9.81,157.0,96.0,India,Male,Active
-T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,turner,9,9,90,15.0,180,3,12.0,60.0,30.0,India,Male,Active
+T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,flat,8,8,84,14.0,143,5,10.21,28.6,16.8,India,Male,Active
+T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,green,11,11,102,17.0,166,1,9.76,166.0,102.0,India,Male,Active
+T20,Abhishek Sharma,Abhishek Sharma,Super Conquerors,turner,10,10,114,19.0,229,4,12.05,57.25,28.5,India,Male,Active
 T20,Abhishek Sharma,Abhishek Sharma,grenin bkl,auto,3,3,27,4.5,23,1,5.11,23.0,27.0,India,Male,Active
 T20,Abrar Ahmed,Abrar Ahmed,DummyT20,auto,7,7,162,27.0,236,4,8.74,59.0,40.5,Pakistan,Male,Active
 T20,Abrar Ahmed,Abrar Ahmed,Pakistan,auto,41,41,949,158.17,1330,45,8.41,29.56,21.09,Pakistan,Male,Active
@@ -8246,8 +8251,9 @@ T20,Arafat Sunny,Arafat Sunny,Player coverage A · T20,auto,306,306,7143,1190.5,
 T20,Arafat Sunny,Arafat Sunny,Player coverage B · T20,auto,303,303,7050,1175.0,8404,378,7.15,22.23,18.65,Bangladesh,Male,Active
 T20,Archara Supriya,Archara Supriya,Player coverage A · T20,auto,152,152,3075,512.5,3070,187,5.99,16.42,16.44,United Arab Emirates,Female,Active
 T20,Archara Supriya,Archara Supriya,Player coverage B · T20,auto,135,135,2858,476.33,2863,162,6.01,17.67,17.64,United Arab Emirates,Female,Active
-T20,Arif Yaqoob,Arif Yaqoob,Inferno Hawks,auto,91,91,1940,323.33,2738,109,8.47,25.12,17.8,Pakistan,Male,Active
-T20,Arif Yaqoob,Arif Yaqoob,Inferno Hawks,flat,60,60,1289,214.83,1908,47,8.88,40.6,27.43,Pakistan,Male,Active
+T20,Arif Yaqoob,Arif Yaqoob,Inferno Hawks,auto,129,129,2756,459.33,4015,149,8.74,26.95,18.5,Pakistan,Male,Active
+T20,Arif Yaqoob,Arif Yaqoob,Inferno Hawks,balanced,1,1,24,4.0,20,3,5.0,6.67,8.0,Pakistan,Male,Active
+T20,Arif Yaqoob,Arif Yaqoob,Inferno Hawks,flat,61,61,1307,217.83,1946,48,8.93,40.54,27.23,Pakistan,Male,Active
 T20,Arif Yaqoob,Arif Yaqoob,Inferno Hawks,turner,30,30,648,108.0,891,47,8.25,18.96,13.79,Pakistan,Male,Active
 T20,Arif Yaqoob,Arif Yaqoob,Player coverage A · T20,auto,323,323,7289,1214.83,8244,465,6.79,17.73,15.68,Pakistan,Male,Active
 T20,Arif Yaqoob,Arif Yaqoob,Player coverage B · T20,auto,284,284,6555,1092.5,7490,455,6.86,16.46,14.41,Pakistan,Male,Active
@@ -8273,7 +8279,7 @@ T20,Arshdeep Singh,Arshdeep Singh,Blue Moon,auto,7,7,162,27.0,265,6,9.81,44.17,2
 T20,Arshdeep Singh,Arshdeep Singh,GreninDraft1,auto,47,47,856,142.67,1357,34,9.51,39.91,25.18,India,Male,Active
 T20,Arshdeep Singh,Arshdeep Singh,GreninDraft1,flat,1,1,18,3.0,29,1,9.67,29.0,18.0,India,Male,Active
 T20,Arshdeep Singh,Arshdeep Singh,GreninDraft1,turner,1,1,18,3.0,40,0,13.33,,,India,Male,Active
-T20,Arshdeep Singh,Arshdeep Singh,India,auto,507,507,11464,1910.67,18656,683,9.76,27.31,16.78,India,Male,Active
+T20,Arshdeep Singh,Arshdeep Singh,India,auto,522,522,11818,1969.67,19323,705,9.81,27.41,16.76,India,Male,Active
 T20,Arshdeep Singh,Arshdeep Singh,India,balanced,15,15,338,56.33,489,25,8.68,19.56,13.52,India,Male,Active
 T20,Arshdeep Singh,Arshdeep Singh,India,flat,69,69,1571,261.83,2544,99,9.72,25.7,15.87,India,Male,Active
 T20,Arshdeep Singh,Arshdeep Singh,India,turner,45,45,1011,168.5,1417,59,8.41,24.02,17.14,India,Male,Active
@@ -8356,17 +8362,18 @@ T20,Brendan Doggett,B Doggett,Player coverage A · T20,auto,314,314,6788,1131.33
 T20,Brendan Doggett,B Doggett,Player coverage B · T20,auto,287,287,6321,1053.5,8337,326,7.91,25.57,19.39,Australia,Male,Active
 T20,Bethan Ellis,B Ellis,Player coverage A · T20,auto,141,141,2695,449.17,2837,158,6.32,17.96,17.06,England,Female,Active
 T20,Bethan Ellis,B Ellis,Player coverage B · T20,auto,141,141,2644,440.67,2757,176,6.26,15.66,15.02,England,Female,Active
-T20,Brad Evans,B Evans,Celestial Dragons,auto,120,120,2495,415.83,4023,124,9.67,32.44,20.12,Zimbabwe,Male,Active
+T20,Brad Evans,B Evans,Celestial Dragons,auto,150,150,3060,510.0,5029,152,9.86,33.09,20.13,Zimbabwe,Male,Active
 T20,Brad Evans,B Evans,Celestial Dragons,balanced,45,45,1011,168.5,1591,56,9.44,28.41,18.05,Zimbabwe,Male,Active
-T20,Brad Evans,B Evans,Celestial Dragons,flat,15,15,349,58.17,602,19,10.35,31.68,18.37,Zimbabwe,Male,Active
+T20,Brad Evans,B Evans,Celestial Dragons,flat,21,21,445,74.17,832,21,11.22,39.62,21.19,Zimbabwe,Male,Active
 T20,Brad Evans,B Evans,Player coverage A · T20,auto,303,303,6919,1153.17,8861,578,7.68,15.33,11.97,Zimbabwe,Male,Active
 T20,Brad Evans,B Evans,Player coverage B · T20,auto,304,304,6924,1154.0,8664,500,7.51,17.33,13.85,Zimbabwe,Male,Active
 T20,Brad Evans,B Evans,cd20,auto,204,204,4374,729.0,7301,201,10.02,36.32,21.76,Zimbabwe,Male,Active
 T20,Brad Evans,B Evans,kanya,auto,259,259,5665,944.17,9820,296,10.4,33.18,19.14,Zimbabwe,Male,Active
 T20,Brad Evans,B Evans,nambia,auto,23,23,501,83.5,670,40,8.02,16.75,12.53,Zimbabwe,Male,Active
 T20,Brad Evans,B Evans,nambia,green,7,7,144,24.0,246,8,10.25,30.75,18.0,Zimbabwe,Male,Active
-T20,Binura Fernando,B Fernando,Inferno Hawks,auto,92,92,2046,341.0,2990,95,8.77,31.47,21.54,Sri Lanka,Male,Active
-T20,Binura Fernando,B Fernando,Inferno Hawks,flat,60,60,1410,235.0,2186,63,9.3,34.7,22.38,Sri Lanka,Male,Active
+T20,Binura Fernando,B Fernando,Inferno Hawks,auto,130,130,2905,484.17,4358,131,9.0,33.27,22.18,Sri Lanka,Male,Active
+T20,Binura Fernando,B Fernando,Inferno Hawks,balanced,1,1,12,2.0,27,1,13.5,27.0,12.0,Sri Lanka,Male,Active
+T20,Binura Fernando,B Fernando,Inferno Hawks,flat,61,61,1428,238.0,2230,63,9.37,35.4,22.67,Sri Lanka,Male,Active
 T20,Binura Fernando,B Fernando,Inferno Hawks,turner,30,30,711,118.5,1051,28,8.87,37.54,25.39,Sri Lanka,Male,Active
 T20,Binura Fernando,B Fernando,Player coverage A · T20,auto,240,240,5482,913.67,6101,311,6.68,19.62,17.63,Sri Lanka,Male,Active
 T20,Binura Fernando,B Fernando,Player coverage B · T20,auto,234,234,5384,897.33,6031,297,6.72,20.31,18.13,Sri Lanka,Male,Active
@@ -8725,7 +8732,7 @@ T20,Charlie Cassell,C Cassell,Player coverage A · T20,auto,26,26,233,38.83,350,
 T20,Charlie Cassell,C Cassell,Player coverage B · T20,auto,21,21,194,32.33,225,13,6.96,17.31,14.92,Scotland,Male,Active
 T20,Christabel Chatonzwa,C Chatonzwa,Player coverage A · T20,auto,170,170,3847,641.17,4169,209,6.5,19.95,18.41,Zimbabwe,Female,Active
 T20,Christabel Chatonzwa,C Chatonzwa,Player coverage B · T20,auto,130,130,2936,489.33,3115,178,6.37,17.5,16.49,Zimbabwe,Female,Active
-T20,Cooper Connolly,C Connolly,Australia,auto,95,95,1650,275.0,2266,84,8.24,26.98,19.64,Australia,Male,Active
+T20,Cooper Connolly,C Connolly,Australia,auto,125,125,2155,359.17,2960,105,8.24,28.19,20.52,Australia,Male,Active
 T20,Cooper Connolly,C Connolly,IF-1,auto,1,1,6,1.0,12,0,12.0,,,Australia,Male,Active
 T20,Cooper Connolly,C Connolly,IH-T20-1,auto,54,54,870,145.0,1429,29,9.86,49.28,30.0,Australia,Male,Active
 T20,Cooper Connolly,C Connolly,Inferno Hawks,auto,17,17,304,50.67,396,16,7.82,24.75,19.0,Australia,Male,Active
@@ -8741,11 +8748,11 @@ T20,Clayton Floyd,C Floyd,Player coverage B · T20,auto,292,292,6062,1010.33,769
 T20,Chamath Gomez,C Gomez,Player coverage A · T20,auto,259,259,5927,987.83,7656,323,7.75,23.7,18.35,Sri Lanka,Male,Active
 T20,Chamath Gomez,C Gomez,Player coverage B · T20,auto,275,275,6309,1051.5,8309,402,7.9,20.67,15.69,Sri Lanka,Male,Active
 T20,Chamath Gomez,C Gomez,Police Sports Club,auto,69,69,1271,211.83,1829,84,8.63,21.77,15.13,Sri Lanka,Male,Active
-T20,Cameron Green,C Green,Australia,auto,91,91,1392,232.0,2280,85,9.83,26.82,16.38,Australia,Male,Active
+T20,Cameron Green,C Green,Australia,auto,121,121,1818,303.0,2871,99,9.48,29.0,18.36,Australia,Male,Active
 T20,Cameron Green,C Green,Australia,slow,1,1,18,3.0,24,1,8.0,24.0,18.0,Australia,Male,Active
 T20,Cameron Green,C Green,IE20,auto,64,64,777,129.5,1343,35,10.37,38.37,22.2,Australia,Male,Active
 T20,Cameron Green,C Green,IE20,flat,3,3,36,6.0,51,3,8.5,17.0,12.0,Australia,Male,Active
-T20,Cameron Green,C Green,Imperial Eagles,auto,153,153,1977,329.5,3404,100,10.33,34.04,19.77,Australia,Male,Active
+T20,Cameron Green,C Green,Imperial Eagles,auto,185,185,2398,399.67,4282,117,10.71,36.6,20.5,Australia,Male,Active
 T20,Cameron Green,C Green,Imperial Eagles,flat,1,1,12,2.0,25,1,12.5,25.0,12.0,Australia,Male,Active
 T20,Cameron Green,C Green,Kolkata Knight Riders,auto,319,319,4554,759.0,8277,184,10.91,44.98,24.75,Australia,Male,Active
 T20,Cameron Green,C Green,Nurul wala team,auto,1,1,24,4.0,41,1,10.25,41.0,24.0,Australia,Male,Active
@@ -9144,8 +9151,9 @@ T20,Damodar Daesrath,D Daesrath,Player coverage B · T20,auto,74,74,933,155.5,99
 T20,Dian Forrester,D Forrester,IH-ODI-1,auto,1,1,18,3.0,16,1,5.33,16.0,18.0,South Africa,Male,Active
 T20,Dian Forrester,D Forrester,IH-T20-1,auto,51,51,658,109.67,1012,31,9.23,32.65,21.23,South Africa,Male,Active
 T20,Dian Forrester,D Forrester,IH-T20-1,balanced,2,2,36,6.0,64,1,10.67,64.0,36.0,South Africa,Male,Active
-T20,Dian Forrester,D Forrester,Inferno Hawks,auto,48,48,761,126.83,1109,33,8.74,33.61,23.06,South Africa,Male,Active
-T20,Dian Forrester,D Forrester,Inferno Hawks,flat,39,39,651,108.5,1128,20,10.4,56.4,32.55,South Africa,Male,Active
+T20,Dian Forrester,D Forrester,Inferno Hawks,auto,73,73,1146,191.0,1715,47,8.98,36.49,24.38,South Africa,Male,Active
+T20,Dian Forrester,D Forrester,Inferno Hawks,balanced,1,1,18,3.0,24,3,8.0,8.0,6.0,South Africa,Male,Active
+T20,Dian Forrester,D Forrester,Inferno Hawks,flat,40,40,669,111.5,1174,20,10.53,58.7,33.45,South Africa,Male,Active
 T20,Dian Forrester,D Forrester,Inferno Hawks,turner,23,23,402,67.0,592,15,8.84,39.47,26.8,South Africa,Male,Active
 T20,Dian Forrester,D Forrester,Joburg Super Kings,auto,85,85,1161,193.5,1622,57,8.38,28.46,20.37,South Africa,Male,Active
 T20,Dian Forrester,D Forrester,Kasii CC,auto,7,7,94,15.67,138,1,8.81,138.0,94.0,South Africa,Male,Active
@@ -9258,7 +9266,7 @@ T20,David Wiese,D Wiese,Rotterdam Dockers,auto,98,98,1846,307.67,2560,117,8.32,2
 T20,Desi Wulandari,D Wulandari,Player coverage A · T20,auto,19,19,260,43.33,318,13,7.34,24.46,20.0,Indonesia,Female,Active
 T20,Desi Wulandari,D Wulandari,Player coverage B · T20,auto,13,13,138,23.0,195,3,8.48,65.0,46.0,Indonesia,Female,Active
 T20,Dane van Niekerk,D van Niekerk,IE20,auto,12,12,246,41.0,328,6,8.0,54.67,41.0,South Africa,Female,Active
-T20,Dane van Niekerk,D van Niekerk,Imperial Eagles,auto,159,159,3400,566.67,4592,169,8.1,27.17,20.12,South Africa,Female,Active
+T20,Dane van Niekerk,D van Niekerk,Imperial Eagles,auto,191,191,4075,679.17,5727,194,8.43,29.52,21.01,South Africa,Female,Active
 T20,Dane van Niekerk,D van Niekerk,Imperial Eagles,flat,1,1,21,3.5,24,2,6.86,12.0,10.5,South Africa,Female,Active
 T20,Dane van Niekerk,D van Niekerk,Player coverage A · T20,auto,72,72,1670,278.33,1428,110,5.13,12.98,15.18,South Africa,Female,Active
 T20,Dane van Niekerk,D van Niekerk,Player coverage B · T20,auto,76,76,1767,294.5,1678,107,5.7,15.68,16.51,South Africa,Female,Active
@@ -9325,11 +9333,11 @@ T20,Darshan Nalkande,DG Nalkande,DummyT20,auto,26,26,337,56.17,578,15,10.29,38.5
 T20,Darshan Nalkande,DG Nalkande,DummyT20,turner,6,6,75,12.5,113,7,9.04,16.14,10.71,India,Male,Active
 T20,Darshan Nalkande,DG Nalkande,Gujarat Titans All-time,auto,5,5,102,17.0,159,9,9.35,17.67,11.33,India,Male,Active
 T20,Darshan Nalkande,DG Nalkande,Gujarat Titans All-time,flat,1,1,24,4.0,50,2,12.5,25.0,12.0,India,Male,Active
-T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,auto,1433,1433,20699,3449.83,33339,1568,9.66,21.26,13.2,India,Male,Active
+T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,auto,1534,1534,22290,3715.0,35991,1681,9.69,21.41,13.26,India,Male,Active
 T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,balanced,89,89,1150,191.67,1878,72,9.8,26.08,15.97,India,Male,Active
-T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,flat,162,162,2172,362.0,3889,147,10.74,26.46,14.78,India,Male,Active
-T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,green,7,7,84,14.0,137,7,9.79,19.57,12.0,India,Male,Active
-T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,turner,29,29,373,62.17,591,27,9.51,21.89,13.81,India,Male,Active
+T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,flat,211,211,2960,493.33,5417,197,10.98,27.5,15.03,India,Male,Active
+T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,green,8,8,108,18.0,179,8,9.94,22.38,13.5,India,Male,Active
+T20,Darshan Nalkande,DG Nalkande,Phantom Strikers,turner,30,30,385,64.17,612,27,9.54,22.67,14.26,India,Male,Active
 T20,Darshan Nalkande,DG Nalkande,Player coverage A · T20,auto,300,300,6648,1108.0,8116,588,7.32,13.8,11.31,India,Male,Active
 T20,Darshan Nalkande,DG Nalkande,Player coverage B · T20,auto,306,306,6777,1129.5,8601,522,7.61,16.48,12.98,India,Male,Active
 T20,Darshan Nalkande,DG Nalkande,StrikeODI,auto,6,6,90,15.0,132,8,8.8,16.5,11.25,India,Male,Active
@@ -9463,8 +9471,8 @@ T20,David Grant,DMK Grant,Player coverage B · T20,auto,306,306,7167,1194.5,9119
 T20,Delray Rawlins,DMW Rawlins,DummyT20,auto,93,93,1471,245.17,1889,91,7.7,20.76,16.16,Bermuda,Male,Active
 T20,Delray Rawlins,DMW Rawlins,DummyT20,flat,6,6,90,15.0,97,6,6.47,16.17,15.0,Bermuda,Male,Active
 T20,Delray Rawlins,DMW Rawlins,DummyT20,turner,1,1,18,3.0,14,0,4.67,,,Bermuda,Male,Active
-T20,Delray Rawlins,DMW Rawlins,Phantom Strikers,auto,354,354,5589,931.5,7944,267,8.53,29.75,20.93,Bermuda,Male,Active
-T20,Delray Rawlins,DMW Rawlins,Phantom Strikers,flat,13,13,198,33.0,296,11,8.97,26.91,18.0,Bermuda,Male,Active
+T20,Delray Rawlins,DMW Rawlins,Phantom Strikers,auto,438,438,7026,1171.0,10042,340,8.58,29.54,20.66,Bermuda,Male,Active
+T20,Delray Rawlins,DMW Rawlins,Phantom Strikers,flat,40,40,640,106.67,962,27,9.02,35.63,23.7,Bermuda,Male,Active
 T20,Delray Rawlins,DMW Rawlins,Player coverage A · T20,auto,290,290,6384,1064.0,7547,408,7.09,18.5,15.65,Bermuda,Male,Active
 T20,Delray Rawlins,DMW Rawlins,Player coverage B · T20,auto,295,295,6522,1087.0,7824,376,7.2,20.81,17.35,Bermuda,Male,Active
 T20,Delray Rawlins,DMW Rawlins,Punit,auto,316,316,5663,943.83,8135,267,8.62,30.47,21.21,Bermuda,Male,Active
@@ -9672,7 +9680,7 @@ T20,Ellyse Perry,EA Perry,Birmingham Phoenix Women,auto,56,56,961,160.17,1210,46
 T20,Ellyse Perry,EA Perry,Player coverage A · T20,auto,45,45,1055,175.83,1041,54,5.92,19.28,19.54,Australia,Female,Active
 T20,Ellyse Perry,EA Perry,Player coverage B · T20,auto,58,58,1344,224.0,1384,61,6.18,22.69,22.03,Australia,Female,Active
 T20,Ellyse Perry,EA Perry,SC-T20,auto,29,29,465,77.5,737,13,9.51,56.69,35.77,Australia,Female,Active
-T20,Ellyse Perry,EA Perry,Super Conquerors,auto,20,20,318,53.0,542,18,10.23,30.11,17.67,Australia,Female,Active
+T20,Ellyse Perry,EA Perry,Super Conquerors,auto,22,22,360,60.0,635,18,10.58,35.28,20.0,Australia,Female,Active
 T20,Ellyse Perry,EA Perry,Sydney Sixers Women,auto,56,56,890,148.33,1229,36,8.29,34.14,24.72,Australia,Female,Active
 T20,Ellyse Perry,EA Perry,gg3,auto,24,24,393,65.5,698,20,10.66,34.9,19.65,Australia,Female,Active
 T20,Elizabeth Russell,EA Russell,Player coverage A · T20,auto,311,311,7291,1215.17,10028,335,8.25,29.93,21.76,England,Male,Retired
@@ -9980,7 +9988,7 @@ T20,Grant Elliott,GD Elliott,Player coverage B · T20,auto,282,282,6159,1026.5,8
 T20,Glenn McGrath,GD McGrath,AusODI,auto,2,2,36,6.0,35,1,5.83,35.0,36.0,Australia,Male,Retired
 T20,Glenn McGrath,GD McGrath,IE20,auto,56,56,832,138.67,1221,37,8.81,33.0,22.49,Australia,Male,Retired
 T20,Glenn McGrath,GD McGrath,IE20,flat,3,3,48,8.0,86,2,10.75,43.0,24.0,Australia,Male,Retired
-T20,Glenn McGrath,GD McGrath,Imperial Eagles,auto,158,158,2339,389.83,3419,94,8.77,36.37,24.88,Australia,Male,Retired
+T20,Glenn McGrath,GD McGrath,Imperial Eagles,auto,191,191,2839,473.17,4340,114,9.17,38.07,24.9,Australia,Male,Retired
 T20,Glenn McGrath,GD McGrath,Imperial Eagles,flat,1,1,18,3.0,45,1,15.0,45.0,18.0,Australia,Male,Retired
 T20,Glenn McGrath,GD McGrath,Player coverage A · T20,auto,324,324,7504,1250.67,9136,395,7.3,23.13,19.0,Australia,Male,Retired
 T20,Glenn McGrath,GD McGrath,Player coverage B · T20,auto,281,281,6562,1093.67,7988,325,7.3,24.58,20.19,Australia,Male,Retired
@@ -10273,11 +10281,11 @@ T20,Hayley Matthews,HK Matthews,Barbados Royals Women,auto,45,45,1046,174.33,114
 T20,Hayley Matthews,HK Matthews,Loughborough Lightning Women,auto,111,111,2411,401.83,2682,173,6.67,15.5,13.94,West Indies,Female,Active
 T20,Hayley Matthews,HK Matthews,MI London Women,auto,89,89,1959,326.5,2344,114,7.18,20.56,17.18,West Indies,Female,Active
 T20,Hayley Matthews,HK Matthews,Mumbai Indians Women,auto,152,152,3417,569.5,4761,196,8.36,24.29,17.43,West Indies,Female,Active
-T20,Hayley Matthews,HK Matthews,Phantom Strikers,auto,1770,1770,39679,6613.17,61967,2176,9.37,28.48,18.23,West Indies,Female,Active
+T20,Hayley Matthews,HK Matthews,Phantom Strikers,auto,1867,1867,41859,6976.5,65532,2304,9.39,28.44,18.17,West Indies,Female,Active
 T20,Hayley Matthews,HK Matthews,Phantom Strikers,balanced,105,105,2323,387.17,3441,143,8.89,24.06,16.24,West Indies,Female,Active
-T20,Hayley Matthews,HK Matthews,Phantom Strikers,flat,165,165,3738,623.0,6359,208,10.21,30.57,17.97,West Indies,Female,Active
-T20,Hayley Matthews,HK Matthews,Phantom Strikers,green,7,7,157,26.17,236,10,9.02,23.6,15.7,West Indies,Female,Active
-T20,Hayley Matthews,HK Matthews,Phantom Strikers,turner,46,46,1056,176.0,1500,67,8.52,22.39,15.76,West Indies,Female,Active
+T20,Hayley Matthews,HK Matthews,Phantom Strikers,flat,212,212,4814,802.33,8379,261,10.44,32.1,18.44,West Indies,Female,Active
+T20,Hayley Matthews,HK Matthews,Phantom Strikers,green,8,8,181,30.17,270,12,8.95,22.5,15.08,West Indies,Female,Active
+T20,Hayley Matthews,HK Matthews,Phantom Strikers,turner,47,47,1068,178.0,1516,67,8.52,22.63,15.94,West Indies,Female,Active
 T20,Hayley Matthews,HK Matthews,StrikeODI,auto,6,6,134,22.33,212,4,9.49,53.0,33.5,West Indies,Female,Active
 T20,Hayley Matthews,HK Matthews,StrikeT20,auto,110,110,2453,408.83,4092,124,10.01,33.0,19.78,West Indies,Female,Active
 T20,Hayley Matthews,HK Matthews,StrikeT20,balanced,27,27,603,100.5,983,21,9.78,46.81,28.71,West Indies,Female,Active
@@ -10474,9 +10482,9 @@ T20,Inoka Ranaweera,I Ranaweera,PWT20,auto,658,658,14933,2488.83,22080,773,8.87,
 T20,Inoka Ranaweera,I Ranaweera,PWT20,balanced,1,1,24,4.0,48,1,12.0,48.0,24.0,Sri Lanka,Female,Active
 T20,Inoka Ranaweera,I Ranaweera,PWT20,flat,21,21,475,79.17,870,20,10.99,43.5,23.75,Sri Lanka,Female,Active
 T20,Inoka Ranaweera,I Ranaweera,PWT20,turner,28,28,644,107.33,995,34,9.27,29.26,18.94,Sri Lanka,Female,Active
-T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,auto,1718,1718,38515,6419.17,57576,1938,8.97,29.71,19.87,Sri Lanka,Female,Active
-T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,balanced,61,61,1391,231.83,2204,80,9.51,27.55,17.39,Sri Lanka,Female,Active
-T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,flat,165,165,3738,623.0,6330,161,10.16,39.32,23.22,Sri Lanka,Female,Active
+T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,auto,1818,1818,40749,6791.5,61224,2061,9.01,29.71,19.77,Sri Lanka,Female,Active
+T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,balanced,62,62,1409,234.83,2231,81,9.5,27.54,17.4,Sri Lanka,Female,Active
+T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,flat,172,172,3888,648.0,6581,168,10.16,39.17,23.14,Sri Lanka,Female,Active
 T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,green,15,15,333,55.5,440,19,7.93,23.16,17.53,Sri Lanka,Female,Active
 T20,Inoka Ranaweera,I Ranaweera,Phantom Wolves,turner,105,105,2365,394.17,3772,130,9.57,29.02,18.19,Sri Lanka,Female,Active
 T20,Inoka Ranaweera,I Ranaweera,Player coverage A · T20,auto,156,156,3640,606.67,3190,277,5.26,11.52,13.14,Sri Lanka,Female,Active
@@ -10982,11 +10990,11 @@ T20,Jasprit Bumrah,JJ Bumrah,SC-T20,balanced,2,2,48,8.0,44,6,5.5,7.33,8.0,India,
 T20,Jasprit Bumrah,JJ Bumrah,SC-T20,flat,1,1,24,4.0,30,3,7.5,10.0,8.0,India,Male,Active
 T20,Jasprit Bumrah,JJ Bumrah,SC-T20,green,1,1,23,3.83,32,1,8.35,32.0,23.0,India,Male,Active
 T20,Jasprit Bumrah,JJ Bumrah,Selectors's XI,auto,17,17,390,65.0,485,26,7.46,18.65,15.0,India,Male,Active
-T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,auto,512,512,11452,1908.67,15220,496,7.97,30.69,23.09,India,Male,Active
+T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,auto,590,590,13157,2192.83,17636,564,8.04,31.27,23.33,India,Male,Active
 T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,balanced,17,17,400,66.67,584,11,8.76,53.09,36.36,India,Male,Active
-T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,flat,1,1,24,4.0,16,1,4.0,16.0,24.0,India,Male,Active
-T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,green,15,15,330,55.0,397,17,7.22,23.35,19.41,India,Male,Active
-T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,turner,16,16,376,62.67,477,17,7.61,28.06,22.12,India,Male,Active
+T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,flat,19,19,428,71.33,695,23,9.74,30.22,18.61,India,Male,Active
+T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,green,16,16,354,59.0,417,20,7.07,20.85,17.7,India,Male,Active
+T20,Jasprit Bumrah,JJ Bumrah,Super Conquerors,turner,17,17,394,65.67,500,19,7.61,26.32,20.74,India,Male,Active
 T20,Jasprit Bumrah,JJ Bumrah,Testing,auto,136,136,3143,523.83,3864,182,7.38,21.23,17.27,India,Male,Active
 T20,Jasprit Bumrah,JJ Bumrah,Testing,flat,1,1,24,4.0,28,0,7.0,,,India,Male,Active
 T20,Jasprit Bumrah,JJ Bumrah,amrit99,auto,1,1,24,4.0,41,0,10.25,,,India,Male,Active
@@ -11099,8 +11107,9 @@ T20,Jonathan Holland,JM Holland,Player coverage B · T20,auto,285,285,6497,1082.
 T20,Joshua James,JM James,Antigua and Barbuda Falcons,auto,124,124,1873,312.17,2716,160,8.7,16.98,11.71,West Indies,Male,Active
 T20,Joshua James,JM James,IH-T20-1,auto,69,69,1059,176.5,1800,65,10.2,27.69,16.29,West Indies,Male,Active
 T20,Joshua James,JM James,IH-T20-1,balanced,1,1,24,4.0,33,1,8.25,33.0,24.0,West Indies,Male,Active
-T20,Joshua James,JM James,Inferno Hawks,auto,92,92,1561,260.17,2477,128,9.52,19.35,12.2,West Indies,Male,Active
-T20,Joshua James,JM James,Inferno Hawks,flat,60,60,1056,176.0,1846,60,10.49,30.77,17.6,West Indies,Male,Active
+T20,Joshua James,JM James,Inferno Hawks,auto,130,130,2206,367.67,3638,175,9.89,20.79,12.61,West Indies,Male,Active
+T20,Joshua James,JM James,Inferno Hawks,balanced,1,1,12,2.0,15,1,7.5,15.0,12.0,West Indies,Male,Active
+T20,Joshua James,JM James,Inferno Hawks,flat,61,61,1080,180.0,1892,62,10.51,30.52,17.42,West Indies,Male,Active
 T20,Joshua James,JM James,Inferno Hawks,turner,30,30,504,84.0,858,24,10.21,35.75,21.0,West Indies,Male,Active
 T20,Joshua James,JM James,PWT20,auto,84,84,1366,227.67,2103,93,9.24,22.61,14.69,West Indies,Male,Active
 T20,Joshua James,JM James,Player coverage A · T20,auto,220,220,4687,781.17,5779,397,7.4,14.56,11.81,West Indies,Male,Active
@@ -11166,7 +11175,7 @@ T20,Jean-Paul Duminy,JP Duminy,Player coverage B · T20,auto,279,279,5908,984.67
 T20,Jean-Paul Duminy,JP Duminy,SAGOATST20,auto,7,7,108,18.0,194,5,10.78,38.8,21.6,South Africa,Male,Retired
 T20,James Faulkner,JP Faulkner,IE20,auto,62,62,1286,214.33,1764,82,8.23,21.51,15.68,Australia,Male,Retired
 T20,James Faulkner,JP Faulkner,IE20,flat,3,3,72,12.0,125,4,10.42,31.25,18.0,Australia,Male,Retired
-T20,James Faulkner,JP Faulkner,Imperial Eagles,auto,159,159,3446,574.33,4875,166,8.49,29.37,20.76,Australia,Male,Retired
+T20,James Faulkner,JP Faulkner,Imperial Eagles,auto,192,192,4177,696.17,6022,191,8.65,31.53,21.87,Australia,Male,Retired
 T20,James Faulkner,JP Faulkner,Imperial Eagles,flat,1,1,24,4.0,31,2,7.75,15.5,12.0,Australia,Male,Retired
 T20,James Faulkner,JP Faulkner,Player coverage A · T20,auto,316,316,7468,1244.67,8723,436,7.01,20.01,17.13,Australia,Male,Retired
 T20,James Faulkner,JP Faulkner,Player coverage B · T20,auto,292,292,6887,1147.83,8148,423,7.1,19.26,16.28,Australia,Male,Retired
@@ -11202,7 +11211,7 @@ T20,Josh Hazlewood,JR Hazlewood,Australia Goat,auto,12,12,276,46.0,415,20,9.02,2
 T20,Josh Hazlewood,JR Hazlewood,Australia Goat,slow,1,1,24,4.0,27,3,6.75,9.0,8.0,Australia,Male,Active
 T20,Josh Hazlewood,JR Hazlewood,IE20,auto,65,65,1431,238.5,2041,83,8.56,24.59,17.24,Australia,Male,Active
 T20,Josh Hazlewood,JR Hazlewood,IE20,flat,3,3,66,11.0,122,2,11.09,61.0,33.0,Australia,Male,Active
-T20,Josh Hazlewood,JR Hazlewood,Imperial Eagles,auto,156,156,3501,583.5,5339,191,9.15,27.95,18.33,Australia,Male,Active
+T20,Josh Hazlewood,JR Hazlewood,Imperial Eagles,auto,189,189,4239,706.5,6687,211,9.46,31.69,20.09,Australia,Male,Active
 T20,Josh Hazlewood,JR Hazlewood,Nurul wala team,auto,1,1,24,4.0,52,2,13.0,26.0,12.0,Australia,Male,Active
 T20,Josh Hazlewood,JR Hazlewood,Player coverage A · T20,auto,138,138,3254,542.33,3807,202,7.02,18.85,16.11,Australia,Male,Active
 T20,Josh Hazlewood,JR Hazlewood,Player coverage B · T20,auto,143,143,3372,562.0,3889,210,6.92,18.52,16.06,Australia,Male,Active
@@ -11399,9 +11408,9 @@ T20,Khary Pierre,K Pierre,Player coverage A · T20,auto,234,234,5256,876.0,6435,
 T20,Khary Pierre,K Pierre,Player coverage B · T20,auto,250,250,5634,939.0,6659,264,7.09,25.22,21.34,West Indies,Male,Active
 T20,Kelvin Pitman,K Pitman,Player coverage A · T20,auto,312,312,6924,1154.0,9079,389,7.87,23.34,17.8,West Indies,Male,Retired
 T20,Kelvin Pitman,K Pitman,Player coverage B · T20,auto,294,294,6645,1107.5,8459,386,7.64,21.91,17.22,West Indies,Male,Retired
-T20,Kagiso Rabada,K Rabada,Adolf CC,auto,148,148,3037,506.17,5001,184,9.88,27.18,16.51,South Africa,Male,Active
+T20,Kagiso Rabada,K Rabada,Adolf CC,auto,151,151,3103,517.17,5154,188,9.97,27.41,16.51,South Africa,Male,Active
 T20,Kagiso Rabada,K Rabada,Adolf CC,balanced,3,3,60,10.0,87,2,8.7,43.5,30.0,South Africa,Male,Active
-T20,Kagiso Rabada,K Rabada,Adolf CC,flat,7,7,150,25.0,222,12,8.88,18.5,12.5,South Africa,Male,Active
+T20,Kagiso Rabada,K Rabada,Adolf CC,flat,22,22,474,79.0,875,29,11.08,30.17,16.34,South Africa,Male,Active
 T20,Kagiso Rabada,K Rabada,Gujarat Titans,auto,316,316,6399,1066.5,10695,416,10.03,25.71,15.38,South Africa,Male,Active
 T20,Kagiso Rabada,K Rabada,MI Cape Town,auto,130,130,2884,480.67,4501,150,9.36,30.01,19.23,South Africa,Male,Active
 T20,Kagiso Rabada,K Rabada,Player coverage A · T20,auto,99,99,2364,394.0,2857,138,7.25,20.7,17.13,South Africa,Male,Active
@@ -11459,9 +11468,10 @@ T20,Kieron Pollard,KA Pollard,MI Emirates,auto,29,29,413,68.83,529,23,7.69,23.0,
 T20,Kieron Pollard,KA Pollard,MI New York,auto,68,68,1005,167.5,1545,42,9.22,36.79,23.93,West Indies,Male,Active
 T20,Kieron Pollard,KA Pollard,Mumbai Indians All-time,auto,5,5,78,13.0,125,4,9.62,31.25,19.5,West Indies,Male,Active
 T20,Kieron Pollard,KA Pollard,Mumbai Indians All-time,flat,1,1,18,3.0,27,0,9.0,,,West Indies,Male,Active
-T20,Kieron Pollard,KA Pollard,Phantom Strikers,auto,569,569,7092,1182.0,11375,288,9.62,39.5,24.63,West Indies,Male,Active
+T20,Kieron Pollard,KA Pollard,Phantom Strikers,auto,597,597,7527,1254.5,12109,302,9.65,40.1,24.92,West Indies,Male,Active
 T20,Kieron Pollard,KA Pollard,Phantom Strikers,balanced,23,23,324,54.0,533,4,9.87,133.25,81.0,West Indies,Male,Active
-T20,Kieron Pollard,KA Pollard,Phantom Strikers,flat,14,14,168,28.0,282,7,10.07,40.29,24.0,West Indies,Male,Active
+T20,Kieron Pollard,KA Pollard,Phantom Strikers,flat,36,36,508,84.67,887,24,10.48,36.96,21.17,West Indies,Male,Active
+T20,Kieron Pollard,KA Pollard,Phantom Strikers,green,1,1,24,4.0,34,2,8.5,17.0,12.0,West Indies,Male,Active
 T20,Kieron Pollard,KA Pollard,Phantom Strikers,turner,16,16,220,36.67,366,8,9.98,45.75,27.5,West Indies,Male,Active
 T20,Kieron Pollard,KA Pollard,Player coverage A · T20,auto,105,105,2321,386.83,3243,92,8.38,35.25,25.23,West Indies,Male,Active
 T20,Kieron Pollard,KA Pollard,Player coverage B · T20,auto,121,121,2745,457.5,3856,114,8.43,33.82,24.08,West Indies,Male,Active
@@ -11494,9 +11504,9 @@ T20,Kristian Clarke,KDC Clarke,Player coverage A · T20,auto,316,316,7435,1239.1
 T20,Kristian Clarke,KDC Clarke,Player coverage B · T20,auto,293,293,6895,1149.17,9670,269,8.41,35.95,25.63,New Zealand,Male,Active
 T20,Kaluwa Prabodhani,KDU Prabodhani,Player coverage A · T20,auto,154,154,3619,603.17,3536,204,5.86,17.33,17.74,Sri Lanka,Female,Active
 T20,Kaluwa Prabodhani,KDU Prabodhani,Player coverage B · T20,auto,146,146,3412,568.67,3131,211,5.51,14.84,16.17,Sri Lanka,Female,Active
-T20,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,auto,78,78,1290,215.0,2047,48,9.52,42.65,26.88,,Male,Active
+T20,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,auto,107,107,1746,291.0,2816,62,9.68,45.42,28.16,,Male,Active
 T20,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,balanced,43,43,734,122.33,1135,31,9.28,36.61,23.68,,Male,Active
-T20,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,flat,14,14,240,40.0,440,5,11.0,88.0,48.0,,Male,Active
+T20,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,flat,19,19,305,50.83,574,5,11.29,114.8,61.0,,Male,Active
 T20,KDV Vimukthi,KDV Vimukthi,Player coverage A · T20,auto,330,330,7406,1234.33,9315,429,7.55,21.71,17.26,,Male,Active
 T20,KDV Vimukthi,KDV Vimukthi,Player coverage B · T20,auto,272,272,6200,1033.33,7701,342,7.45,22.52,18.13,,Male,Active
 T20,KDV Vimukthi,KDV Vimukthi,kanya,auto,84,84,1794,299.0,2680,81,8.96,33.09,22.15,,Male,Active
@@ -11717,9 +11727,9 @@ T20,Khurram Shahzad,Khurram Shahzad,Player coverage A · T20,auto,305,305,7129,1
 T20,Khurram Shahzad,Khurram Shahzad,Player coverage B · T20,auto,304,304,7037,1172.83,9333,355,7.96,26.29,19.82,Pakistan,Male,Retired
 T20,Khurram Shahzad,Khurram Shahzad,Player coverage A · T20,auto,316,316,7539,1256.5,9486,429,7.55,22.11,17.57,Pakistan,Male,Active
 T20,Khurram Shahzad,Khurram Shahzad,Player coverage B · T20,auto,293,293,6962,1160.33,8892,392,7.66,22.68,17.76,Pakistan,Male,Active
-T20,Khushdil Shah,Khushdil Shah,Celestial Dragons,auto,151,151,2496,416.0,3512,146,8.44,24.05,17.1,Pakistan,Male,Active
+T20,Khushdil Shah,Khushdil Shah,Celestial Dragons,auto,176,176,2926,487.67,4098,177,8.4,23.15,16.53,Pakistan,Male,Active
 T20,Khushdil Shah,Khushdil Shah,Celestial Dragons,balanced,42,42,707,117.83,896,42,7.6,21.33,16.83,Pakistan,Male,Active
-T20,Khushdil Shah,Khushdil Shah,Celestial Dragons,flat,13,13,204,34.0,311,10,9.15,31.1,20.4,Pakistan,Male,Active
+T20,Khushdil Shah,Khushdil Shah,Celestial Dragons,flat,19,19,283,47.17,446,11,9.46,40.55,25.73,Pakistan,Male,Active
 T20,Khushdil Shah,Khushdil Shah,Karachi Kings,auto,118,118,2152,358.67,2787,131,7.77,21.27,16.43,Pakistan,Male,Active
 T20,Khushdil Shah,Khushdil Shah,Player coverage A · T20,auto,189,189,4359,726.5,5005,301,6.89,16.63,14.48,Pakistan,Male,Active
 T20,Khushdil Shah,Khushdil Shah,Player coverage B · T20,auto,156,156,3568,594.67,4031,293,6.78,13.76,12.18,Pakistan,Male,Active
@@ -11738,9 +11748,9 @@ T20,Krish Bhagat,Krish Bhagat,Player coverage A · T20,auto,312,312,5990,998.33,
 T20,Krish Bhagat,Krish Bhagat,Player coverage B · T20,auto,293,293,5767,961.17,7742,335,8.05,23.11,17.21,India,Male,Active
 T20,Krishna Chandran,Krishna Chandran,Player coverage A · T20,auto,20,20,219,36.5,320,16,8.77,20.0,13.69,United Arab Emirates,Male,Retired
 T20,Krishna Chandran,Krishna Chandran,Player coverage B · T20,auto,12,12,100,16.67,151,7,9.06,21.57,14.29,United Arab Emirates,Male,Retired
-T20,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,auto,147,147,3188,531.33,4875,146,9.18,33.39,21.84,India,Male,Active
+T20,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,auto,150,150,3260,543.33,5000,150,9.2,33.33,21.73,India,Male,Active
 T20,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,balanced,3,3,72,12.0,79,6,6.58,13.17,12.0,India,Male,Active
-T20,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,flat,7,7,156,26.0,201,8,7.73,25.13,19.5,India,Male,Active
+T20,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,flat,22,22,492,82.0,803,23,9.79,34.91,21.39,India,Male,Active
 T20,Kuldeep Yadav,Kuldeep Yadav,Delhi Capitals,auto,313,313,7454,1242.33,11122,391,8.95,28.45,19.06,India,Male,Active
 T20,Kuldeep Yadav,Kuldeep Yadav,Delhi Capitals All-time,auto,2,2,36,6.0,28,5,4.67,5.6,7.2,India,Male,Active
 T20,Kuldeep Yadav,Kuldeep Yadav,GreninDraft1,auto,46,46,1007,167.83,1472,57,8.77,25.82,17.67,India,Male,Active
@@ -12025,8 +12035,9 @@ T20,Liam Livingstone,LS Livingstone,Player coverage A · T20,auto,64,64,1536,256
 T20,Liam Livingstone,LS Livingstone,Player coverage B · T20,auto,77,77,1848,308.0,2631,91,8.54,28.91,20.31,England,Male,Active
 T20,Liam Livingstone,LS Livingstone,SC-T20,auto,54,54,799,133.17,1270,20,9.54,63.5,39.95,England,Male,Active
 T20,Liam Livingstone,LS Livingstone,SC-T20,balanced,1,1,12,2.0,16,0,8.0,,,England,Male,Active
-T20,Liam Livingstone,LS Livingstone,Super Conquerors,auto,58,58,918,153.0,1547,36,10.11,42.97,25.5,England,Male,Active
+T20,Liam Livingstone,LS Livingstone,Super Conquerors,auto,61,61,942,157.0,1598,38,10.18,42.05,24.79,England,Male,Active
 T20,Liam Livingstone,LS Livingstone,Super Conquerors,balanced,1,1,6,1.0,4,0,4.0,,,England,Male,Active
+T20,Liam Livingstone,LS Livingstone,Super Conquerors,flat,14,14,192,32.0,382,6,11.94,63.67,32.0,England,Male,Active
 T20,Liam Livingstone,LS Livingstone,grenin bkl,auto,26,26,384,64.0,558,22,8.72,25.36,17.45,England,Male,Active
 T20,Liam Livingstone,LS Livingstone,kasi1,flat,1,1,6,1.0,10,0,10.0,,,England,Male,Active
 T20,LS Robinson,LS Robinson,Player coverage A · T20,auto,282,282,6727,1121.17,9846,319,8.78,30.87,21.09,England,Male,Active
@@ -12112,15 +12123,15 @@ T20,Marco Jansen,M Jansen,Player coverage A · T20,auto,48,48,1116,186.0,1376,71
 T20,Marco Jansen,M Jansen,Player coverage B · T20,auto,47,47,1110,185.0,1562,45,8.44,34.71,24.67,South Africa,Male,Active
 T20,Marco Jansen,M Jansen,Punjab Kings,auto,306,306,6174,1029.0,10778,281,10.47,38.36,21.97,South Africa,Male,Active
 T20,Marco Jansen,M Jansen,Sunrisers Eastern Cape,auto,135,135,2930,488.33,4442,170,9.1,26.13,17.24,South Africa,Male,Active
-T20,Marco Jansen,M Jansen,Super Conquerors,auto,1,1,24,4.0,54,1,13.5,54.0,24.0,South Africa,Male,Active
+T20,Marco Jansen,M Jansen,Super Conquerors,auto,19,19,372,62.0,717,11,11.56,65.18,33.82,South Africa,Male,Active
 T20,Marco Jansen,M Jansen,Tanmay,auto,6,6,144,24.0,274,11,11.42,24.91,13.09,South Africa,Male,Active
 T20,Marco Jansen,M Jansen,Tanmay,flat,3,3,72,12.0,106,5,8.83,21.2,14.4,South Africa,Male,Active
 T20,Marco Jansen,M Jansen,Welsh Fire,auto,79,79,1578,263.0,2472,97,9.4,25.48,16.27,South Africa,Male,Active
 T20,Mansi Joshi,M Joshi,Player coverage A · T20,auto,134,134,3109,518.17,3711,126,7.16,29.45,24.67,India,Female,Retired
 T20,Mansi Joshi,M Joshi,Player coverage B · T20,auto,166,166,3817,636.17,4316,147,6.78,29.36,25.97,India,Female,Retired
-T20,Marizanne Kapp,M Kapp,Adolf CC,auto,148,148,3307,551.17,4831,134,8.77,36.05,24.68,South Africa,Female,Active
+T20,Marizanne Kapp,M Kapp,Adolf CC,auto,151,151,3379,563.17,4986,137,8.85,36.39,24.66,South Africa,Female,Active
 T20,Marizanne Kapp,M Kapp,Adolf CC,balanced,3,3,66,11.0,91,3,8.27,30.33,22.0,South Africa,Female,Active
-T20,Marizanne Kapp,M Kapp,Adolf CC,flat,7,7,162,27.0,172,5,6.37,34.4,32.4,South Africa,Female,Active
+T20,Marizanne Kapp,M Kapp,Adolf CC,flat,22,22,504,84.0,804,13,9.57,61.85,38.77,South Africa,Female,Active
 T20,Marizanne Kapp,M Kapp,Delhi Capitals Women,auto,149,149,3478,579.67,3884,193,6.7,20.12,18.02,South Africa,Female,Active
 T20,Marizanne Kapp,M Kapp,Falcons Women,auto,53,53,1204,200.67,1368,48,6.82,28.5,25.08,South Africa,Female,Active
 T20,Marizanne Kapp,M Kapp,London Spirit Women,auto,84,84,1922,320.33,1955,102,6.1,19.17,18.84,South Africa,Female,Active
@@ -12259,6 +12270,7 @@ T20,Mitchell Starc,MA Starc,Player coverage B · T20,auto,143,143,3308,551.33,46
 T20,Mitchell Starc,MA Starc,SC-T20,auto,62,62,1192,198.67,2024,64,10.19,31.63,18.63,Australia,Male,Active
 T20,Mitchell Starc,MA Starc,Super Conquerors,auto,58,58,1199,199.83,1827,74,9.14,24.69,16.2,Australia,Male,Active
 T20,Mitchell Starc,MA Starc,Super Conquerors,balanced,1,1,24,4.0,32,2,8.0,16.0,12.0,Australia,Male,Active
+T20,Mitchell Starc,MA Starc,Super Conquerors,flat,2,2,42,7.0,71,6,10.14,11.83,7.0,Australia,Male,Active
 T20,Mitchell Starc,MA Starc,arya1,flat,4,4,84,14.0,145,4,10.36,36.25,21.0,Australia,Male,Active
 T20,Mitchell Starc,MA Starc,cloud.9,flat,3,3,54,9.0,105,4,11.67,26.25,13.5,Australia,Male,Active
 T20,Mitchell Starc,MA Starc,cloud.9,green,1,1,24,4.0,27,5,6.75,5.4,4.8,Australia,Male,Active
@@ -12269,7 +12281,8 @@ T20,Martin Suji,MA Suji,Player coverage A · T20,auto,301,301,6996,1166.0,9541,3
 T20,Martin Suji,MA Suji,Player coverage B · T20,auto,303,303,6912,1152.0,9138,332,7.93,27.52,20.82,Kenya,Male,Retired
 T20,Mark Wood,MA Wood,Player coverage A · T20,auto,300,300,7000,1166.67,8593,458,7.37,18.76,15.28,England,Male,Active
 T20,Mark Wood,MA Wood,Player coverage B · T20,auto,307,307,7237,1206.17,8711,475,7.22,18.34,15.24,England,Male,Active
-T20,Mark Wood,MA Wood,Vortex CC,auto,106,106,2226,371.0,3445,125,9.29,27.56,17.81,England,Male,Active
+T20,Mark Wood,MA Wood,Vortex CC,auto,111,111,2334,389.0,3658,133,9.4,27.5,17.55,England,Male,Active
+T20,Mark Wood,MA Wood,Vortex CC,flat,16,16,345,57.5,624,18,10.85,34.67,19.17,England,Male,Active
 T20,Munasinghe Hemantha,MADI Hemantha,Kandy Royals,auto,104,104,1945,324.17,2548,111,7.86,22.95,17.52,Sri Lanka,Male,Active
 T20,Munasinghe Hemantha,MADI Hemantha,Player coverage A · T20,auto,217,217,5025,837.5,5666,329,6.77,17.22,15.27,Sri Lanka,Male,Active
 T20,Munasinghe Hemantha,MADI Hemantha,Player coverage B · T20,auto,228,228,5288,881.33,6293,324,7.14,19.42,16.32,Sri Lanka,Male,Active
@@ -12343,11 +12356,11 @@ T20,Michael Bracewell,MG Bracewell,Player coverage A · T20,auto,188,188,4196,69
 T20,Michael Bracewell,MG Bracewell,Player coverage B · T20,auto,188,188,4223,703.83,5576,270,7.92,20.65,15.64,New Zealand,Male,Active
 T20,Merwe Erasmus,MG Erasmus,Kathmandu Gorkhas,auto,74,74,1594,265.67,1597,113,6.01,14.13,14.11,Namibia,Male,Active
 T20,Merwe Erasmus,MG Erasmus,Namibia,auto,2,2,36,6.0,31,1,5.17,31.0,36.0,Namibia,Male,Active
-T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,auto,557,557,9315,1552.5,11270,481,7.26,23.43,19.37,Namibia,Male,Active
+T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,auto,563,563,9429,1571.5,11419,488,7.27,23.4,19.32,Namibia,Male,Active
 T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,balanced,83,83,1455,242.5,1789,79,7.38,22.65,18.42,Namibia,Male,Active
-T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,flat,144,144,2500,416.67,3244,117,7.79,27.73,21.37,Namibia,Male,Active
+T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,flat,145,145,2512,418.67,3276,117,7.82,28.0,21.47,Namibia,Male,Active
 T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,green,7,7,116,19.33,128,4,6.62,32.0,29.0,Namibia,Male,Active
-T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,turner,28,28,498,83.0,589,19,7.1,31.0,26.21,Namibia,Male,Active
+T20,Merwe Erasmus,MG Erasmus,Phantom Strikers,turner,29,29,522,87.0,609,20,7.0,30.45,26.1,Namibia,Male,Active
 T20,Merwe Erasmus,MG Erasmus,Player coverage A · T20,auto,280,280,6346,1057.67,6475,383,6.12,16.91,16.57,Namibia,Male,Active
 T20,Merwe Erasmus,MG Erasmus,Player coverage B · T20,auto,245,245,5523,920.5,5449,361,5.92,15.09,15.3,Namibia,Male,Active
 T20,Merwe Erasmus,MG Erasmus,Punit's XI,auto,4,4,72,12.0,71,5,5.92,14.2,14.4,Namibia,Male,Active
@@ -12459,8 +12472,9 @@ T20,Matthew Potts,MJ Potts,Player coverage B · T20,auto,188,188,4302,717.0,5730
 T20,Matthew Potts,MJ Potts,Sunrisers Leeds,auto,103,103,2267,377.83,3411,148,9.03,23.05,15.32,England,Male,Active
 T20,MJ Robbins,MJ Robbins,Player coverage A · T20,auto,152,152,3235,539.17,3526,187,6.54,18.86,17.3,England,Female,Active
 T20,MJ Robbins,MJ Robbins,Player coverage B · T20,auto,141,141,2937,489.5,3241,192,6.62,16.88,15.3,England,Female,Active
-T20,Mitchell Santner,MJ Santner,Adolf CC,auto,46,46,961,160.17,1313,27,8.2,48.63,35.59,New Zealand,Male,Active
+T20,Mitchell Santner,MJ Santner,Adolf CC,auto,49,49,1027,171.17,1395,31,8.15,45.0,33.13,New Zealand,Male,Active
 T20,Mitchell Santner,MJ Santner,Adolf CC,balanced,3,3,66,11.0,87,2,7.91,43.5,33.0,New Zealand,Male,Active
+T20,Mitchell Santner,MJ Santner,Adolf CC,flat,15,15,306,51.0,515,6,10.1,85.83,51.0,New Zealand,Male,Active
 T20,Mitchell Santner,MJ Santner,Edinburgh Castle Rockers,auto,104,104,2387,397.83,2999,92,7.54,32.6,25.95,New Zealand,Male,Active
 T20,Mitchell Santner,MJ Santner,KasiiODI,auto,1,1,18,3.0,23,3,7.67,7.67,6.0,New Zealand,Male,Active
 T20,Mitchell Santner,MJ Santner,New Zealand,auto,17,17,390,65.0,551,23,8.48,23.96,16.96,New Zealand,Male,Active
@@ -12572,7 +12586,7 @@ T20,Matthew Kuhnemann,MP Kuhnemann,kanya,auto,21,21,478,79.67,708,15,8.89,47.2,3
 T20,Malusi Siboto,MP Siboto,Player coverage A · T20,auto,298,298,6748,1124.67,9230,441,8.21,20.93,15.3,South Africa,Male,Active
 T20,Malusi Siboto,MP Siboto,Player coverage B · T20,auto,308,308,6940,1156.67,9665,410,8.36,23.57,16.93,South Africa,Male,Active
 T20,Marcus Stoinis,MP Stoinis,AusODI,auto,2,2,48,8.0,77,0,9.63,,,Australia,Male,Active
-T20,Marcus Stoinis,MP Stoinis,Australia,auto,95,95,1630,271.67,2518,98,9.27,25.69,16.63,Australia,Male,Active
+T20,Marcus Stoinis,MP Stoinis,Australia,auto,125,125,2158,359.67,3240,128,9.01,25.31,16.86,Australia,Male,Active
 T20,Marcus Stoinis,MP Stoinis,Australia,slow,1,1,18,3.0,20,2,6.67,10.0,9.0,Australia,Male,Active
 T20,Marcus Stoinis,MP Stoinis,Australia Goat,auto,12,12,204,34.0,334,12,9.82,27.83,17.0,Australia,Male,Active
 T20,Marcus Stoinis,MP Stoinis,Australia Goat,slow,1,1,12,2.0,23,0,11.5,,,Australia,Male,Active
@@ -12580,7 +12594,7 @@ T20,Marcus Stoinis,MP Stoinis,Melbourne Stars,auto,144,144,2546,424.33,3720,134,
 T20,Marcus Stoinis,MP Stoinis,Punjab Kings,auto,276,276,4666,777.67,8336,195,10.72,42.75,23.93,Australia,Male,Active
 T20,Marcus Stoinis,MP Stoinis,Seattle Orcas,auto,86,86,1436,239.33,2262,72,9.45,31.42,19.94,Australia,Male,Active
 T20,Marcus Stoinis,MP Stoinis,Southern Brave,auto,70,70,1206,201.0,1840,75,9.15,24.53,16.08,Australia,Male,Active
-T20,Mayank Yadav,MP Yadav,India,auto,508,508,11646,1941.0,19505,575,10.05,33.92,20.25,India,Male,Active
+T20,Mayank Yadav,MP Yadav,India,auto,523,523,11995,1999.17,20107,589,10.06,34.14,20.37,India,Male,Active
 T20,Mayank Yadav,MP Yadav,India,balanced,15,15,360,60.0,543,15,9.05,36.2,24.0,India,Male,Active
 T20,Mayank Yadav,MP Yadav,India,flat,69,69,1591,265.17,2928,69,11.04,42.43,23.06,India,Male,Active
 T20,Mayank Yadav,MP Yadav,India,turner,45,45,1014,169.0,1517,52,8.98,29.17,19.5,India,Male,Active
@@ -12619,7 +12633,8 @@ T20,Mannat Kashyap,MS Kashyap,Player coverage A · T20,auto,150,150,3214,535.67,
 T20,Mannat Kashyap,MS Kashyap,Player coverage B · T20,auto,150,150,3300,550.0,3182,177,5.79,17.98,18.64,India,Female,Retired
 T20,Michael Kasprowicz,MS Kasprowicz,Player coverage A · T20,auto,104,104,1791,298.5,2312,137,7.75,16.88,13.07,Australia,Male,Retired
 T20,Michael Kasprowicz,MS Kasprowicz,Player coverage B · T20,auto,112,112,1849,308.17,2307,165,7.49,13.98,11.21,Australia,Male,Retired
-T20,Michael Kasprowicz,MS Kasprowicz,Vortex CC,auto,2,2,30,5.0,61,0,12.2,,,Australia,Male,Retired
+T20,Michael Kasprowicz,MS Kasprowicz,Vortex CC,auto,4,4,66,11.0,130,2,11.82,65.0,33.0,Australia,Male,Retired
+T20,Michael Kasprowicz,MS Kasprowicz,Vortex CC,flat,14,14,180,30.0,373,3,12.43,124.33,60.0,Australia,Male,Retired
 T20,Michael Kasprowicz,MS Kasprowicz,tt,balanced,27,27,648,108.0,1051,24,9.73,43.79,27.0,Australia,Male,Retired
 T20,Mudhsuden Panesar,MS Panesar,Player coverage A · T20,auto,215,215,3716,619.33,4858,207,7.84,23.47,17.95,England,Male,Retired
 T20,Mudhsuden Panesar,MS Panesar,Player coverage B · T20,auto,239,239,4166,694.33,5435,251,7.83,21.65,16.6,England,Male,Retired
@@ -12987,11 +13002,11 @@ T20,Mustafizur Rahman,Mustafizur Rahman,SC-T20,auto,85,85,1904,317.33,2498,100,7
 T20,Mustafizur Rahman,Mustafizur Rahman,SC-T20,balanced,2,2,48,8.0,71,4,8.88,17.75,12.0,Bangladesh,Male,Active
 T20,Mustafizur Rahman,Mustafizur Rahman,SC-T20,flat,1,1,17,2.83,42,0,14.82,,,Bangladesh,Male,Active
 T20,Mustafizur Rahman,Mustafizur Rahman,SC-T20,green,1,1,24,4.0,29,0,7.25,,,Bangladesh,Male,Active
-T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,auto,290,290,6351,1058.5,9280,315,8.77,29.46,20.16,Bangladesh,Male,Active
+T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,auto,299,299,6534,1089.0,9587,319,8.8,30.05,20.48,Bangladesh,Male,Active
 T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,balanced,16,16,372,62.0,546,20,8.81,27.3,18.6,Bangladesh,Male,Active
-T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,flat,1,1,12,2.0,23,1,11.5,23.0,12.0,Bangladesh,Male,Active
-T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,green,15,15,345,57.5,531,15,9.23,35.4,23.0,Bangladesh,Male,Active
-T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,turner,16,16,366,61.0,541,14,8.87,38.64,26.14,Bangladesh,Male,Active
+T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,flat,5,5,90,15.0,176,5,11.73,35.2,18.0,Bangladesh,Male,Active
+T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,green,16,16,369,61.5,561,17,9.12,33.0,21.71,Bangladesh,Male,Active
+T20,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,turner,17,17,384,64.0,560,14,8.75,40.0,27.43,Bangladesh,Male,Active
 T20,Mustapha Yusuf,Mustapha Yusuf,Player coverage A · T20,auto,300,300,7070,1178.33,9807,371,8.32,26.43,19.06,Nigeria,Male,Retired
 T20,Mustapha Yusuf,Mustapha Yusuf,Player coverage B · T20,auto,307,307,7267,1211.17,10427,309,8.61,33.74,23.52,Nigeria,Male,Retired
 T20,Muhammad Raza,Muzahir Raza,Player coverage A · T20,auto,307,307,7187,1197.83,9660,378,8.06,25.56,19.01,Oman,Male,Active
@@ -13226,9 +13241,9 @@ T20,Nicholas Winter,NP Winter,Player coverage A · T20,auto,289,289,6587,1097.83
 T20,Nicholas Winter,NP Winter,Player coverage B · T20,auto,319,319,7186,1197.67,9307,389,7.77,23.93,18.47,Australia,Male,Retired
 T20,Nicholas Kirton,NR Kirton,Player coverage A · T20,auto,118,118,1962,327.0,2427,99,7.42,24.52,19.82,Canada,Male,Active
 T20,Nicholas Kirton,NR Kirton,Player coverage B · T20,auto,143,143,2320,386.67,2945,136,7.62,21.65,17.06,Canada,Male,Active
-T20,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,auto,630,630,11091,1848.5,19165,496,10.37,38.64,22.36,England,Female,Active
+T20,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,auto,658,658,11519,1919.83,20036,512,10.44,39.13,22.5,England,Female,Active
 T20,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,balanced,48,48,901,150.17,1559,31,10.38,50.29,29.06,England,Female,Active
-T20,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,flat,22,22,437,72.83,775,20,10.64,38.75,21.85,England,Female,Active
+T20,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,flat,28,28,527,87.83,987,22,11.24,44.86,23.95,England,Female,Active
 T20,Natalie Sciver-Brunt,NR Sciver,Celestial Dragons,turner,14,14,282,47.0,541,15,11.51,36.07,18.8,England,Female,Active
 T20,Natalie Sciver-Brunt,NR Sciver,Hobart Hurricanes Women,auto,57,57,1062,177.0,1272,56,7.19,22.71,18.96,England,Female,Active
 T20,Natalie Sciver-Brunt,NR Sciver,Mumbai Indians Women,auto,133,133,2313,385.5,3282,132,8.51,24.86,17.52,England,Female,Active
@@ -13251,7 +13266,7 @@ T20,Nandani Sharma,NSS Sharma,Delhi Capitals Women,auto,149,149,3094,515.67,4283
 T20,Nandani Sharma,NSS Sharma,India Women,auto,5,5,102,17.0,142,4,8.35,35.5,25.5,India,Female,Active
 T20,Nandani Sharma,NSS Sharma,Player coverage A · T20,auto,89,89,1992,332.0,2043,134,6.15,15.25,14.87,India,Female,Active
 T20,Nandani Sharma,NSS Sharma,Player coverage B · T20,auto,87,87,1876,312.67,2080,112,6.65,18.57,16.75,India,Female,Active
-T20,Nathan Ellis,NT Ellis,Australia,auto,95,95,2140,356.67,3020,119,8.47,25.38,17.98,Australia,Male,Active
+T20,Nathan Ellis,NT Ellis,Australia,auto,125,125,2824,470.67,3825,165,8.13,23.18,17.12,Australia,Male,Active
 T20,Nathan Ellis,NT Ellis,Australia,slow,1,1,24,4.0,21,1,5.25,21.0,24.0,Australia,Male,Active
 T20,Nathan Ellis,NT Ellis,BSDK GRenin,auto,28,28,576,96.0,864,41,9.0,21.07,14.05,Australia,Male,Active
 T20,Nathan Ellis,NT Ellis,BSDK GRenin,flat,5,5,105,17.5,142,7,8.11,20.29,15.0,Australia,Male,Active
@@ -13602,6 +13617,7 @@ T20,Patrick Cummins,PJ Cummins,Player coverage B · T20,auto,154,154,3672,612.0,
 T20,Patrick Cummins,PJ Cummins,PunitODI,auto,21,21,487,81.17,828,14,10.2,59.14,34.79,Australia,Male,Active
 T20,Patrick Cummins,PJ Cummins,Sunrisers Hyderabad,auto,298,298,6997,1166.17,11452,272,9.82,42.1,25.72,Australia,Male,Active
 T20,Patrick Cummins,PJ Cummins,Super Conquerors,auto,6,6,129,21.5,249,5,11.58,49.8,25.8,Australia,Male,Active
+T20,Patrick Cummins,PJ Cummins,Super Conquerors,flat,2,2,41,6.83,66,3,9.66,22.0,13.67,Australia,Male,Active
 T20,Peter Ongondo,PJ Ongondo,Player coverage A · T20,auto,183,183,2934,489.0,3993,165,8.17,24.2,17.78,Kenya,Male,Retired
 T20,Peter Ongondo,PJ Ongondo,Player coverage B · T20,auto,155,155,2357,392.83,3047,146,7.76,20.87,16.14,Kenya,Male,Retired
 T20,Pradeep Sangwan,PJ Sangwan,Player coverage A · T20,auto,289,289,6900,1150.0,9044,352,7.86,25.69,19.6,India,Male,Active
@@ -13688,9 +13704,9 @@ T20,Pieter Mulder,PWA Mulder,Player coverage B · T20,auto,195,195,4560,760.0,65
 T20,Pieter Mulder,PWA Mulder,Texas Super Kings,auto,99,99,1667,277.83,2769,83,9.97,33.36,20.08,South Africa,Male,Active
 T20,Piumi Badalge,PWDM Badalge,Player coverage A · T20,auto,15,15,162,27.0,181,13,6.7,13.92,12.46,Sri Lanka,Female,Active
 T20,Piumi Badalge,PWDM Badalge,Player coverage B · T20,auto,16,16,148,24.67,183,7,7.42,26.14,21.14,Sri Lanka,Female,Active
-T20,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,auto,712,712,15787,2631.17,23140,918,8.79,25.21,17.2,Sri Lanka,Male,Active
+T20,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,auto,738,738,16355,2725.83,24055,953,8.82,25.24,17.16,Sri Lanka,Male,Active
 T20,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,balanced,48,48,1145,190.83,1536,55,8.05,27.93,20.82,Sri Lanka,Male,Active
-T20,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,flat,22,22,516,86.0,771,30,8.97,25.7,17.2,Sri Lanka,Male,Active
+T20,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,flat,28,28,622,103.67,967,38,9.33,25.45,16.37,Sri Lanka,Male,Active
 T20,Pinnaduwage de Silva,PWH de Silva,Celestial Dragons,turner,14,14,336,56.0,492,13,8.79,37.85,25.85,Sri Lanka,Male,Active
 T20,Pinnaduwage de Silva,PWH de Silva,Kandy Falcons,auto,1,1,24,4.0,24,1,6.0,24.0,24.0,Sri Lanka,Male,Active
 T20,Pinnaduwage de Silva,PWH de Silva,Kandy Royals,auto,104,104,2466,411.0,3099,150,7.54,20.66,16.44,Sri Lanka,Male,Active
@@ -13842,11 +13858,11 @@ T20,Rachin Ravindra,R Ravindra,SC-T20,auto,33,33,576,96.0,891,18,9.28,49.5,32.0,
 T20,Rachin Ravindra,R Ravindra,SC-T20,balanced,1,1,6,1.0,13,0,13.0,,,New Zealand,Male,Active
 T20,Rachin Ravindra,R Ravindra,SC-T20,flat,1,1,6,1.0,15,0,15.0,,,New Zealand,Male,Active
 T20,Rachin Ravindra,R Ravindra,SC-T20,green,1,1,12,2.0,20,0,10.0,,,New Zealand,Male,Active
-T20,Rachin Ravindra,R Ravindra,Super Conquerors,auto,377,377,6566,1094.33,9247,395,8.45,23.41,16.62,New Zealand,Male,Active
+T20,Rachin Ravindra,R Ravindra,Super Conquerors,auto,455,455,7954,1325.67,11366,484,8.57,23.48,16.43,New Zealand,Male,Active
 T20,Rachin Ravindra,R Ravindra,Super Conquerors,balanced,16,16,291,48.5,470,16,9.69,29.38,18.19,New Zealand,Male,Active
-T20,Rachin Ravindra,R Ravindra,Super Conquerors,flat,1,1,18,3.0,20,3,6.67,6.67,6.0,New Zealand,Male,Active
-T20,Rachin Ravindra,R Ravindra,Super Conquerors,green,15,15,261,43.5,338,10,7.77,33.8,26.1,New Zealand,Male,Active
-T20,Rachin Ravindra,R Ravindra,Super Conquerors,turner,16,16,276,46.0,376,24,8.17,15.67,11.5,New Zealand,Male,Active
+T20,Rachin Ravindra,R Ravindra,Super Conquerors,flat,19,19,281,46.83,465,18,9.93,25.83,15.61,New Zealand,Male,Active
+T20,Rachin Ravindra,R Ravindra,Super Conquerors,green,16,16,273,45.5,350,12,7.69,29.17,22.75,New Zealand,Male,Active
+T20,Rachin Ravindra,R Ravindra,Super Conquerors,turner,17,17,288,48.0,389,24,8.1,16.21,12.0,New Zealand,Male,Active
 T20,Rachin Ravindra,R Ravindra,Washington Freedom,auto,107,107,1952,325.33,2538,159,7.8,15.96,12.28,New Zealand,Male,Active
 T20,Rachin Ravindra,R Ravindra,Welsh Fire,auto,90,90,1693,282.17,2099,104,7.44,20.18,16.28,New Zealand,Male,Active
 T20,Robine Rijke,R Rijke,Player coverage A · T20,auto,161,161,3780,630.0,3930,222,6.24,17.7,17.03,Netherlands,Female,Active
@@ -13860,9 +13876,9 @@ T20,Ravisrinivasan Kishore,R Sai Kishore,PWT20,balanced,1,1,24,4.0,45,1,11.25,45
 T20,Ravisrinivasan Kishore,R Sai Kishore,PWT20,flat,35,35,756,126.0,1071,37,8.5,28.95,20.43,India,Male,Active
 T20,Ravisrinivasan Kishore,R Sai Kishore,PWT20,green,56,56,1218,203.0,1612,67,7.94,24.06,18.18,India,Male,Active
 T20,Ravisrinivasan Kishore,R Sai Kishore,PWT20,turner,28,28,572,95.33,623,43,6.53,14.49,13.3,India,Male,Active
-T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,auto,1872,1872,40680,6780.0,56521,2292,8.34,24.66,17.75,India,Male,Active
-T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,balanced,61,61,1452,242.0,2174,65,8.98,33.45,22.34,India,Male,Active
-T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,flat,179,179,3825,637.5,6063,176,9.51,34.45,21.73,India,Male,Active
+T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,auto,1972,1972,43006,7167.67,60086,2417,8.38,24.86,17.79,India,Male,Active
+T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,balanced,62,62,1464,244.0,2189,66,8.97,33.17,22.18,India,Male,Active
+T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,flat,186,186,3976,662.67,6376,191,9.62,33.38,20.82,India,Male,Active
 T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,green,15,15,348,58.0,397,22,6.84,18.05,15.82,India,Male,Active
 T20,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,turner,105,105,2293,382.17,3266,136,8.55,24.01,16.86,India,Male,Active
 T20,Ravisrinivasan Kishore,R Sai Kishore,Player coverage A · T20,auto,292,292,6981,1163.5,6959,484,5.98,14.38,14.42,India,Male,Active
@@ -13941,7 +13957,8 @@ T20,Ravindrasinh Jadeja,RA Jadeja,IH-ODI-1,auto,1,1,6,1.0,13,0,13.0,,,India,Male
 T20,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,auto,11,11,264,44.0,328,7,7.45,46.86,37.71,India,Male,Active
 T20,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,balanced,2,2,48,8.0,71,3,8.88,23.67,16.0,India,Male,Active
 T20,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,flat,6,6,144,24.0,177,3,7.38,59.0,48.0,India,Male,Active
-T20,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,auto,157,157,2760,460.0,3916,85,8.51,46.07,32.47,India,Male,Active
+T20,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,auto,195,195,3469,578.17,5053,110,8.74,45.94,31.54,India,Male,Active
+T20,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,balanced,1,1,12,2.0,16,1,8.0,16.0,12.0,India,Male,Active
 T20,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,flat,60,60,1111,185.17,1636,35,8.84,46.74,31.74,India,Male,Active
 T20,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,green,3,3,54,9.0,65,1,7.22,65.0,54.0,India,Male,Active
 T20,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,turner,29,29,552,92.0,725,11,7.88,65.91,50.18,India,Male,Active
@@ -14247,7 +14264,7 @@ T20,Rasikh Dar,Rasikh Salam,Royal Challengers Bengaluru,auto,341,341,6093,1015.5
 T20,Rasikh Dar,Rasikh Salam,Royal Challengers Bengaluru,flat,2,2,24,4.0,41,2,10.25,20.5,12.0,India,Male,Active
 T20,Rasikh Dar,Rasikh Salam,Royal Challengers Bengaluru,slow,1,1,18,3.0,17,1,5.67,17.0,18.0,India,Male,Active
 T20,Ravi Bishnoi,Ravi Bishnoi,Gujarat,auto,118,118,2787,464.5,3510,166,7.56,21.14,16.79,India,Male,Active
-T20,Ravi Bishnoi,Ravi Bishnoi,India,auto,505,505,11956,1992.67,17460,641,8.76,27.24,18.65,India,Male,Active
+T20,Ravi Bishnoi,Ravi Bishnoi,India,auto,520,520,12316,2052.67,18032,664,8.78,27.16,18.55,India,Male,Active
 T20,Ravi Bishnoi,Ravi Bishnoi,India,balanced,15,15,360,60.0,561,17,9.35,33.0,21.18,India,Male,Active
 T20,Ravi Bishnoi,Ravi Bishnoi,India,flat,69,69,1619,269.83,2468,83,9.15,29.73,19.51,India,Male,Active
 T20,Ravi Bishnoi,Ravi Bishnoi,India,turner,45,45,1070,178.33,1597,63,8.96,25.35,16.98,India,Male,Active
@@ -14356,7 +14373,8 @@ T20,S Conners,S Conners,Player coverage B · T20,auto,287,287,6418,1069.67,8982,
 T20,Sophie Day,S Day,Melbourne Stars Women,auto,109,109,2028,338.0,2487,131,7.36,18.98,15.48,Australia,Female,Active
 T20,Sophie Day,S Day,Player coverage A · T20,auto,89,89,2022,337.0,2034,162,6.04,12.56,12.48,Australia,Female,Active
 T20,Sophie Day,S Day,Player coverage B · T20,auto,101,101,2281,380.17,2152,170,5.66,12.66,13.42,Australia,Female,Active
-T20,Sophie Day,S Day,Vortex CC,auto,106,106,2214,369.0,3149,122,8.53,25.81,18.15,Australia,Female,Active
+T20,Sophie Day,S Day,Vortex CC,auto,111,111,2310,385.0,3296,129,8.56,25.55,17.91,Australia,Female,Active
+T20,Sophie Day,S Day,Vortex CC,flat,16,16,343,57.17,645,15,11.28,43.0,22.87,Australia,Female,Active
 T20,Shadrack Descarte,S Descarte,Barbados Royals,auto,111,111,2455,409.17,3503,98,8.56,35.74,25.05,West Indies,Male,Active
 T20,Shadrack Descarte,S Descarte,Player coverage A · T20,auto,230,230,5038,839.67,6324,228,7.53,27.74,22.1,West Indies,Male,Active
 T20,Shadrack Descarte,S Descarte,Player coverage B · T20,auto,265,265,5880,980.0,7495,283,7.65,26.48,20.78,West Indies,Male,Active
@@ -14379,7 +14397,7 @@ T20,Shivam Dube,S Dube,Chennai Super Kings XI,auto,1,1,24,4.0,40,0,10.0,,,India,
 T20,Shivam Dube,S Dube,Chennai Super Kings XI,flat,1,1,24,4.0,36,1,9.0,36.0,24.0,India,Male,Active
 T20,Shivam Dube,S Dube,GreninDraft1,auto,8,8,102,17.0,186,3,10.94,62.0,34.0,India,Male,Active
 T20,Shivam Dube,S Dube,GreninDraft1,turner,1,1,18,3.0,38,1,12.67,38.0,18.0,India,Male,Active
-T20,Shivam Dube,S Dube,India,auto,508,508,7561,1260.17,13039,346,10.35,37.68,21.85,India,Male,Active
+T20,Shivam Dube,S Dube,India,auto,523,523,7783,1297.17,13448,354,10.37,37.99,21.99,India,Male,Active
 T20,Shivam Dube,S Dube,India,balanced,15,15,240,40.0,458,16,11.45,28.63,15.0,India,Male,Active
 T20,Shivam Dube,S Dube,India,flat,69,69,990,165.0,1863,48,11.29,38.81,20.63,India,Male,Active
 T20,Shivam Dube,S Dube,India,turner,45,45,709,118.17,1119,44,9.47,25.43,16.11,India,Male,Active
@@ -14463,8 +14481,9 @@ T20,Sandeep Lamichhane,S Lamichhane,Player coverage B · T20,auto,272,272,6409,1
 T20,Sandeep Lamichhane,S Lamichhane,Punit's XI,auto,21,21,484,80.67,580,30,7.19,19.33,16.13,Nepal,Male,Active
 T20,Sandeep Lamichhane,S Lamichhane,SC-T20,auto,63,63,1431,238.5,1853,75,7.77,24.71,19.08,Nepal,Male,Active
 T20,Sandeep Lamichhane,S Lamichhane,SC-T20,balanced,1,1,24,4.0,48,1,12.0,48.0,24.0,Nepal,Male,Active
-T20,Sandeep Lamichhane,S Lamichhane,Super Conquerors,auto,90,90,2048,341.33,2826,118,8.28,23.95,17.36,Nepal,Male,Active
+T20,Sandeep Lamichhane,S Lamichhane,Super Conquerors,auto,139,139,3184,530.67,4491,198,8.46,22.68,16.08,Nepal,Male,Active
 T20,Sandeep Lamichhane,S Lamichhane,Super Conquerors,balanced,2,2,48,8.0,48,6,6.0,8.0,8.0,Nepal,Male,Active
+T20,Sandeep Lamichhane,S Lamichhane,Super Conquerors,flat,16,16,354,59.0,705,14,11.95,50.36,25.29,Nepal,Male,Active
 T20,Suleeporn Laomi,S Laomi,Player coverage A · T20,auto,165,165,3874,645.67,3322,250,5.15,13.29,15.5,Thailand,Female,Active
 T20,Suleeporn Laomi,S Laomi,Player coverage B · T20,auto,135,135,3154,525.67,2610,192,4.97,13.59,16.43,Thailand,Female,Active
 T20,Soraya Lateh,S Lateh,Player coverage A · T20,auto,112,112,2022,337.0,2167,93,6.43,23.3,21.74,Thailand,Female,Retired
@@ -14669,9 +14688,9 @@ T20,Shane Getkate,SC Getkate,Player coverage A · T20,auto,293,293,6819,1136.5,9
 T20,Shane Getkate,SC Getkate,Player coverage B · T20,auto,314,314,7293,1215.5,9576,417,7.88,22.96,17.49,Ireland,Male,Retired
 T20,Simon Kerrigan,SC Kerrigan,Player coverage A · T20,auto,275,275,5831,971.83,7129,274,7.34,26.02,21.28,England,Male,Retired
 T20,Simon Kerrigan,SC Kerrigan,Player coverage B · T20,auto,258,258,5363,893.83,6629,260,7.42,25.5,20.63,England,Male,Retired
-T20,Scott Kuggeleijn,SC Kuggeleijn,Celestial Dragons,auto,531,531,9237,1539.5,13590,571,8.83,23.8,16.18,New Zealand,Male,Active
+T20,Scott Kuggeleijn,SC Kuggeleijn,Celestial Dragons,auto,561,561,9795,1632.5,14500,595,8.88,24.37,16.46,New Zealand,Male,Active
 T20,Scott Kuggeleijn,SC Kuggeleijn,Celestial Dragons,balanced,45,45,796,132.67,1165,32,8.78,36.41,24.88,New Zealand,Male,Active
-T20,Scott Kuggeleijn,SC Kuggeleijn,Celestial Dragons,flat,22,22,381,63.5,635,13,10.0,48.85,29.31,New Zealand,Male,Active
+T20,Scott Kuggeleijn,SC Kuggeleijn,Celestial Dragons,flat,28,28,465,77.5,786,17,10.14,46.24,27.35,New Zealand,Male,Active
 T20,Scott Kuggeleijn,SC Kuggeleijn,Northern Districts,auto,111,111,2377,396.17,2908,211,7.34,13.78,11.27,New Zealand,Male,Active
 T20,Scott Kuggeleijn,SC Kuggeleijn,Nurul Huda Sourov's XI,auto,4,4,72,12.0,67,7,5.58,9.57,10.29,New Zealand,Male,Active
 T20,Scott Kuggeleijn,SC Kuggeleijn,PWT20,auto,216,216,4026,671.0,5604,241,8.35,23.25,16.71,New Zealand,Male,Active
@@ -14836,11 +14855,11 @@ T20,Separamadu Malinga,SL Malinga,SC-T20,auto,96,96,2125,354.17,2832,88,8.0,32.1
 T20,Separamadu Malinga,SL Malinga,SC-T20,balanced,2,2,48,8.0,61,1,7.63,61.0,48.0,Sri Lanka,Male,Retired
 T20,Separamadu Malinga,SL Malinga,SC-T20,flat,1,1,24,4.0,23,3,5.75,7.67,8.0,Sri Lanka,Male,Retired
 T20,Separamadu Malinga,SL Malinga,SC-T20,green,1,1,18,3.0,22,1,7.33,22.0,18.0,Sri Lanka,Male,Retired
-T20,Separamadu Malinga,SL Malinga,Super Conquerors,auto,511,511,11537,1922.83,14906,627,7.75,23.77,18.4,Sri Lanka,Male,Retired
+T20,Separamadu Malinga,SL Malinga,Super Conquerors,auto,589,589,13267,2211.17,17334,728,7.84,23.81,18.22,Sri Lanka,Male,Retired
 T20,Separamadu Malinga,SL Malinga,Super Conquerors,balanced,2,2,48,8.0,63,3,7.88,21.0,16.0,Sri Lanka,Male,Retired
-T20,Separamadu Malinga,SL Malinga,Super Conquerors,flat,1,1,24,4.0,36,1,9.0,36.0,24.0,Sri Lanka,Male,Retired
-T20,Separamadu Malinga,SL Malinga,Super Conquerors,green,15,15,328,54.67,413,19,7.55,21.74,17.26,Sri Lanka,Male,Retired
-T20,Separamadu Malinga,SL Malinga,Super Conquerors,turner,16,16,384,64.0,521,13,8.14,40.08,29.54,Sri Lanka,Male,Retired
+T20,Separamadu Malinga,SL Malinga,Super Conquerors,flat,19,19,418,69.67,624,15,8.96,41.6,27.87,Sri Lanka,Male,Retired
+T20,Separamadu Malinga,SL Malinga,Super Conquerors,green,16,16,352,58.67,448,20,7.64,22.4,17.6,Sri Lanka,Male,Retired
+T20,Separamadu Malinga,SL Malinga,Super Conquerors,turner,17,17,402,67.0,543,13,8.1,41.77,30.92,Sri Lanka,Male,Retired
 T20,Separamadu Malinga,SL Malinga,gg3,auto,24,24,530,88.33,606,44,6.86,13.77,12.05,Sri Lanka,Male,Retired
 T20,Samuel Rainbird,SL Rainbird,Player coverage A · T20,auto,298,298,6093,1015.5,8242,293,8.12,28.13,20.8,Australia,Male,Retired
 T20,Samuel Rainbird,SL Rainbird,Player coverage B · T20,auto,300,300,6090,1015.0,8168,275,8.05,29.7,22.15,Australia,Male,Retired
@@ -14938,7 +14957,7 @@ T20,Sunil Narine,SP Narine,GreninDraft1,flat,1,1,24,4.0,18,3,4.5,6.0,8.0,West In
 T20,Sunil Narine,SP Narine,GreninDraft1,turner,1,1,24,4.0,23,2,5.75,11.5,12.0,West Indies,Male,Active
 T20,Sunil Narine,SP Narine,IE20,auto,56,56,1320,220.0,1557,57,7.08,27.32,23.16,West Indies,Male,Active
 T20,Sunil Narine,SP Narine,IE20,flat,3,3,66,11.0,80,2,7.27,40.0,33.0,West Indies,Male,Active
-T20,Sunil Narine,SP Narine,Imperial Eagles,auto,152,152,3549,591.5,4123,113,6.97,36.49,31.41,West Indies,Male,Active
+T20,Sunil Narine,SP Narine,Imperial Eagles,auto,185,185,4321,720.17,5119,127,7.11,40.31,34.02,West Indies,Male,Active
 T20,Sunil Narine,SP Narine,Imperial Eagles,flat,1,1,24,4.0,14,1,3.5,14.0,24.0,West Indies,Male,Active
 T20,Sunil Narine,SP Narine,Kolkata Knight Riders,auto,320,320,7536,1256.0,8835,278,7.03,31.78,27.11,West Indies,Male,Active
 T20,Sunil Narine,SP Narine,Kolkata Knight Riders All-time,auto,1,1,24,4.0,24,2,6.0,12.0,12.0,West Indies,Male,Active
@@ -14997,8 +15016,9 @@ T20,Shane Watson,SR Watson,Flappy's Taskforce,auto,2,2,42,7.0,67,2,9.57,33.5,21.
 T20,Shane Watson,SR Watson,IH-ODI-1,auto,1,1,23,3.83,29,3,7.57,9.67,7.67,Australia,Male,Retired
 T20,Shane Watson,SR Watson,IH-T20-1,auto,92,92,1659,276.5,2411,71,8.72,33.96,23.37,Australia,Male,Retired
 T20,Shane Watson,SR Watson,IH-T20-1,balanced,2,2,30,5.0,60,2,12.0,30.0,15.0,Australia,Male,Retired
-T20,Shane Watson,SR Watson,Inferno Hawks,auto,152,152,2807,467.83,4095,143,8.75,28.64,19.63,Australia,Male,Retired
-T20,Shane Watson,SR Watson,Inferno Hawks,flat,57,57,1156,192.67,1746,48,9.06,36.38,24.08,Australia,Male,Retired
+T20,Shane Watson,SR Watson,Inferno Hawks,auto,189,189,3526,587.67,5409,169,9.2,32.01,20.86,Australia,Male,Retired
+T20,Shane Watson,SR Watson,Inferno Hawks,balanced,1,1,6,1.0,12,1,12.0,12.0,6.0,Australia,Male,Retired
+T20,Shane Watson,SR Watson,Inferno Hawks,flat,58,58,1174,195.67,1781,49,9.1,36.35,23.96,Australia,Male,Retired
 T20,Shane Watson,SR Watson,Inferno Hawks,green,2,2,36,6.0,44,0,7.33,,,Australia,Male,Retired
 T20,Shane Watson,SR Watson,Inferno Hawks,turner,29,29,598,99.67,892,20,8.95,44.6,29.9,Australia,Male,Retired
 T20,Shane Watson,SR Watson,Player coverage A · T20,auto,296,296,6977,1162.83,8857,412,7.62,21.5,16.93,Australia,Male,Retired
@@ -15041,7 +15061,8 @@ T20,Sahan Arachchige,SSD Arachchige,Nondescripts Cricket Club,auto,79,79,1565,26
 T20,Sahan Arachchige,SSD Arachchige,Player coverage A · T20,auto,208,208,4383,730.5,5608,365,7.68,15.36,12.01,Sri Lanka,Male,Active
 T20,Sahan Arachchige,SSD Arachchige,Player coverage B · T20,auto,204,204,4264,710.67,5326,339,7.49,15.71,12.58,Sri Lanka,Male,Active
 T20,Sahan Arachchige,SSD Arachchige,Sri Lanka,auto,16,16,246,41.0,385,13,9.39,29.62,18.92,Sri Lanka,Male,Active
-T20,Sahan Arachchige,SSD Arachchige,Vortex CC,auto,2,2,36,6.0,52,5,8.67,10.4,7.2,Sri Lanka,Male,Active
+T20,Sahan Arachchige,SSD Arachchige,Vortex CC,auto,7,7,107,17.83,197,11,11.05,17.91,9.73,Sri Lanka,Male,Active
+T20,Sahan Arachchige,SSD Arachchige,Vortex CC,flat,16,16,324,54.0,643,10,11.91,64.3,32.4,Sri Lanka,Male,Active
 T20,SSM Perera,SSM Perera,Player coverage A · T20,auto,307,307,7272,1212.0,9773,348,8.06,28.08,20.9,,Male,Active
 T20,SSM Perera,SSM Perera,Player coverage B · T20,auto,300,300,7071,1178.5,9732,364,8.26,26.74,19.43,,Male,Active
 T20,Sai Eyyunni,ST Eyyunni,Player coverage A · T20,auto,157,157,3412,568.67,3343,144,5.88,23.22,23.69,United States of America,Female,Retired
@@ -15074,9 +15095,9 @@ T20,Scott Currie,SW Currie,Nurul Huda Sourov's XI,auto,4,4,93,15.5,121,5,7.81,24
 T20,Scott Currie,SW Currie,PWT20,auto,744,744,16582,2763.67,24656,1047,8.92,23.55,15.84,England,Male,Active
 T20,Scott Currie,SW Currie,PWT20,balanced,1,1,24,4.0,40,1,10.0,40.0,24.0,England,Male,Active
 T20,Scott Currie,SW Currie,PWT20,flat,28,28,655,109.17,1079,50,9.88,21.58,13.1,England,Male,Active
-T20,Scott Currie,SW Currie,Phantom Wolves,auto,1762,1762,38752,6458.67,58007,2579,8.98,22.49,15.03,England,Male,Active
-T20,Scott Currie,SW Currie,Phantom Wolves,balanced,61,61,1363,227.17,2141,96,9.42,22.3,14.2,England,Male,Active
-T20,Scott Currie,SW Currie,Phantom Wolves,flat,164,164,3696,616.0,6049,215,9.82,28.13,17.19,England,Male,Active
+T20,Scott Currie,SW Currie,Phantom Wolves,auto,1862,1862,40884,6814.0,61448,2728,9.02,22.52,14.99,England,Male,Active
+T20,Scott Currie,SW Currie,Phantom Wolves,balanced,62,62,1375,229.17,2176,96,9.5,22.67,14.32,England,Male,Active
+T20,Scott Currie,SW Currie,Phantom Wolves,flat,171,171,3834,639.0,6297,225,9.85,27.99,17.04,England,Male,Active
 T20,Scott Currie,SW Currie,Phantom Wolves,green,15,15,313,52.17,380,30,7.28,12.67,10.43,England,Male,Active
 T20,Scott Currie,SW Currie,Phantom Wolves,turner,90,90,1921,320.17,3018,106,9.43,28.47,18.12,England,Male,Active
 T20,Scott Currie,SW Currie,Player coverage A · T20,auto,165,165,3775,629.17,4841,263,7.69,18.41,14.35,England,Male,Active
@@ -15109,11 +15130,11 @@ T20,Sabir Ali,Sabir Ali,Player coverage A · T20,auto,326,326,6019,1003.17,8705,
 T20,Sabir Ali,Sabir Ali,Player coverage B · T20,auto,251,251,4681,780.17,6613,251,8.48,26.35,18.65,United Arab Emirates,Male,Retired
 T20,Sabnam Rai,Sabnam Rai,Player coverage A · T20,auto,137,137,3104,517.33,3484,150,6.73,23.23,20.69,Nepal,Female,Active
 T20,Sabnam Rai,Sabnam Rai,Player coverage B · T20,auto,163,163,3725,620.83,4095,193,6.6,21.22,19.3,Nepal,Female,Active
-T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,auto,1772,1772,40611,6768.5,57585,2248,8.51,25.62,18.07,Pakistan,Female,Active
+T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,auto,1819,1819,41668,6944.67,59284,2304,8.54,25.73,18.09,Pakistan,Female,Active
 T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,balanced,105,105,2383,397.17,3292,119,8.29,27.66,20.03,Pakistan,Female,Active
-T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,flat,165,165,3840,640.0,5610,206,8.77,27.23,18.64,Pakistan,Female,Active
-T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,green,7,7,164,27.33,209,11,7.65,19.0,14.91,Pakistan,Female,Active
-T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,turner,46,46,1083,180.5,1545,66,8.56,23.41,16.41,Pakistan,Female,Active
+T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,flat,167,167,3876,646.0,5665,208,8.77,27.24,18.63,Pakistan,Female,Active
+T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,green,8,8,176,29.33,218,11,7.43,19.82,16.0,Pakistan,Female,Active
+T20,Sadia Iqbal,Sadia Iqbal,Phantom Strikers,turner,47,47,1107,184.5,1571,69,8.51,22.77,16.04,Pakistan,Female,Active
 T20,Sadia Iqbal,Sadia Iqbal,Player coverage A · T20,auto,142,142,3275,545.83,2834,229,5.19,12.38,14.3,Pakistan,Female,Active
 T20,Sadia Iqbal,Sadia Iqbal,Player coverage B · T20,auto,158,158,3640,606.67,3191,251,5.26,12.71,14.5,Pakistan,Female,Active
 T20,Sadia Iqbal,Sadia Iqbal,StrikeODI,auto,6,6,138,23.0,195,4,8.48,48.75,34.5,Pakistan,Female,Active
@@ -15134,9 +15155,9 @@ T20,Saeed Ajmal,Saeed Ajmal,PWO,auto,2,2,42,7.0,55,4,7.86,13.75,10.5,Pakistan,Ma
 T20,Saeed Ajmal,Saeed Ajmal,PWT20,auto,1083,1083,20935,3489.17,27138,971,7.78,27.95,21.56,Pakistan,Male,Retired
 T20,Saeed Ajmal,Saeed Ajmal,PWT20,balanced,1,1,18,3.0,18,2,6.0,9.0,9.0,Pakistan,Male,Retired
 T20,Saeed Ajmal,Saeed Ajmal,PWT20,flat,35,35,684,114.0,937,34,8.22,27.56,20.12,Pakistan,Male,Retired
-T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,auto,1777,1777,37242,6207.0,48245,1824,7.77,26.45,20.42,Pakistan,Male,Retired
-T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,balanced,61,61,1425,237.5,1841,54,7.75,34.09,26.39,Pakistan,Male,Retired
-T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,flat,159,159,3368,561.33,4903,146,8.73,33.58,23.07,Pakistan,Male,Retired
+T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,auto,1877,1877,39498,6583.0,51298,1950,7.79,26.31,20.26,Pakistan,Male,Retired
+T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,balanced,62,62,1437,239.5,1856,55,7.75,33.75,26.13,Pakistan,Male,Retired
+T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,flat,166,166,3524,587.33,5190,153,8.84,33.92,23.03,Pakistan,Male,Retired
 T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,green,15,15,349,58.17,484,15,8.32,32.27,23.27,Pakistan,Male,Retired
 T20,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,turner,103,103,2169,361.5,2730,124,7.55,22.02,17.49,Pakistan,Male,Retired
 T20,Saeed Ajmal,Saeed Ajmal,Player coverage A · T20,auto,309,309,7220,1203.33,7416,417,6.16,17.78,17.31,Pakistan,Male,Retired
@@ -15266,16 +15287,17 @@ T20,Kazi Hossain,Shahadat Hossain,Player coverage B · T20,auto,303,303,6928,115
 T20,Shahbaz Ahmed,Shahbaz Ahmed,Bengal,auto,110,110,1803,300.5,2306,95,7.67,24.27,18.98,India,Male,Active
 T20,Shahbaz Ahmed,Shahbaz Ahmed,Player coverage A · T20,auto,313,313,6794,1132.33,8973,321,7.92,27.95,21.17,India,Male,Active
 T20,Shahbaz Ahmed,Shahbaz Ahmed,Player coverage B · T20,auto,284,284,6266,1044.33,8290,323,7.94,25.67,19.4,India,Male,Active
-T20,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,auto,46,46,768,128.0,1281,44,10.01,29.11,17.45,Pakistan,Male,Active
+T20,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,auto,49,49,822,137.0,1395,50,10.18,27.9,16.44,Pakistan,Male,Active
 T20,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,balanced,3,3,60,10.0,61,4,6.1,15.25,15.0,Pakistan,Male,Active
+T20,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,flat,15,15,258,43.0,545,11,12.67,49.55,23.45,Pakistan,Male,Active
 T20,Shaheen Afridi,Shaheen Shah Afridi,Kandy Royals,auto,101,101,2001,333.5,3093,154,9.27,20.08,12.99,Pakistan,Male,Active
 T20,Shaheen Afridi,Shaheen Shah Afridi,KasiiODI,auto,1,1,12,2.0,36,0,18.0,,,Pakistan,Male,Active
 T20,Shaheen Afridi,Shaheen Shah Afridi,Lahore Qalandars,auto,102,102,2007,334.5,3240,129,9.69,25.12,15.56,Pakistan,Male,Active
 T20,Shaheen Afridi,Shaheen Shah Afridi,Player coverage A · T20,auto,199,199,4586,764.33,6515,295,8.52,22.08,15.55,Pakistan,Male,Active
 T20,Shaheen Afridi,Shaheen Shah Afridi,Player coverage B · T20,auto,213,213,4919,819.83,6645,321,8.11,20.7,15.32,Pakistan,Male,Active
 T20,Sahibzada Afridi,Shahid Afridi,ODI,auto,7,7,168,28.0,194,12,6.93,16.17,14.0,Pakistan,Male,Retired
-T20,Sahibzada Afridi,Shahid Afridi,Phantom Strikers,auto,1281,1281,22934,3822.33,30710,946,8.03,32.46,24.24,Pakistan,Male,Retired
-T20,Sahibzada Afridi,Shahid Afridi,Phantom Strikers,flat,14,14,247,41.17,356,10,8.65,35.6,24.7,Pakistan,Male,Retired
+T20,Sahibzada Afridi,Shahid Afridi,Phantom Strikers,auto,1339,1339,24050,4008.33,32222,998,8.04,32.29,24.1,Pakistan,Male,Retired
+T20,Sahibzada Afridi,Shahid Afridi,Phantom Strikers,flat,61,61,1129,188.17,1636,48,8.69,34.08,23.52,Pakistan,Male,Retired
 T20,Sahibzada Afridi,Shahid Afridi,Phantom Strikers,green,7,7,126,21.0,169,4,8.05,42.25,31.5,Pakistan,Male,Retired
 T20,Sahibzada Afridi,Shahid Afridi,Player coverage A · T20,auto,288,288,6685,1114.17,7269,437,6.52,16.63,15.3,Pakistan,Male,Retired
 T20,Sahibzada Afridi,Shahid Afridi,Player coverage B · T20,auto,320,320,7419,1236.5,8185,444,6.62,18.43,16.71,Pakistan,Male,Retired
@@ -15571,6 +15593,8 @@ T20,Trent Boult,TA Boult,Edinburgh Castle Rockers,auto,105,105,2241,373.5,3091,1
 T20,Trent Boult,TA Boult,MI Cape Town,auto,130,130,2614,435.67,3748,137,8.6,27.36,19.08,New Zealand,Male,Active
 T20,Trent Boult,TA Boult,MI London,auto,100,100,1967,327.83,2880,117,8.78,24.62,16.81,New Zealand,Male,Active
 T20,Trent Boult,TA Boult,MI New York,auto,119,119,2547,424.5,3652,141,8.6,25.9,18.06,New Zealand,Male,Active
+T20,Trent Boult,TA Boult,Phantom Strikers,auto,2,2,36,6.0,66,2,11.0,33.0,18.0,New Zealand,Male,Active
+T20,Trent Boult,TA Boult,Phantom Strikers,flat,47,47,1006,167.67,2010,45,11.99,44.67,22.36,New Zealand,Male,Active
 T20,Trent Boult,TA Boult,Player coverage A · T20,auto,84,84,1977,329.5,2592,106,7.87,24.45,18.65,New Zealand,Male,Active
 T20,Trent Boult,TA Boult,Player coverage B · T20,auto,78,78,1793,298.83,2344,96,7.84,24.42,18.68,New Zealand,Male,Active
 T20,Trent Boult,TA Boult,StrikeODI,auto,6,6,114,19.0,177,3,9.32,59.0,38.0,New Zealand,Male,Active
@@ -15870,11 +15894,11 @@ T20,Usman Tariq,Usman Tariq,Birmingham Bears,auto,124,124,2914,485.67,3752,205,7
 T20,Usman Tariq,Usman Tariq,Birmingham Phoenix,auto,101,101,2349,391.5,2654,139,6.78,19.09,16.9,Pakistan,Male,Active
 T20,Usman Tariq,Usman Tariq,DummyT20,auto,31,31,723,120.5,803,40,6.66,20.07,18.07,Pakistan,Male,Active
 T20,Usman Tariq,Usman Tariq,DummyT20,turner,7,7,162,27.0,174,11,6.44,15.82,14.73,Pakistan,Male,Active
-T20,Usman Tariq,Usman Tariq,Phantom Strikers,auto,1772,1772,41312,6885.33,51660,2120,7.5,24.37,19.49,Pakistan,Male,Active
+T20,Usman Tariq,Usman Tariq,Phantom Strikers,auto,1877,1877,43712,7285.33,54825,2248,7.53,24.39,19.44,Pakistan,Male,Active
 T20,Usman Tariq,Usman Tariq,Phantom Strikers,balanced,105,105,2426,404.33,3251,109,8.04,29.83,22.26,Pakistan,Male,Active
-T20,Usman Tariq,Usman Tariq,Phantom Strikers,flat,165,165,3849,641.5,5172,178,8.06,29.06,21.62,Pakistan,Male,Active
-T20,Usman Tariq,Usman Tariq,Phantom Strikers,green,7,7,156,26.0,203,8,7.81,25.38,19.5,Pakistan,Male,Active
-T20,Usman Tariq,Usman Tariq,Phantom Strikers,turner,46,46,1079,179.83,1372,65,7.63,21.11,16.6,Pakistan,Male,Active
+T20,Usman Tariq,Usman Tariq,Phantom Strikers,flat,214,214,5001,833.5,6838,231,8.2,29.6,21.65,Pakistan,Male,Active
+T20,Usman Tariq,Usman Tariq,Phantom Strikers,green,8,8,168,28.0,219,8,7.82,27.38,21.0,Pakistan,Male,Active
+T20,Usman Tariq,Usman Tariq,Phantom Strikers,turner,47,47,1096,182.67,1386,69,7.59,20.09,15.88,Pakistan,Male,Active
 T20,Usman Tariq,Usman Tariq,Player coverage A · T20,auto,57,57,1350,225.0,1406,103,6.25,13.65,13.11,Pakistan,Male,Active
 T20,Usman Tariq,Usman Tariq,Player coverage B · T20,auto,79,79,1868,311.33,1995,122,6.41,16.35,15.31,Pakistan,Male,Active
 T20,Usman Tariq,Usman Tariq,Quetta Gladiators,auto,112,112,2656,442.67,3240,173,7.32,18.73,15.35,Pakistan,Male,Active
@@ -15942,9 +15966,9 @@ T20,Varun Thamotharam,VP Thamotharam,Player coverage A · T20,auto,289,289,6556,
 T20,Varun Thamotharam,VP Thamotharam,Player coverage B · T20,auto,318,318,7147,1191.17,9598,299,8.06,32.1,23.9,Malta,Male,Active
 T20,Varun Aaron,VR Aaron,Player coverage A · T20,auto,316,316,6647,1107.83,9469,308,8.55,30.74,21.58,India,Male,Active
 T20,Varun Aaron,VR Aaron,Player coverage B · T20,auto,288,288,6049,1008.17,8632,311,8.56,27.76,19.45,India,Male,Active
-T20,Venkatesh Iyer,VR Iyer,Celestial Dragons,auto,21,21,288,48.0,471,15,9.81,31.4,19.2,India,Male,Active
+T20,Venkatesh Iyer,VR Iyer,Celestial Dragons,auto,41,41,659,109.83,1008,35,9.18,28.8,18.83,India,Male,Active
 T20,Venkatesh Iyer,VR Iyer,Celestial Dragons,balanced,4,4,48,8.0,72,2,9.0,36.0,24.0,India,Male,Active
-T20,Venkatesh Iyer,VR Iyer,Celestial Dragons,flat,3,3,42,7.0,70,1,10.0,70.0,42.0,India,Male,Active
+T20,Venkatesh Iyer,VR Iyer,Celestial Dragons,flat,6,6,78,13.0,145,1,11.15,145.0,78.0,India,Male,Active
 T20,Venkatesh Iyer,VR Iyer,Player coverage A · T20,auto,288,288,6079,1013.17,8263,329,8.16,25.12,18.48,India,Male,Active
 T20,Venkatesh Iyer,VR Iyer,Player coverage B · T20,auto,270,270,5689,948.17,7515,313,7.93,24.01,18.18,India,Male,Active
 T20,Vikram Singh,VRV Singh,Player coverage A · T20,auto,322,322,7412,1235.33,10462,300,8.47,34.87,24.71,India,Male,Retired
@@ -16034,9 +16058,9 @@ T20,William Jacks,WG Jacks,Mumbai Indians,slow,1,1,18,3.0,27,1,9.0,27.0,18.0,Eng
 T20,William Jacks,WG Jacks,PWT20,auto,168,168,2843,473.83,4069,138,8.59,29.49,20.6,England,Male,Active
 T20,William Jacks,WG Jacks,PWT20,balanced,1,1,18,3.0,31,0,10.33,,,England,Male,Active
 T20,William Jacks,WG Jacks,PWT20,flat,13,13,204,34.0,233,14,6.85,16.64,14.57,England,Male,Active
-T20,William Jacks,WG Jacks,Phantom Wolves,auto,1384,1384,29866,4977.67,44948,1436,9.03,31.3,20.8,England,Male,Active
-T20,William Jacks,WG Jacks,Phantom Wolves,balanced,61,61,1445,240.83,2026,42,8.41,48.24,34.4,England,Male,Active
-T20,William Jacks,WG Jacks,Phantom Wolves,flat,140,140,2928,488.0,4837,108,9.91,44.79,27.11,England,Male,Active
+T20,William Jacks,WG Jacks,Phantom Wolves,auto,1484,1484,32206,5367.67,48630,1540,9.06,31.58,20.91,England,Male,Active
+T20,William Jacks,WG Jacks,Phantom Wolves,balanced,62,62,1469,244.83,2059,44,8.41,46.8,33.39,England,Male,Active
+T20,William Jacks,WG Jacks,Phantom Wolves,flat,147,147,3090,515.0,5120,123,9.94,41.63,25.12,England,Male,Active
 T20,William Jacks,WG Jacks,Phantom Wolves,green,15,15,348,58.0,489,14,8.43,34.93,24.86,England,Male,Active
 T20,William Jacks,WG Jacks,Phantom Wolves,turner,91,91,2040,340.0,3057,119,8.99,25.69,17.14,England,Male,Active
 T20,William Jacks,WG Jacks,Player coverage A · T20,auto,93,93,2112,352.0,2456,118,6.98,20.81,17.9,England,Male,Active
@@ -16123,7 +16147,7 @@ T20,Xavier Crone,XA Crone,Player coverage B · T20,auto,269,269,5001,833.5,6709,
 T20,XA Jetly,XA Jetly,Player coverage A · T20,auto,95,95,2119,353.17,2119,119,6.0,17.81,17.81,New Zealand,Female,Active
 T20,XA Jetly,XA Jetly,Player coverage B · T20,auto,91,91,2074,345.67,2220,126,6.42,17.62,16.46,New Zealand,Female,Active
 T20,XA Jetly,XA Jetly,Wellington Women,auto,113,113,2520,420.0,2645,165,6.3,16.03,15.27,New Zealand,Female,Active
-T20,Xavier Bartlett,XC Bartlett,Australia,auto,96,96,1975,329.17,3237,122,9.83,26.53,16.19,Australia,Male,Active
+T20,Xavier Bartlett,XC Bartlett,Australia,auto,126,126,2612,435.33,4144,163,9.52,25.42,16.02,Australia,Male,Active
 T20,Xavier Bartlett,XC Bartlett,Australia,slow,1,1,24,4.0,30,2,7.5,15.0,12.0,Australia,Male,Active
 T20,Xavier Bartlett,XC Bartlett,Brisbane Heat,auto,132,132,3027,504.5,4581,177,9.08,25.88,17.1,Australia,Male,Active
 T20,Xavier Bartlett,XC Bartlett,Player coverage A · T20,auto,173,173,3931,655.17,5419,257,8.27,21.09,15.3,Australia,Male,Active
@@ -16152,6 +16176,8 @@ T20,Yusuf Abdulla,YA Abdulla,Player coverage B · T20,auto,296,296,6823,1137.17,
 T20,Yusuf Pathan,YK Pathan,Kolkata Knight Riders All-time,auto,1,1,18,3.0,40,0,13.33,,,India,Male,Retired
 T20,Yusuf Pathan,YK Pathan,Player coverage A · T20,auto,93,93,1212,202.0,1452,59,7.19,24.61,20.54,India,Male,Retired
 T20,Yusuf Pathan,YK Pathan,Player coverage B · T20,auto,77,77,1122,187.0,1299,48,6.95,27.06,23.38,India,Male,Retired
+T20,Yusuf Pathan,YK Pathan,Vortex CC,auto,2,2,30,5.0,58,0,11.6,,,India,Male,Retired
+T20,Yusuf Pathan,YK Pathan,Vortex CC,flat,4,4,72,12.0,128,4,10.67,32.0,18.0,India,Male,Retired
 T20,Yayin Rai,YK Rai,Player coverage A · T20,auto,186,186,3190,531.67,3777,213,7.1,17.73,14.98,United Arab Emirates,Male,Active
 T20,Yayin Rai,YK Rai,Player coverage B · T20,auto,186,186,3047,507.83,3716,211,7.32,17.61,14.44,United Arab Emirates,Male,Active
 T20,Yalinde Nkanya,YM Nkanya,Player coverage A · T20,auto,267,267,6381,1063.5,6613,350,6.22,18.89,18.23,Tanzania,Male,Active
@@ -16531,7 +16557,7 @@ TEST,Athapaththu Athapaththu,AC Jayangani,Player coverage A · TEST,auto,107,54,
 TEST,Athapaththu Athapaththu,AC Jayangani,Player coverage B · TEST,auto,87,46,13390,2231.67,6534,227,2.93,28.78,58.99,Sri Lanka,Female,Active
 TEST,Amelia Kerr,AC Kerr,Player coverage A · TEST,auto,81,42,10712,1785.33,5085,227,2.85,22.4,47.19,New Zealand,Female,Active
 TEST,Amelia Kerr,AC Kerr,Player coverage B · TEST,auto,112,58,16877,2812.83,8035,310,2.86,25.92,54.44,New Zealand,Female,Active
-TEST,Amelia Kerr,AC Kerr,Vortex CC,auto,70,40,7990,1331.67,4522,146,3.4,30.97,54.73,New Zealand,Female,Active
+TEST,Amelia Kerr,AC Kerr,Vortex CC,auto,80,44,9080,1513.33,5181,165,3.42,31.4,55.03,New Zealand,Female,Active
 TEST,Amelia Kerr,AC Kerr,Vortex CC,balanced,9,5,967,161.17,545,16,3.38,34.06,60.44,New Zealand,Female,Active
 TEST,AC Lenham,AC Lenham,Player coverage A · TEST,auto,72,49,7384,1230.67,4197,95,3.41,44.18,77.73,England,Male,Active
 TEST,AC Lenham,AC Lenham,Player coverage B · TEST,auto,64,42,5794,965.67,3389,75,3.51,45.19,77.25,England,Male,Active
@@ -16688,10 +16714,10 @@ TEST,Ashmead Nedd,AR Nedd,Player coverage A · TEST,auto,101,52,18368,3061.33,94
 TEST,Ashmead Nedd,AR Nedd,Player coverage B · TEST,auto,94,48,17273,2878.83,8303,279,2.88,29.76,61.91,West Indies,Male,Active
 TEST,Ashley Nurse,AR Nurse,Player coverage A · TEST,auto,96,52,17483,2913.83,9821,286,3.37,34.34,61.13,West Indies,Male,Retired
 TEST,Ashley Nurse,AR Nurse,Player coverage B · TEST,auto,89,48,16014,2669.0,8787,232,3.29,37.88,69.03,West Indies,Male,Retired
-TEST,Axar Patel,AR Patel,Celestial Dragons,auto,907,495,83010,13835.0,40021,1260,2.89,31.76,65.88,India,Male,Active
+TEST,Axar Patel,AR Patel,Celestial Dragons,auto,905,493,82588,13764.67,39900,1253,2.9,31.84,65.91,India,Male,Active
 TEST,Axar Patel,AR Patel,Celestial Dragons,balanced,26,15,2466,411.0,1284,43,3.12,29.86,57.35,India,Male,Active
 TEST,Axar Patel,AR Patel,Celestial Dragons,dusty,145,75,14456,2409.33,7339,308,3.05,23.83,46.94,India,Male,Active
-TEST,Axar Patel,AR Patel,Celestial Dragons,flat,115,60,10873,1812.17,5535,191,3.05,28.98,56.93,India,Male,Active
+TEST,Axar Patel,AR Patel,Celestial Dragons,flat,143,75,13644,2274.0,7130,232,3.14,30.73,58.81,India,Male,Active
 TEST,Axar Patel,AR Patel,Celestial Dragons,green,289,161,24005,4000.83,11149,356,2.79,31.32,67.43,India,Male,Active
 TEST,Axar Patel,AR Patel,Celestial Dragons,slow,29,15,2883,480.5,1222,42,2.54,29.1,68.64,India,Male,Active
 TEST,Axar Patel,AR Patel,Celestial Dragons,turner,29,15,3030,505.0,1666,42,3.3,39.67,72.14,India,Male,Active
@@ -17059,7 +17085,7 @@ TEST,Brad Evans,B Evans,Player coverage B · TEST,auto,96,50,9693,1615.5,5106,19
 TEST,Brad Evans,B Evans,kanya,auto,173,104,15802,2633.67,9732,219,3.7,44.44,72.16,Zimbabwe,Male,Active
 TEST,Brad Evans,B Evans,nambia,auto,67,40,5572,928.67,3397,97,3.66,35.02,57.44,Zimbabwe,Male,Active
 TEST,Brad Evans,B Evans,nambia,green,5,3,444,74.0,274,12,3.7,22.83,37.0,Zimbabwe,Male,Active
-TEST,Binura Fernando,B Fernando,Inferno Hawks,auto,131,74,13111,2185.17,7580,214,3.47,35.42,61.27,Sri Lanka,Male,Active
+TEST,Binura Fernando,B Fernando,Inferno Hawks,auto,131,74,13352,2225.33,7963,200,3.58,39.81,66.76,Sri Lanka,Male,Active
 TEST,Binura Fernando,B Fernando,Inferno Hawks,balanced,55,30,5898,983.0,3118,80,3.17,38.98,73.72,Sri Lanka,Male,Active
 TEST,Binura Fernando,B Fernando,Inferno Hawks,dusty,76,45,7524,1254.0,4284,114,3.42,37.58,66.0,Sri Lanka,Male,Active
 TEST,Binura Fernando,B Fernando,Inferno Hawks,flat,52,30,5288,881.33,3354,86,3.81,39.0,61.49,Sri Lanka,Male,Active
@@ -17210,7 +17236,7 @@ TEST,Brandon Bess,BJ Bess,Player coverage B · TEST,auto,84,46,11026,1837.67,690
 TEST,Bradley Currie,BJ Currie,Player coverage A · TEST,auto,193,99,34507,5751.17,20007,630,3.48,31.76,54.77,Scotland,Male,Active
 TEST,Bradley Currie,BJ Currie,Player coverage B · TEST,auto,149,76,25583,4263.83,14360,469,3.37,30.62,54.55,Scotland,Male,Active
 TEST,Benjamin Dwarshuis,BJ Dwarshuis,Dummy,auto,260,160,33458,5576.33,24468,505,4.39,48.45,66.25,Australia,Male,Active
-TEST,Benjamin Dwarshuis,BJ Dwarshuis,Phantom Wolves,auto,52,43,3357,559.5,2722,54,4.87,50.41,62.17,Australia,Male,Active
+TEST,Benjamin Dwarshuis,BJ Dwarshuis,Phantom Wolves,auto,55,46,3603,600.5,2923,49,4.87,59.65,73.53,Australia,Male,Active
 TEST,Benjamin Dwarshuis,BJ Dwarshuis,Phantom Wolves,dusty,137,116,11915,1985.83,8714,171,4.39,50.96,69.68,Australia,Male,Active
 TEST,Benjamin Dwarshuis,BJ Dwarshuis,Phantom Wolves,flat,12,11,616,102.67,468,12,4.56,39.0,51.33,Australia,Male,Active
 TEST,Benjamin Dwarshuis,BJ Dwarshuis,Phantom Wolves,green,99,75,9186,1531.0,6830,142,4.46,48.1,64.69,Australia,Male,Active
@@ -17260,10 +17286,10 @@ TEST,BMJ Allison,BMJ Allison,Worcestershire,auto,255,140,25087,4181.17,12450,430
 TEST,Dasanayaka Kumari,BMSM Kumari,Player coverage A · TEST,auto,96,50,15472,2578.67,7316,229,2.84,31.95,67.56,Sri Lanka,Female,Active
 TEST,Dasanayaka Kumari,BMSM Kumari,Player coverage B · TEST,auto,92,50,15382,2563.67,7520,232,2.93,32.41,66.3,Sri Lanka,Female,Active
 TEST,BNJ Lockrose,BNJ Lockrose,Otago Volts,auto,158,100,16626,2771.0,10469,232,3.78,45.13,71.66,New Zealand,Male,Active
-TEST,BO Coad,BO Coad,Celestial Dragons,auto,931,487,101588,16931.33,49204,1839,2.91,26.76,55.24,England,Male,Active
+TEST,BO Coad,BO Coad,Celestial Dragons,auto,928,485,101254,16875.67,49102,1834,2.91,26.77,55.21,England,Male,Active
 TEST,BO Coad,BO Coad,Celestial Dragons,balanced,29,15,3144,524.0,1481,58,2.83,25.53,54.21,England,Male,Active
 TEST,BO Coad,BO Coad,Celestial Dragons,dusty,144,75,15469,2578.17,7847,235,3.04,33.39,65.83,England,Male,Active
-TEST,BO Coad,BO Coad,Celestial Dragons,flat,115,60,12489,2081.5,6621,215,3.18,30.8,58.09,England,Male,Active
+TEST,BO Coad,BO Coad,Celestial Dragons,flat,144,75,15717,2619.5,8604,273,3.28,31.52,57.57,England,Male,Active
 TEST,BO Coad,BO Coad,Celestial Dragons,green,319,165,34772,5795.33,15772,669,2.72,23.58,51.98,England,Male,Active
 TEST,BO Coad,BO Coad,Celestial Dragons,slow,29,15,3272,545.33,1651,59,3.03,27.98,55.46,England,Male,Active
 TEST,BO Coad,BO Coad,Celestial Dragons,turner,28,15,3192,532.0,1729,52,3.25,33.25,61.38,England,Male,Active
@@ -17356,7 +17382,7 @@ TEST,Clayton Floyd,C Floyd,Player coverage B · TEST,auto,150,85,21476,3579.33,9
 TEST,Chamath Gomez,C Gomez,Player coverage A · TEST,auto,94,53,11000,1833.33,6087,149,3.32,40.85,73.83,Sri Lanka,Male,Active
 TEST,Chamath Gomez,C Gomez,Player coverage B · TEST,auto,85,46,9405,1567.5,5342,127,3.41,42.06,74.06,Sri Lanka,Male,Active
 TEST,Cameron Green,C Green,Australia,auto,95,63,6436,1072.67,3891,82,3.63,47.45,78.49,Australia,Male,Active
-TEST,Cameron Green,C Green,Imperial Eagles,auto,78,51,6182,1030.33,3690,93,3.58,39.68,66.47,Australia,Male,Active
+TEST,Cameron Green,C Green,Imperial Eagles,auto,75,51,5900,983.33,3642,75,3.7,48.56,78.67,Australia,Male,Active
 TEST,Cameron Green,C Green,Imperial Eagles,dusty,32,25,1731,288.5,1026,35,3.56,29.31,49.46,Australia,Male,Active
 TEST,Cameron Green,C Green,Player coverage A · TEST,auto,98,52,10257,1709.5,5665,144,3.31,39.34,71.23,Australia,Male,Active
 TEST,Cameron Green,C Green,Player coverage B · TEST,auto,76,43,7928,1321.33,4445,108,3.36,41.16,73.41,Australia,Male,Active
@@ -17543,7 +17569,7 @@ TEST,Charlton Tshuma,CK Tshuma,Player coverage A · TEST,auto,108,56,19017,3169.
 TEST,Charlton Tshuma,CK Tshuma,Player coverage B · TEST,auto,86,44,12604,2100.67,6736,217,3.21,31.04,58.08,Zimbabwe,Male,Retired
 TEST,Chamith Kulasekara,CKB Kulasekara,Player coverage A · TEST,auto,1,1,18,3.0,10,1,3.33,10.0,18.0,Sri Lanka,Male,Retired
 TEST,Chamith Kulasekara,CKB Kulasekara,Player coverage B · TEST,auto,2,2,60,10.0,32,1,3.2,32.0,60.0,Sri Lanka,Male,Retired
-TEST,Christopher Cairns,CL Cairns,Inferno Hawks,auto,156,89,16311,2718.5,9415,248,3.46,37.96,65.77,New Zealand,Male,Retired
+TEST,Christopher Cairns,CL Cairns,Inferno Hawks,auto,157,89,16690,2781.67,9833,243,3.53,40.47,68.68,New Zealand,Male,Retired
 TEST,Christopher Cairns,CL Cairns,Inferno Hawks,balanced,57,30,5729,954.83,2969,88,3.11,33.74,65.1,New Zealand,Male,Retired
 TEST,Christopher Cairns,CL Cairns,Inferno Hawks,dusty,72,45,7464,1244.0,4475,100,3.6,44.75,74.64,New Zealand,Male,Retired
 TEST,Christopher Cairns,CL Cairns,Inferno Hawks,flat,55,30,5645,940.83,3301,84,3.51,39.3,67.2,New Zealand,Male,Retired
@@ -17738,7 +17764,7 @@ TEST,David Wiese,D Wiese,Player coverage A · TEST,auto,155,80,24543,4090.5,1276
 TEST,David Wiese,D Wiese,Player coverage B · TEST,auto,182,95,29245,4874.17,14679,438,3.01,33.51,66.77,Namibia,Male,Active
 TEST,Desi Wulandari,D Wulandari,Player coverage A · TEST,auto,153,84,20852,3475.33,12318,302,3.54,40.79,69.05,Indonesia,Female,Active
 TEST,Desi Wulandari,D Wulandari,Player coverage B · TEST,auto,138,86,20909,3484.83,12135,300,3.48,40.45,69.7,Indonesia,Female,Active
-TEST,Dane van Niekerk,D van Niekerk,Imperial Eagles,auto,97,51,13107,2184.5,6859,195,3.14,35.17,67.22,South Africa,Female,Active
+TEST,Dane van Niekerk,D van Niekerk,Imperial Eagles,auto,97,51,13123,2187.17,7048,210,3.22,33.56,62.49,South Africa,Female,Active
 TEST,Dane van Niekerk,D van Niekerk,Imperial Eagles,dusty,60,30,7511,1251.83,3551,169,2.84,21.01,44.44,South Africa,Female,Active
 TEST,Dane van Niekerk,D van Niekerk,Player coverage A · TEST,auto,86,45,12144,2024.0,5291,240,2.61,22.05,50.6,South Africa,Female,Active
 TEST,Dane van Niekerk,D van Niekerk,Player coverage B · TEST,auto,105,55,15615,2602.5,7178,265,2.76,27.09,58.92,South Africa,Female,Active
@@ -17758,7 +17784,7 @@ TEST,Dara Paramitha,DAL Paramitha,Player coverage B · TEST,auto,164,85,35876,59
 TEST,Deepti Sharma,DB Sharma,India Women,auto,2,1,219,36.5,59,6,1.62,9.83,36.5,India,Female,Active
 TEST,Deepti Sharma,DB Sharma,Player coverage A · TEST,auto,100,52,17919,2986.5,8059,325,2.7,24.8,55.14,India,Female,Active
 TEST,Deepti Sharma,DB Sharma,Player coverage B · TEST,auto,94,47,16138,2689.67,7302,260,2.71,28.08,62.07,India,Female,Active
-TEST,Deepti Sharma,DB Sharma,Super Conquerors,auto,149,86,14159,2359.83,7207,181,3.05,39.82,78.23,India,Female,Active
+TEST,Deepti Sharma,DB Sharma,Super Conquerors,auto,150,87,14097,2349.5,7315,183,3.11,39.97,77.03,India,Female,Active
 TEST,Daren Powell,DBL Powell,Player coverage A · TEST,auto,89,49,13635,2272.5,7458,178,3.28,41.9,76.6,West Indies,Male,Retired
 TEST,Daren Powell,DBL Powell,Player coverage B · TEST,auto,95,51,13870,2311.67,7935,196,3.43,40.48,70.77,West Indies,Male,Retired
 TEST,David Delany,DC Delany,Player coverage A · TEST,auto,102,53,15590,2598.33,8028,257,3.09,31.24,60.66,Ireland,Male,Active
@@ -17830,7 +17856,7 @@ TEST,Daryl Mitchell,DJ Mitchell,Player coverage B · TEST,auto,93,48,10988,1831.
 TEST,Daryl Mitchell,DJ Mitchell,SC-test,auto,172,113,11496,1916.0,6469,129,3.38,50.15,89.12,New Zealand,Male,Active
 TEST,Daryl Mitchell,DJ Mitchell,SC-test,balanced,7,5,507,84.5,314,9,3.72,34.89,56.33,New Zealand,Male,Active
 TEST,Daryl Mitchell,DJ Mitchell,SC-test,flat,7,5,446,74.33,287,8,3.86,35.88,55.75,New Zealand,Male,Active
-TEST,Daryl Mitchell,DJ Mitchell,Super Conquerors,auto,123,78,7435,1239.17,4219,90,3.4,46.88,82.61,New Zealand,Male,Active
+TEST,Daryl Mitchell,DJ Mitchell,Super Conquerors,auto,122,79,7460,1243.33,4221,92,3.39,45.88,81.09,New Zealand,Male,Active
 TEST,Daryl Mitchell,DJ Mitchell,amrit99,auto,2,1,145,24.17,69,4,2.86,17.25,36.25,New Zealand,Male,Active
 TEST,Darren Pattinson,DJ Pattinson,Player coverage A · TEST,auto,85,46,13214,2202.33,6549,208,2.97,31.49,63.53,England,Male,Retired
 TEST,Darren Pattinson,DJ Pattinson,Player coverage B · TEST,auto,104,54,15352,2558.67,7472,253,2.92,29.53,60.68,England,Male,Retired
@@ -18053,7 +18079,7 @@ TEST,Ellyse Perry,EA Perry,Australia Women,green,1,1,72,12.0,28,1,2.33,28.0,72.0
 TEST,Ellyse Perry,EA Perry,Player coverage A · TEST,auto,94,52,11519,1919.83,6419,196,3.34,32.75,58.77,Australia,Female,Active
 TEST,Ellyse Perry,EA Perry,Player coverage B · TEST,auto,78,43,7797,1299.5,4247,101,3.27,42.05,77.2,Australia,Female,Active
 TEST,Ellyse Perry,EA Perry,SC-test,auto,32,28,1908,318.0,1122,35,3.53,32.06,54.51,Australia,Female,Active
-TEST,Ellyse Perry,EA Perry,Super Conquerors,auto,104,75,5808,968.0,3335,81,3.45,41.17,71.7,Australia,Female,Active
+TEST,Ellyse Perry,EA Perry,Super Conquerors,auto,105,77,5948,991.33,3501,85,3.53,41.19,69.98,Australia,Female,Active
 TEST,Elizabeth Russell,EA Russell,Player coverage A · TEST,auto,74,38,12745,2124.17,6843,186,3.22,36.79,68.52,England,Male,Retired
 TEST,Elizabeth Russell,EA Russell,Player coverage B · TEST,auto,117,62,17701,2950.17,9902,275,3.36,36.01,64.37,England,Male,Retired
 TEST,Eimear Richardson,EAJ Richardson,Player coverage A · TEST,auto,104,56,15745,2624.17,7426,256,2.83,29.01,61.5,Ireland,Female,Retired
@@ -18145,7 +18171,7 @@ TEST,Fergus O’Neill,F O'Neill,Test2,balanced,133,70,21995,3665.83,11937,356,3.
 TEST,Fergus O’Neill,F O'Neill,Test2,flat,10,5,1441,240.17,838,32,3.49,26.19,45.03,Australia,Male,Active
 TEST,Fergus O’Neill,F O'Neill,Test2,green,20,10,2685,447.5,1303,53,2.91,24.58,50.66,Australia,Male,Active
 TEST,Fergus O’Neill,F O'Neill,Victoria,auto,194,101,23901,3983.5,9747,459,2.45,21.24,52.07,Australia,Male,Active
-TEST,Fergus O’Neill,F O'Neill,Vortex CC,auto,24,13,2415,402.5,1213,32,3.01,37.91,75.47,Australia,Male,Active
+TEST,Fergus O’Neill,F O'Neill,Vortex CC,auto,32,17,2992,498.67,1742,41,3.49,42.49,72.98,Australia,Male,Active
 TEST,Fergus O’Neill,F O'Neill,Vortex CC,balanced,9,5,836,139.33,496,12,3.56,41.33,69.67,Australia,Male,Active
 TEST,Fergus O’Neill,F O'Neill,randos,balanced,197,105,23052,3842.0,12978,378,3.38,34.33,60.98,Australia,Male,Active
 TEST,Fergus O’Neill,F O'Neill,vortex test,auto,438,232,54157,9026.17,25344,833,2.81,30.42,65.01,Australia,Male,Active
@@ -18311,7 +18337,7 @@ TEST,Gordon Drummond,GD Drummond,Player coverage B · TEST,auto,154,82,28330,472
 TEST,Grant Elliott,GD Elliott,Player coverage A · TEST,auto,97,51,11792,1965.33,5874,175,2.99,33.57,67.38,New Zealand,Male,Retired
 TEST,Grant Elliott,GD Elliott,Player coverage B · TEST,auto,90,49,10134,1689.0,5178,148,3.07,34.99,68.47,New Zealand,Male,Retired
 TEST,Glenn McGrath,GD McGrath,Adolf CC,auto,4,3,373,62.17,176,13,2.83,13.54,28.69,Australia,Male,Retired
-TEST,Glenn McGrath,GD McGrath,Imperial Eagles,auto,97,51,11950,1991.67,5512,153,2.77,36.03,78.1,Australia,Male,Retired
+TEST,Glenn McGrath,GD McGrath,Imperial Eagles,auto,97,51,11802,1967.0,5507,159,2.8,34.64,74.23,Australia,Male,Retired
 TEST,Glenn McGrath,GD McGrath,Imperial Eagles,dusty,58,30,5422,903.67,2161,70,2.39,30.87,77.46,Australia,Male,Retired
 TEST,Glenn McGrath,GD McGrath,Player coverage A · TEST,auto,98,51,16287,2714.5,6400,312,2.36,20.51,52.2,Australia,Male,Retired
 TEST,Glenn McGrath,GD McGrath,Player coverage B · TEST,auto,93,49,15578,2596.33,6522,268,2.51,24.34,58.13,Australia,Male,Retired
@@ -18538,10 +18564,10 @@ TEST,Henry Brookes,HJH Brookes,Player coverage A · TEST,auto,98,55,10302,1717.0
 TEST,Henry Brookes,HJH Brookes,Player coverage B · TEST,auto,71,43,6971,1161.83,3923,114,3.38,34.41,61.15,England,Male,Active
 TEST,Hamish Bennett,HK Bennett,Player coverage A · TEST,auto,86,45,9982,1663.67,4998,237,3.0,21.09,42.12,New Zealand,Male,Retired
 TEST,Hamish Bennett,HK Bennett,Player coverage B · TEST,auto,106,55,12721,2120.17,6547,267,3.09,24.52,47.64,New Zealand,Male,Retired
-TEST,Hayley Matthews,HK Matthews,Phantom Strikers,auto,407,222,48749,8124.83,26006,733,3.2,35.48,66.51,West Indies,Female,Active
+TEST,Hayley Matthews,HK Matthews,Phantom Strikers,auto,409,223,49405,8234.17,26715,763,3.24,35.01,64.75,West Indies,Female,Active
 TEST,Hayley Matthews,HK Matthews,Phantom Strikers,balanced,10,5,1272,212.0,702,18,3.31,39.0,70.67,West Indies,Female,Active
 TEST,Hayley Matthews,HK Matthews,Phantom Strikers,dusty,266,135,34281,5713.5,17685,797,3.1,22.19,43.01,West Indies,Female,Active
-TEST,Hayley Matthews,HK Matthews,Phantom Strikers,flat,28,15,3503,583.83,1915,54,3.28,35.46,64.87,West Indies,Female,Active
+TEST,Hayley Matthews,HK Matthews,Phantom Strikers,flat,55,30,6757,1126.17,4139,108,3.68,38.32,62.56,West Indies,Female,Active
 TEST,Hayley Matthews,HK Matthews,Phantom Strikers,slow,28,15,3800,633.33,1991,49,3.14,40.63,77.55,West Indies,Female,Active
 TEST,Hayley Matthews,HK Matthews,Phantom Strikers,turner,29,15,3387,564.5,1937,68,3.43,28.49,49.81,West Indies,Female,Active
 TEST,Hayley Matthews,HK Matthews,Player coverage A · TEST,auto,101,52,14481,2413.5,6705,265,2.78,25.3,54.65,West Indies,Female,Active
@@ -19091,7 +19117,7 @@ TEST,Jasprit Bumrah,JJ Bumrah,Player coverage B · TEST,auto,64,32,7574,1262.33,
 TEST,Jasprit Bumrah,JJ Bumrah,SC-test,auto,221,116,22231,3705.17,11070,368,2.99,30.08,60.41,India,Male,Active
 TEST,Jasprit Bumrah,JJ Bumrah,SC-test,balanced,10,5,1092,182.0,505,17,2.77,29.71,64.24,India,Male,Active
 TEST,Jasprit Bumrah,JJ Bumrah,SC-test,flat,9,5,912,152.0,581,13,3.82,44.69,70.15,India,Male,Active
-TEST,Jasprit Bumrah,JJ Bumrah,Super Conquerors,auto,237,127,23709,3951.5,12293,423,3.11,29.06,56.05,India,Male,Active
+TEST,Jasprit Bumrah,JJ Bumrah,Super Conquerors,auto,239,128,23875,3979.17,12376,417,3.11,29.68,57.25,India,Male,Active
 TEST,Jasprit Bumrah,JJ Bumrah,Testing,auto,98,50,10266,1711.0,4689,227,2.74,20.66,45.22,India,Male,Active
 TEST,Jasprit Bumrah,JJ Bumrah,amrit99,auto,2,1,192,32.0,83,4,2.59,20.75,48.0,India,Male,Active
 TEST,Jasprit Bumrah,JJ Bumrah,grenin bkl,auto,2,1,202,33.67,98,8,2.91,12.25,25.25,India,Male,Active
@@ -19153,7 +19179,7 @@ TEST,Julian de Mey,JL de Mey,Player coverage B · TEST,auto,150,85,33108,5518.0,
 TEST,James Anderson,JM Anderson,Lancashire,auto,272,140,31525,5254.17,13332,565,2.54,23.6,55.8,England,Male,Active
 TEST,James Anderson,JM Anderson,PWT20,green,10,5,960,160.0,377,29,2.36,13.0,33.1,England,Male,Active
 TEST,James Anderson,JM Anderson,PWTEST,auto,14,7,1320,220.0,651,23,2.96,28.3,57.39,England,Male,Active
-TEST,James Anderson,JM Anderson,Phantom Wolves,auto,975,523,115585,19264.17,54582,1929,2.83,28.3,59.92,England,Male,Active
+TEST,James Anderson,JM Anderson,Phantom Wolves,auto,978,524,115844,19307.33,54923,1939,2.84,28.33,59.74,England,Male,Active
 TEST,James Anderson,JM Anderson,Phantom Wolves,balanced,198,105,23470,3911.67,10666,373,2.73,28.6,62.92,England,Male,Active
 TEST,James Anderson,JM Anderson,Phantom Wolves,dusty,242,134,23787,3964.5,11939,333,3.01,35.85,71.43,England,Male,Active
 TEST,James Anderson,JM Anderson,Phantom Wolves,flat,30,15,2685,447.5,1408,53,3.15,26.57,50.66,England,Male,Active
@@ -19217,7 +19243,7 @@ TEST,Jason Behrendorff,JP Behrendorff,Player coverage A · TEST,auto,89,49,12043
 TEST,Jason Behrendorff,JP Behrendorff,Player coverage B · TEST,auto,94,51,11952,1992.0,6364,165,3.19,38.57,72.44,Australia,Male,Active
 TEST,Jean-Paul Duminy,JP Duminy,Player coverage A · TEST,auto,13,9,720,120.0,345,6,2.88,57.5,120.0,South Africa,Male,Retired
 TEST,Jean-Paul Duminy,JP Duminy,Player coverage B · TEST,auto,10,7,493,82.17,248,6,3.02,41.33,82.17,South Africa,Male,Retired
-TEST,James Faulkner,JP Faulkner,Imperial Eagles,auto,96,51,9499,1583.17,4732,163,2.99,29.03,58.28,Australia,Male,Retired
+TEST,James Faulkner,JP Faulkner,Imperial Eagles,auto,95,51,9373,1562.17,4640,155,2.97,29.94,60.47,Australia,Male,Retired
 TEST,James Faulkner,JP Faulkner,Imperial Eagles,dusty,57,30,4424,737.33,1992,74,2.7,26.92,59.78,Australia,Male,Retired
 TEST,James Faulkner,JP Faulkner,Player coverage A · TEST,auto,92,47,12723,2120.5,5800,233,2.74,24.89,54.61,Australia,Male,Retired
 TEST,James Faulkner,JP Faulkner,Player coverage B · TEST,auto,103,53,13461,2243.5,6102,260,2.72,23.47,51.77,Australia,Male,Retired
@@ -19244,7 +19270,7 @@ TEST,Jackson Coleman,JR Coleman,Player coverage B · TEST,auto,74,46,7920,1320.0
 TEST,Josh Hazlewood,JR Hazlewood,Amrit,green,8,5,750,125.0,440,9,3.52,48.89,83.33,Australia,Male,Active
 TEST,Josh Hazlewood,JR Hazlewood,Australia,auto,130,67,13170,2195.0,6681,214,3.04,31.22,61.54,Australia,Male,Active
 TEST,Josh Hazlewood,JR Hazlewood,Australia Goat,auto,4,2,468,78.0,218,7,2.79,31.14,66.86,Australia,Male,Active
-TEST,Josh Hazlewood,JR Hazlewood,Imperial Eagles,auto,97,51,10835,1805.83,5285,181,2.93,29.2,59.86,Australia,Male,Active
+TEST,Josh Hazlewood,JR Hazlewood,Imperial Eagles,auto,97,51,10557,1759.5,5325,165,3.03,32.27,63.98,Australia,Male,Active
 TEST,Josh Hazlewood,JR Hazlewood,Imperial Eagles,dusty,56,30,5220,870.0,2328,72,2.68,32.33,72.5,Australia,Male,Active
 TEST,Josh Hazlewood,JR Hazlewood,Player coverage A · TEST,auto,87,45,12952,2158.67,5497,243,2.55,22.62,53.3,Australia,Male,Active
 TEST,Josh Hazlewood,JR Hazlewood,Player coverage B · TEST,auto,98,50,12576,2096.0,5616,251,2.68,22.37,50.1,Australia,Male,Active
@@ -19413,7 +19439,7 @@ TEST,Khary Pierre,K Pierre,Player coverage A · TEST,auto,10,7,954,159.0,496,8,3
 TEST,Khary Pierre,K Pierre,Player coverage B · TEST,auto,16,12,1137,189.5,574,15,3.03,38.27,75.8,West Indies,Male,Active
 TEST,Kelvin Pitman,K Pitman,Player coverage A · TEST,auto,105,57,18364,3060.67,10042,333,3.28,30.16,55.15,West Indies,Male,Retired
 TEST,Kelvin Pitman,K Pitman,Player coverage B · TEST,auto,79,43,14824,2470.67,8176,245,3.31,33.37,60.51,West Indies,Male,Retired
-TEST,Kagiso Rabada,K Rabada,Adolf CC,auto,147,80,16946,2824.33,10252,282,3.63,36.35,60.09,South Africa,Male,Active
+TEST,Kagiso Rabada,K Rabada,Adolf CC,auto,148,80,17084,2847.33,10760,270,3.78,39.85,63.27,South Africa,Male,Active
 TEST,Kagiso Rabada,K Rabada,Player coverage A · TEST,auto,102,52,18163,3027.17,9510,375,3.14,25.36,48.43,South Africa,Male,Active
 TEST,Kagiso Rabada,K Rabada,Player coverage B · TEST,auto,93,48,17597,2932.83,9366,346,3.19,27.07,50.86,South Africa,Male,Active
 TEST,Kagiso Rabada,K Rabada,adolfodi,auto,11,6,1465,244.17,893,20,3.66,44.65,73.25,South Africa,Male,Active
@@ -19466,7 +19492,7 @@ TEST,Kieron Pollard,KA Pollard,StrikeT20A,auto,39,25,2716,452.67,1692,51,3.74,33
 TEST,Kathira Kanchana,KADA Kanchana,Player coverage A · TEST,auto,105,58,13074,2179.0,7067,195,3.24,36.24,67.05,Sri Lanka,Female,Retired
 TEST,Kathira Kanchana,KADA Kanchana,Player coverage B · TEST,auto,74,42,8428,1404.67,4515,122,3.21,37.01,69.08,Sri Lanka,Female,Retired
 TEST,Kemar Roach,KAJ Roach,IH-Test1,auto,81,45,7375,1229.17,4342,113,3.53,38.42,65.27,West Indies,Male,Active
-TEST,Kemar Roach,KAJ Roach,Inferno Hawks,auto,470,254,52436,8739.33,31135,870,3.56,35.79,60.27,West Indies,Male,Active
+TEST,Kemar Roach,KAJ Roach,Inferno Hawks,auto,473,254,52954,8825.67,31611,880,3.58,35.92,60.17,West Indies,Male,Active
 TEST,Kemar Roach,KAJ Roach,Inferno Hawks,balanced,54,30,5217,869.5,3110,95,3.58,32.74,54.92,West Indies,Male,Active
 TEST,Kemar Roach,KAJ Roach,Inferno Hawks,dusty,79,45,7015,1169.17,4513,125,3.86,36.1,56.12,West Indies,Male,Active
 TEST,Kemar Roach,KAJ Roach,Inferno Hawks,flat,54,30,4915,819.17,3238,97,3.95,33.38,50.67,West Indies,Male,Active
@@ -19485,10 +19511,10 @@ TEST,KDA Manoj,KDA Manoj,Player coverage B · TEST,auto,172,90,23204,3867.33,138
 TEST,Kristian Clarke,KDC Clarke,Northern Districts,auto,181,100,17910,2985.0,9946,265,3.33,37.53,67.58,New Zealand,Male,Active
 TEST,Kaluwa Prabodhani,KDU Prabodhani,Player coverage A · TEST,auto,89,47,13660,2276.67,7954,218,3.49,36.49,62.66,Sri Lanka,Female,Active
 TEST,Kaluwa Prabodhani,KDU Prabodhani,Player coverage B · TEST,auto,98,52,14684,2447.33,8600,236,3.51,36.44,62.22,Sri Lanka,Female,Active
-TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,auto,806,431,94724,15787.33,42533,1383,2.69,30.75,68.49,,Male,Active
+TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,auto,804,429,94527,15754.5,42737,1362,2.71,31.38,69.4,,Male,Active
 TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,balanced,25,15,3072,512.0,1458,43,2.85,33.91,71.44,,Male,Active
 TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,dusty,137,75,16128,2688.0,7545,229,2.81,32.95,70.43,,Male,Active
-TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,flat,112,60,12726,2121.0,6415,205,3.02,31.29,62.08,,Male,Active
+TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,flat,141,75,16275,2712.5,8385,268,3.09,31.29,60.73,,Male,Active
 TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,green,287,150,32875,5479.17,13424,577,2.45,23.27,56.98,,Male,Active
 TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,slow,29,15,3575,595.83,1603,59,2.69,27.17,60.59,,Male,Active
 TEST,KDV Vimukthi,KDV Vimukthi,Celestial Dragons,turner,28,15,3597,599.5,1686,56,2.81,30.11,64.23,,Male,Active
@@ -19679,7 +19705,7 @@ TEST,Krish Bhagat,Krish Bhagat,Player coverage A · TEST,auto,78,49,9463,1577.17
 TEST,Krish Bhagat,Krish Bhagat,Player coverage B · TEST,auto,77,48,10006,1667.67,5361,176,3.21,30.46,56.85,India,Male,Active
 TEST,Krishna Chandran,Krishna Chandran,Player coverage A · TEST,auto,154,85,32604,5434.0,17621,480,3.24,36.71,67.92,United Arab Emirates,Male,Retired
 TEST,Krishna Chandran,Krishna Chandran,Player coverage B · TEST,auto,166,90,34858,5809.67,18152,536,3.12,33.87,65.03,United Arab Emirates,Male,Retired
-TEST,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,auto,149,80,16026,2671.0,9669,307,3.62,31.5,52.2,India,Male,Active
+TEST,Kuldeep Yadav,Kuldeep Yadav,Adolf CC,auto,149,80,15983,2663.83,10145,304,3.81,33.37,52.58,India,Male,Active
 TEST,Kuldeep Yadav,Kuldeep Yadav,GreninDraft1,auto,2,1,180,30.0,101,6,3.37,16.83,30.0,India,Male,Active
 TEST,Kuldeep Yadav,Kuldeep Yadav,India,auto,512,265,54067,9011.17,32302,1022,3.58,31.61,52.9,India,Male,Active
 TEST,Kuldeep Yadav,Kuldeep Yadav,India,balanced,10,5,1104,184.0,631,25,3.43,25.24,44.16,India,Male,Active
@@ -20069,7 +20095,7 @@ TEST,Mitchell Starc,MA Starc,Player coverage B · TEST,auto,84,43,10432,1738.67,
 TEST,Mitchell Starc,MA Starc,SC-test,auto,177,114,14942,2490.33,9533,278,3.83,34.29,53.75,Australia,Male,Active
 TEST,Mitchell Starc,MA Starc,SC-test,balanced,9,5,726,121.0,512,15,4.23,34.13,48.4,Australia,Male,Active
 TEST,Mitchell Starc,MA Starc,SC-test,flat,8,5,742,123.67,532,11,4.3,48.36,67.45,Australia,Male,Active
-TEST,Mitchell Starc,MA Starc,Super Conquerors,auto,214,127,18367,3061.17,11324,325,3.7,34.84,56.51,Australia,Male,Active
+TEST,Mitchell Starc,MA Starc,Super Conquerors,auto,218,128,18697,3116.17,11572,331,3.71,34.96,56.49,Australia,Male,Active
 TEST,Mitchell Starc,MA Starc,grenin bkl,auto,1,1,90,15.0,42,0,2.8,,,Australia,Male,Active
 TEST,Mitchell Starc,MA Starc,testing-xi-1,auto,9,5,1074,179.0,643,19,3.59,33.84,56.53,Australia,Male,Active
 TEST,Martin Suji,MA Suji,Player coverage A · TEST,auto,159,85,38310,6385.0,19195,494,3.01,38.86,77.55,Kenya,Male,Retired
@@ -20186,7 +20212,7 @@ TEST,Marthinus Fourie,MJ Fourie,Player coverage B · TEST,auto,66,42,6474,1079.0
 TEST,MJ Gibson,MJ Gibson,Player coverage A · TEST,auto,92,51,9250,1541.67,6017,152,3.9,39.59,60.86,New Zealand,Male,Active
 TEST,MJ Gibson,MJ Gibson,Player coverage B · TEST,auto,86,48,8223,1370.5,5333,146,3.89,36.53,56.32,New Zealand,Male,Active
 TEST,Matthew Henry,MJ Henry,IH-Test1,auto,84,45,9332,1555.33,4824,165,3.1,29.24,56.56,New Zealand,Male,Active
-TEST,Matthew Henry,MJ Henry,Inferno Hawks,auto,634,332,80249,13374.83,43591,1520,3.26,28.68,52.8,New Zealand,Male,Active
+TEST,Matthew Henry,MJ Henry,Inferno Hawks,auto,633,332,80298,13383.0,43937,1505,3.28,29.19,53.35,New Zealand,Male,Active
 TEST,Matthew Henry,MJ Henry,Inferno Hawks,balanced,59,30,6927,1154.5,3743,108,3.24,34.66,64.14,New Zealand,Male,Active
 TEST,Matthew Henry,MJ Henry,Inferno Hawks,dusty,85,45,9471,1578.5,5432,143,3.44,37.99,66.23,New Zealand,Male,Active
 TEST,Matthew Henry,MJ Henry,Inferno Hawks,flat,58,30,6661,1110.17,3768,130,3.39,28.98,51.24,New Zealand,Male,Active
@@ -20226,7 +20252,7 @@ TEST,Mitchell Owen,MJ Owen,flappyodi,auto,6,5,350,58.33,227,4,3.89,56.75,87.5,Au
 TEST,Matthew Potts,MJ Potts,Durham,auto,273,140,33730,5621.67,16859,639,3.0,26.38,52.79,England,Male,Active
 TEST,MJ Robbins,MJ Robbins,Player coverage A · TEST,auto,73,45,6972,1162.0,4098,116,3.53,35.33,60.1,England,Female,Active
 TEST,MJ Robbins,MJ Robbins,Player coverage B · TEST,auto,75,50,7238,1206.33,4276,119,3.54,35.93,60.82,England,Female,Active
-TEST,Mitchell Santner,MJ Santner,Adolf CC,auto,45,28,4427,737.83,2401,57,3.25,42.12,77.67,New Zealand,Male,Active
+TEST,Mitchell Santner,MJ Santner,Adolf CC,auto,46,29,4545,757.5,2628,56,3.47,46.93,81.16,New Zealand,Male,Active
 TEST,Mitchell Santner,MJ Santner,KasiiODI,auto,1,1,60,10.0,25,1,2.5,25.0,60.0,New Zealand,Male,Active
 TEST,Mitchell Santner,MJ Santner,Player coverage A · TEST,auto,81,43,10981,1830.17,4881,155,2.67,31.49,70.85,New Zealand,Male,Active
 TEST,Mitchell Santner,MJ Santner,Player coverage B · TEST,auto,107,57,15490,2581.67,6715,228,2.6,29.45,67.94,New Zealand,Male,Active
@@ -20613,7 +20639,7 @@ TEST,Muslim Ashraf,Muslim Yar,Player coverage B · TEST,auto,165,85,30293,5048.8
 TEST,Mustafizur Rahman,Mustafizur Rahman,BangT20Alltime,auto,15,10,2400,400.0,1501,25,3.75,60.04,96.0,Bangladesh,Male,Active
 TEST,Mustafizur Rahman,Mustafizur Rahman,Player coverage A · TEST,auto,91,48,12108,2018.0,6261,165,3.1,37.95,73.38,Bangladesh,Male,Active
 TEST,Mustafizur Rahman,Mustafizur Rahman,Player coverage B · TEST,auto,97,52,11956,1992.67,5978,176,3.0,33.97,67.93,Bangladesh,Male,Active
-TEST,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,auto,101,71,6796,1132.67,3815,94,3.37,40.59,72.3,Bangladesh,Male,Active
+TEST,Mustafizur Rahman,Mustafizur Rahman,Super Conquerors,auto,98,72,6847,1141.17,3906,83,3.42,47.06,82.49,Bangladesh,Male,Active
 TEST,Mustapha Yusuf,Mustapha Yusuf,Player coverage A · TEST,auto,163,93,23885,3980.83,13524,388,3.4,34.86,61.56,Nigeria,Male,Retired
 TEST,Mustapha Yusuf,Mustapha Yusuf,Player coverage B · TEST,auto,143,82,21062,3510.33,11445,349,3.26,32.79,60.35,Nigeria,Male,Retired
 TEST,Muhammad Raza,Muzahir Raza,Player coverage A · TEST,auto,175,95,30461,5076.83,16424,492,3.24,33.38,61.91,Oman,Male,Active
@@ -20943,10 +20969,10 @@ TEST,Obed McCoy,OC McCoy,Player coverage A · TEST,auto,76,42,7397,1232.83,3480,
 TEST,Obed McCoy,OC McCoy,Player coverage B · TEST,auto,111,58,10410,1735.0,4839,166,2.79,29.15,62.71,West Indies,Male,Active
 TEST,Oliver Hald,OD Hald,Player coverage A · TEST,auto,175,88,28816,4802.67,16107,527,3.35,30.56,54.68,Denmark,Male,Retired
 TEST,Oliver Hald,OD Hald,Player coverage B · TEST,auto,172,87,27896,4649.33,15796,533,3.4,29.64,52.34,Denmark,Male,Retired
-TEST,Oliver Robinson,OE Robinson,Celestial Dragons,auto,831,432,93683,15613.83,45917,1739,2.94,26.4,53.87,England,Male,Active
+TEST,Oliver Robinson,OE Robinson,Celestial Dragons,auto,828,430,93222,15537.0,45898,1716,2.95,26.75,54.33,England,Male,Active
 TEST,Oliver Robinson,OE Robinson,Celestial Dragons,balanced,30,15,3205,534.17,1571,72,2.94,21.82,44.51,England,Male,Active
 TEST,Oliver Robinson,OE Robinson,Celestial Dragons,dusty,143,75,15962,2660.33,8400,273,3.16,30.77,58.47,England,Male,Active
-TEST,Oliver Robinson,OE Robinson,Celestial Dragons,flat,118,60,12871,2145.17,6712,222,3.13,30.23,57.98,England,Male,Active
+TEST,Oliver Robinson,OE Robinson,Celestial Dragons,flat,148,75,16021,2670.17,8767,281,3.28,31.2,57.01,England,Male,Active
 TEST,Oliver Robinson,OE Robinson,Celestial Dragons,green,293,150,32110,5351.67,14523,621,2.71,23.39,51.71,England,Male,Active
 TEST,Oliver Robinson,OE Robinson,Celestial Dragons,slow,29,15,3387,564.5,1690,48,2.99,35.21,70.56,England,Male,Active
 TEST,Oliver Robinson,OE Robinson,Celestial Dragons,turner,29,15,3261,543.5,1736,53,3.19,32.75,61.53,England,Male,Active
@@ -21234,10 +21260,10 @@ TEST,Richard Agamiire,R Agamiire,Player coverage A · TEST,auto,145,86,18556,309
 TEST,Richard Agamiire,R Agamiire,Player coverage B · TEST,auto,149,86,17510,2918.33,9178,297,3.14,30.9,58.96,Uganda,Male,Retired
 TEST,Ritvik Appidi,R Appidi,Player coverage A · TEST,auto,167,91,30032,5005.33,15577,531,3.11,29.34,56.56,United States of America,Male,Active
 TEST,Ritvik Appidi,R Appidi,Player coverage B · TEST,auto,153,83,25565,4260.83,12637,446,2.97,28.33,57.32,United States of America,Male,Active
-TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,auto,366,193,45138,7523.0,23268,786,3.09,29.6,57.43,India,Male,Active
+TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,auto,368,194,45562,7593.67,23625,801,3.11,29.49,56.88,India,Male,Active
 TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,balanced,10,5,1293,215.5,680,20,3.16,34.0,64.65,India,Male,Active
 TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,dusty,267,135,34564,5760.67,16388,764,2.84,21.45,45.24,India,Male,Active
-TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,flat,29,15,3857,642.83,2131,66,3.32,32.29,58.44,India,Male,Active
+TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,flat,57,30,7643,1273.83,4479,122,3.52,36.71,62.65,India,Male,Active
 TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,slow,29,15,4001,666.83,1953,64,2.93,30.52,62.52,India,Male,Active
 TEST,Ravichandran Ashwin,R Ashwin,Phantom Strikers,turner,30,15,3796,632.67,2127,72,3.36,29.54,52.72,India,Male,Active
 TEST,Ravichandran Ashwin,R Ashwin,Player coverage A · TEST,auto,76,40,10943,1823.83,5022,208,2.75,24.14,52.61,India,Male,Active
@@ -21304,13 +21330,13 @@ TEST,Ravindranath Rampaul,R Rampaul,Player coverage B · TEST,auto,93,48,17595,2
 TEST,Rachin Ravindra,R Ravindra,New Zealand,auto,26,15,2543,423.83,1475,26,3.48,56.73,97.81,New Zealand,Male,Active
 TEST,Rachin Ravindra,R Ravindra,Player coverage A · TEST,auto,86,47,17391,2898.5,8665,200,2.99,43.33,86.95,New Zealand,Male,Active
 TEST,Rachin Ravindra,R Ravindra,Player coverage B · TEST,auto,101,53,21501,3583.5,11119,285,3.1,39.01,75.44,New Zealand,Male,Active
-TEST,Rachin Ravindra,R Ravindra,Super Conquerors,auto,74,64,4276,712.67,2472,54,3.47,45.78,79.19,New Zealand,Male,Active
+TEST,Rachin Ravindra,R Ravindra,Super Conquerors,auto,78,66,4592,765.33,2669,57,3.49,46.82,80.56,New Zealand,Male,Active
 TEST,Robine Rijke,R Rijke,Player coverage A · TEST,auto,160,82,27551,4591.83,14732,408,3.21,36.11,67.53,Netherlands,Female,Active
 TEST,Robine Rijke,R Rijke,Player coverage B · TEST,auto,180,93,33487,5581.17,18323,462,3.28,39.66,72.48,Netherlands,Female,Active
 TEST,Ravisrinivasan Kishore,R Sai Kishore,Gloucestershire,auto,264,140,34966,5827.67,15924,541,2.73,29.43,64.63,India,Male,Active
 TEST,Ravisrinivasan Kishore,R Sai Kishore,PWT20,green,5,3,194,32.33,103,7,3.19,14.71,27.71,India,Male,Active
 TEST,Ravisrinivasan Kishore,R Sai Kishore,PWTEST,auto,6,4,463,77.17,243,8,3.15,30.38,57.88,India,Male,Active
-TEST,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,auto,286,170,34464,5744.0,19102,472,3.33,40.47,73.02,India,Male,Active
+TEST,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,auto,287,171,34696,5782.67,19479,495,3.37,39.35,70.09,India,Male,Active
 TEST,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,balanced,27,15,3026,504.33,1619,61,3.21,26.54,49.61,India,Male,Active
 TEST,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,dusty,240,135,29923,4987.17,14567,485,2.92,30.04,61.7,India,Male,Active
 TEST,Ravisrinivasan Kishore,R Sai Kishore,Phantom Wolves,flat,27,15,2876,479.33,1636,40,3.41,40.9,71.9,India,Male,Active
@@ -21366,7 +21392,7 @@ TEST,Ravindrasinh Jadeja,RA Jadeja,India,auto,501,265,59025,9837.5,27025,828,2.7
 TEST,Ravindrasinh Jadeja,RA Jadeja,India,balanced,9,5,1067,177.83,442,12,2.49,36.83,88.92,India,Male,Active
 TEST,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,auto,12,6,1556,259.33,696,20,2.68,34.8,77.8,India,Male,Active
 TEST,Ravindrasinh Jadeja,RA Jadeja,IndiaODI,balanced,2,1,237,39.5,89,6,2.25,14.83,39.5,India,Male,Active
-TEST,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,auto,619,332,76694,12782.33,35282,1044,2.76,33.8,73.46,India,Male,Active
+TEST,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,auto,617,332,76589,12764.83,35411,1027,2.77,34.48,74.58,India,Male,Active
 TEST,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,balanced,54,30,6604,1100.67,2976,94,2.7,31.66,70.26,India,Male,Active
 TEST,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,dusty,84,45,9955,1659.17,5285,190,3.19,27.82,52.39,India,Male,Active
 TEST,Ravindrasinh Jadeja,RA Jadeja,Inferno Hawks,flat,56,30,6360,1060.0,3305,113,3.12,29.25,56.28,India,Male,Active
@@ -21676,7 +21702,7 @@ TEST,S Conners,S Conners,Player coverage A · TEST,auto,106,56,14375,2395.83,875
 TEST,S Conners,S Conners,Player coverage B · TEST,auto,79,44,10508,1751.33,6348,168,3.62,37.79,62.55,England,Male,Active
 TEST,Sophie Day,S Day,Player coverage A · TEST,auto,95,48,12627,2104.5,5777,265,2.75,21.8,47.65,Australia,Female,Active
 TEST,Sophie Day,S Day,Player coverage B · TEST,auto,101,52,13837,2306.17,6511,284,2.82,22.93,48.72,Australia,Female,Active
-TEST,Sophie Day,S Day,Vortex CC,auto,75,41,9312,1552.0,4964,159,3.2,31.22,58.57,Australia,Female,Active
+TEST,Sophie Day,S Day,Vortex CC,auto,82,44,10526,1754.33,5989,184,3.41,32.55,57.21,Australia,Female,Active
 TEST,Sophie Day,S Day,Vortex CC,balanced,9,5,1134,189.0,644,21,3.41,30.67,54.0,Australia,Female,Active
 TEST,Shadrack Descarte,S Descarte,Player coverage A · TEST,auto,80,46,8622,1437.0,3967,180,2.76,22.04,47.9,West Indies,Male,Active
 TEST,Shadrack Descarte,S Descarte,Player coverage B · TEST,auto,80,53,10454,1742.33,5196,172,2.98,30.21,60.78,West Indies,Male,Active
@@ -21692,7 +21718,7 @@ TEST,Shivam Dube,S Dube,Amrit,green,8,5,701,116.83,436,13,3.73,33.54,53.92,India
 TEST,Shivam Dube,S Dube,GreninDraft1,auto,1,1,84,14.0,50,5,3.57,10.0,16.8,India,Male,Active
 TEST,Shivam Dube,S Dube,Player coverage A · TEST,auto,82,42,12521,2086.83,6686,238,3.2,28.09,52.61,India,Male,Active
 TEST,Shivam Dube,S Dube,Player coverage B · TEST,auto,108,57,19282,3213.67,10673,314,3.32,33.99,61.41,India,Male,Active
-TEST,Sophie Ecclestone,S Ecclestone,Adolf CC,auto,50,29,7258,1209.67,3828,106,3.16,36.11,68.47,England,Female,Active
+TEST,Sophie Ecclestone,S Ecclestone,Adolf CC,auto,52,29,7398,1233.0,4346,96,3.52,45.27,77.06,England,Female,Active
 TEST,Sophie Ecclestone,S Ecclestone,England Women,auto,22,12,3715,619.17,1979,55,3.2,35.98,67.55,England,Female,Active
 TEST,Sophie Ecclestone,S Ecclestone,Player coverage A · TEST,auto,87,45,14358,2393.0,6591,246,2.75,26.79,58.37,England,Female,Active
 TEST,Sophie Ecclestone,S Ecclestone,Player coverage B · TEST,auto,103,53,16858,2809.67,7602,286,2.71,26.58,58.94,England,Female,Active
@@ -21746,7 +21772,7 @@ TEST,Kumarage Fernando,S Lakshan,Player coverage A · TEST,auto,96,49,11570,1928
 TEST,Kumarage Fernando,S Lakshan,Player coverage B · TEST,auto,98,51,10890,1815.0,5960,223,3.28,26.73,48.83,Sri Lanka,Male,Active
 TEST,Sandeep Lamichhane,S Lamichhane,Player coverage A · TEST,auto,176,91,39170,6528.33,19658,603,3.01,32.6,64.96,Nepal,Male,Active
 TEST,Sandeep Lamichhane,S Lamichhane,Player coverage B · TEST,auto,160,84,35450,5908.33,17584,575,2.98,30.58,61.65,Nepal,Male,Active
-TEST,Sandeep Lamichhane,S Lamichhane,Super Conquerors,auto,141,85,14403,2400.5,8235,227,3.43,36.28,63.45,Nepal,Male,Active
+TEST,Sandeep Lamichhane,S Lamichhane,Super Conquerors,auto,141,85,14591,2431.83,8558,223,3.52,38.38,65.43,Nepal,Male,Active
 TEST,Suleeporn Laomi,S Laomi,Player coverage A · TEST,auto,173,89,34258,5709.67,16192,614,2.84,26.37,55.79,Thailand,Female,Active
 TEST,Suleeporn Laomi,S Laomi,Player coverage B · TEST,auto,166,86,30322,5053.67,14310,540,2.83,26.5,56.15,Thailand,Female,Active
 TEST,Soraya Lateh,S Lateh,Player coverage A · TEST,auto,168,88,38265,6377.5,18989,577,2.98,32.91,66.32,Thailand,Female,Retired
@@ -21934,10 +21960,10 @@ TEST,Shaun Udal,SD Udal,Player coverage B · TEST,auto,98,52,20733,3455.5,10054,
 TEST,Sarah Aley,SE Aley,Player coverage A · TEST,auto,104,55,16915,2819.17,9416,263,3.34,35.8,64.32,Australia,Female,Retired
 TEST,Sarah Aley,SE Aley,Player coverage B · TEST,auto,83,45,13413,2235.5,7284,208,3.26,35.02,64.49,Australia,Female,Retired
 TEST,Shane Bond,SE Bond,Celestial Dragons,auto,6,3,591,98.5,315,27,3.2,11.67,21.89,New Zealand,Male,Retired
-TEST,Shane Bond,SE Bond,Phantom Strikers,auto,149,78,18747,3124.5,11302,385,3.62,29.36,48.69,New Zealand,Male,Retired
+TEST,Shane Bond,SE Bond,Phantom Strikers,auto,151,79,18965,3160.83,11498,373,3.64,30.83,50.84,New Zealand,Male,Retired
 TEST,Shane Bond,SE Bond,Phantom Strikers,balanced,10,5,1242,207.0,724,26,3.5,27.85,47.77,New Zealand,Male,Retired
 TEST,Shane Bond,SE Bond,Phantom Strikers,dusty,256,134,25675,4279.17,14658,502,3.43,29.2,51.15,New Zealand,Male,Retired
-TEST,Shane Bond,SE Bond,Phantom Strikers,flat,28,15,3454,575.67,2360,55,4.1,42.91,62.8,New Zealand,Male,Retired
+TEST,Shane Bond,SE Bond,Phantom Strikers,flat,56,30,6934,1155.67,5027,117,4.35,42.97,59.26,New Zealand,Male,Retired
 TEST,Shane Bond,SE Bond,Phantom Strikers,slow,29,15,3734,622.33,2048,78,3.29,26.26,47.87,New Zealand,Male,Retired
 TEST,Shane Bond,SE Bond,Phantom Strikers,turner,30,15,2866,477.67,1819,59,3.81,30.83,48.58,New Zealand,Male,Retired
 TEST,Shane Bond,SE Bond,Player coverage A · TEST,auto,79,41,11686,1947.67,6251,253,3.21,24.71,46.19,New Zealand,Male,Retired
@@ -22043,7 +22069,7 @@ TEST,Samantha Betts,SM Betts,Player coverage A · TEST,auto,61,41,5003,833.83,28
 TEST,Samantha Betts,SM Betts,Player coverage B · TEST,auto,61,43,5653,942.17,3181,89,3.38,35.74,63.52,Australia,Female,Retired
 TEST,Scott Boland,SM Boland,Player coverage A · TEST,auto,99,50,14203,2367.17,6135,282,2.59,21.76,50.37,Australia,Male,Active
 TEST,Scott Boland,SM Boland,Player coverage B · TEST,auto,97,50,15071,2511.83,6675,314,2.66,21.26,48.0,Australia,Male,Active
-TEST,Scott Boland,SM Boland,Vortex CC,auto,27,14,2734,455.67,1323,41,2.9,32.27,66.68,Australia,Male,Active
+TEST,Scott Boland,SM Boland,Vortex CC,auto,34,17,3667,611.17,1961,63,3.21,31.13,58.21,Australia,Male,Active
 TEST,Scott Boland,SM Boland,Vortex CC,balanced,9,5,950,158.33,516,12,3.26,43.0,79.17,Australia,Male,Active
 TEST,Scott Boland,SM Boland,vortex test,auto,628,330,78901,13150.17,38757,1358,2.95,28.54,58.1,Australia,Male,Active
 TEST,Scott Boland,SM Boland,vortex test,balanced,254,135,31220,5203.33,15644,511,3.01,30.61,61.1,Australia,Male,Active
@@ -22082,10 +22108,10 @@ TEST,Subasinghe Priyanjan,SMA Priyanjan,Player coverage A · TEST,auto,42,25,436
 TEST,Subasinghe Priyanjan,SMA Priyanjan,Player coverage B · TEST,auto,33,18,3294,549.0,1550,50,2.82,31.0,65.88,Sri Lanka,Male,Active
 TEST,SMKS Senarathne,SMKS Senarathne,Player coverage A · TEST,auto,152,82,24356,4059.33,12659,374,3.12,33.85,65.12,,Male,Active
 TEST,SMKS Senarathne,SMKS Senarathne,Player coverage B · TEST,auto,173,92,27061,4510.17,14473,376,3.21,38.49,71.97,,Male,Active
-TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,auto,762,400,68902,11483.67,41327,1498,3.6,27.59,46.0,Sri Lanka,Male,Active
+TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,auto,759,398,68434,11405.67,40944,1498,3.59,27.33,45.68,Sri Lanka,Male,Active
 TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,balanced,29,15,2569,428.17,1554,53,3.63,29.32,48.47,Sri Lanka,Male,Active
 TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,dusty,136,74,11851,1975.17,7149,233,3.62,30.68,50.86,Sri Lanka,Male,Active
-TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,flat,118,60,10216,1702.67,6613,208,3.88,31.79,49.12,Sri Lanka,Male,Active
+TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,flat,146,75,12485,2080.83,8296,245,3.99,33.86,50.96,Sri Lanka,Male,Active
 TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,green,292,150,25700,4283.33,14140,623,3.3,22.7,41.25,Sri Lanka,Male,Active
 TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,slow,29,15,2719,453.17,1628,37,3.59,44.0,73.49,Sri Lanka,Male,Active
 TEST,Samarakoon Samarakoon,SMLD Samarakoon,Celestial Dragons,turner,27,15,2462,410.33,1647,30,4.01,54.9,82.07,Sri Lanka,Male,Active
@@ -22127,7 +22153,7 @@ TEST,Simon Jones,SP Jones,Player coverage A · TEST,auto,79,42,8994,1499.0,4916,
 TEST,Simon Jones,SP Jones,Player coverage B · TEST,auto,108,58,12958,2159.67,7286,239,3.37,30.49,54.22,England,Male,Retired
 TEST,Sanjay Krishnamurthi,SP Krishnamurthi,Player coverage A · TEST,auto,187,104,38924,6487.33,19105,553,2.94,34.55,70.39,United States of America,Male,Active
 TEST,Sanjay Krishnamurthi,SP Krishnamurthi,Player coverage B · TEST,auto,133,70,25301,4216.83,11574,376,2.74,30.78,67.29,United States of America,Male,Active
-TEST,Sunil Narine,SP Narine,Imperial Eagles,auto,27,14,2608,434.67,1367,27,3.14,50.63,96.59,West Indies,Male,Active
+TEST,Sunil Narine,SP Narine,Imperial Eagles,auto,26,14,2341,390.17,1430,31,3.67,46.13,75.52,West Indies,Male,Active
 TEST,Sunil Narine,SP Narine,Imperial Eagles,dusty,47,29,4425,737.5,2267,80,3.07,28.34,55.31,West Indies,Male,Active
 TEST,Sunil Narine,SP Narine,Player coverage A · TEST,auto,1,1,6,1.0,0,0,0.0,,,West Indies,Male,Active
 TEST,Sunil Narine,SP Narine,Player coverage B · TEST,auto,2,2,96,16.0,29,1,1.81,29.0,96.0,West Indies,Male,Active
@@ -22144,7 +22170,7 @@ TEST,Saurabh Dubey,SR Dubey,Player coverage A · TEST,auto,89,51,12033,2005.5,65
 TEST,Saurabh Dubey,SR Dubey,Player coverage B · TEST,auto,81,47,12018,2003.0,6716,223,3.35,30.12,53.89,India,Male,Active
 TEST,Simon Harmer,SR Harmer,Essex,auto,260,140,29333,4888.83,12800,473,2.62,27.06,62.01,South Africa,Male,Active
 TEST,Simon Harmer,SR Harmer,PWTEST,auto,14,7,1687,281.17,952,40,3.39,23.8,42.17,South Africa,Male,Active
-TEST,Simon Harmer,SR Harmer,Phantom Wolves,auto,950,523,127374,21229.0,67661,1929,3.19,35.08,66.03,South Africa,Male,Active
+TEST,Simon Harmer,SR Harmer,Phantom Wolves,auto,953,524,127691,21281.83,68135,1935,3.2,35.21,65.99,South Africa,Male,Active
 TEST,Simon Harmer,SR Harmer,Phantom Wolves,balanced,191,105,25707,4284.5,12657,404,2.95,31.33,63.63,South Africa,Male,Active
 TEST,Simon Harmer,SR Harmer,Phantom Wolves,dusty,247,135,32175,5362.5,17084,578,3.19,29.56,55.67,South Africa,Male,Active
 TEST,Simon Harmer,SR Harmer,Phantom Wolves,flat,28,15,3131,521.83,1836,58,3.52,31.66,53.98,South Africa,Male,Active
@@ -22221,7 +22247,7 @@ TEST,Stephen Wiig,SV Wiig,Player coverage B · TEST,auto,149,87,17245,2874.17,90
 TEST,Suzannah Bates,SW Bates,Player coverage A · TEST,auto,100,56,12026,2004.33,7069,161,3.53,43.91,74.7,New Zealand,Female,Active
 TEST,Suzannah Bates,SW Bates,Player coverage B · TEST,auto,74,43,9701,1616.83,5563,146,3.44,38.1,66.45,New Zealand,Female,Active
 TEST,Scott Currie,SW Currie,Hampshire,auto,257,140,25769,4294.83,15528,386,3.62,40.23,66.76,England,Male,Active
-TEST,Scott Currie,SW Currie,Phantom Wolves,auto,65,46,5208,868.0,3540,75,4.08,47.2,69.44,England,Male,Active
+TEST,Scott Currie,SW Currie,Phantom Wolves,auto,62,47,4951,825.17,3591,69,4.35,52.04,71.75,England,Male,Active
 TEST,Scott Currie,SW Currie,Phantom Wolves,flat,19,14,1137,189.5,780,19,4.12,41.05,59.84,England,Male,Active
 TEST,Shingirai Masakadza,SW Masakadza,Player coverage A · TEST,auto,107,55,15958,2659.67,6853,228,2.58,30.06,69.99,Zimbabwe,Male,Retired
 TEST,Shingirai Masakadza,SW Masakadza,Player coverage B · TEST,auto,87,45,12296,2049.33,5207,208,2.54,25.03,59.12,Zimbabwe,Male,Retired
@@ -22258,7 +22284,7 @@ TEST,Sadia Iqbal,Sadia Iqbal,Zimb,auto,137,76,16476,2746.0,9296,243,3.39,38.26,6
 TEST,Sadia Yousuf,Sadia Yousuf,Player coverage A · TEST,auto,98,50,14850,2475.0,6784,255,2.74,26.6,58.24,Pakistan,Female,Retired
 TEST,Sadia Yousuf,Sadia Yousuf,Player coverage B · TEST,auto,96,50,14031,2338.5,6031,232,2.58,26.0,60.48,Pakistan,Female,Retired
 TEST,Saeed Ajmal,Saeed Ajmal,PWT20,green,9,5,739,123.17,313,11,2.54,28.45,67.18,Pakistan,Male,Retired
-TEST,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,auto,81,51,11043,1840.5,5776,158,3.14,36.56,69.89,Pakistan,Male,Retired
+TEST,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,auto,81,52,11210,1868.33,6104,142,3.27,42.99,78.94,Pakistan,Male,Retired
 TEST,Saeed Ajmal,Saeed Ajmal,Phantom Wolves,flat,29,15,3198,533.0,1741,53,3.27,32.85,60.34,Pakistan,Male,Retired
 TEST,Saeed Ajmal,Saeed Ajmal,Player coverage A · TEST,auto,96,49,18614,3102.33,7853,332,2.53,23.65,56.07,Pakistan,Male,Retired
 TEST,Saeed Ajmal,Saeed Ajmal,Player coverage B · TEST,auto,102,51,18164,3027.33,7407,332,2.45,22.31,54.71,Pakistan,Male,Retired
@@ -22350,7 +22376,7 @@ TEST,Kazi Hossain,Shahadat Hossain,Player coverage A · TEST,auto,104,56,16150,2
 TEST,Kazi Hossain,Shahadat Hossain,Player coverage B · TEST,auto,82,44,12803,2133.83,7791,178,3.65,43.77,71.93,Bangladesh,Male,Retired
 TEST,Shahbaz Ahmed,Shahbaz Ahmed,Player coverage A · TEST,auto,102,53,17403,2900.5,9050,292,3.12,30.99,59.6,India,Male,Active
 TEST,Shahbaz Ahmed,Shahbaz Ahmed,Player coverage B · TEST,auto,91,47,15461,2576.83,8074,253,3.13,31.91,61.11,India,Male,Active
-TEST,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,auto,50,29,5215,869.17,3068,96,3.53,31.96,54.32,Pakistan,Male,Active
+TEST,Shaheen Afridi,Shaheen Shah Afridi,Adolf CC,auto,51,29,5435,905.83,3357,99,3.71,33.91,54.9,Pakistan,Male,Active
 TEST,Shaheen Afridi,Shaheen Shah Afridi,KasiiODI,auto,2,1,238,39.67,81,6,2.04,13.5,39.67,Pakistan,Male,Active
 TEST,Shaheen Afridi,Shaheen Shah Afridi,Player coverage A · TEST,auto,81,45,10598,1766.33,5736,211,3.25,27.18,50.23,Pakistan,Male,Active
 TEST,Shaheen Afridi,Shaheen Shah Afridi,Player coverage B · TEST,auto,108,55,15279,2546.5,8187,281,3.22,29.14,54.37,Pakistan,Male,Active
@@ -22403,7 +22429,7 @@ TEST,Shivang Kumar,Shivang Kumar,Player coverage A · TEST,auto,77,46,11047,1841
 TEST,Shivang Kumar,Shivang Kumar,Player coverage B · TEST,auto,83,53,12823,2137.17,7316,199,3.42,36.76,64.44,India,Male,Active
 TEST,Shoaib Akhtar,Shoaib Akhtar,Player coverage A · TEST,auto,102,52,14874,2479.0,7530,360,3.04,20.92,41.32,Pakistan,Male,Retired
 TEST,Shoaib Akhtar,Shoaib Akhtar,Player coverage B · TEST,auto,93,48,13915,2319.17,7370,337,3.18,21.87,41.29,Pakistan,Male,Retired
-TEST,Shoaib Akhtar,Shoaib Akhtar,Vortex CC,auto,80,41,8482,1413.67,5095,167,3.6,30.51,50.79,Pakistan,Male,Retired
+TEST,Shoaib Akhtar,Shoaib Akhtar,Vortex CC,auto,83,44,8663,1443.83,5530,150,3.83,36.87,57.75,Pakistan,Male,Retired
 TEST,Shoaib Akhtar,Shoaib Akhtar,Vortex CC,balanced,9,5,954,159.0,637,12,4.01,53.08,79.5,Pakistan,Male,Retired
 TEST,Shoaib Akhtar,Shoaib Akhtar,vortex test,auto,628,330,78562,13093.67,46536,1595,3.55,29.18,49.26,Pakistan,Male,Retired
 TEST,Shoaib Akhtar,Shoaib Akhtar,vortex test,balanced,257,135,31240,5206.67,18054,636,3.47,28.39,49.12,Pakistan,Male,Retired
@@ -22615,10 +22641,10 @@ TEST,TC Goodin,TC Goodin,Player coverage A · TEST,auto,72,40,8181,1363.5,4025,1
 TEST,TC Goodin,TC Goodin,Player coverage B · TEST,auto,104,60,12590,2098.33,6416,150,3.06,42.77,83.93,New Zealand,Male,Retired
 TEST,TC Moore,TC Moore,Player coverage A · TEST,auto,86,46,9578,1596.33,5093,126,3.19,40.42,76.02,England,Male,Retired
 TEST,TC Moore,TC Moore,Player coverage B · TEST,auto,99,53,11441,1906.83,6060,168,3.18,36.07,68.1,England,Male,Retired
-TEST,TC O'Connor,TC O'Connor,Phantom Strikers,auto,149,78,16446,2741.0,10003,317,3.65,31.56,51.88,,Male,Active
+TEST,TC O'Connor,TC O'Connor,Phantom Strikers,auto,151,79,16765,2794.17,10540,309,3.77,34.11,54.26,,Male,Active
 TEST,TC O'Connor,TC O'Connor,Phantom Strikers,balanced,10,5,1149,191.5,707,14,3.69,50.5,82.07,,Male,Active
 TEST,TC O'Connor,TC O'Connor,Phantom Strikers,dusty,260,135,24822,4137.0,14203,445,3.43,31.92,55.78,,Male,Active
-TEST,TC O'Connor,TC O'Connor,Phantom Strikers,flat,28,15,2949,491.5,2070,54,4.21,38.33,54.61,,Male,Active
+TEST,TC O'Connor,TC O'Connor,Phantom Strikers,flat,56,30,6079,1013.17,4344,118,4.29,36.81,51.52,,Male,Active
 TEST,TC O'Connor,TC O'Connor,Phantom Strikers,slow,28,15,3198,533.0,1849,60,3.47,30.82,53.3,,Male,Active
 TEST,TC O'Connor,TC O'Connor,Phantom Strikers,turner,30,15,2743,457.17,1732,69,3.79,25.1,39.75,,Male,Active
 TEST,TC O'Connor,TC O'Connor,Player coverage A · TEST,auto,24,12,3491,581.83,1844,97,3.17,19.01,35.99,,Male,Active

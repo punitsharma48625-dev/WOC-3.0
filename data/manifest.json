@@ -2,9 +2,9 @@
   "title": "WOC Simulated Cricket Stats",
   "export_version": 8,
   "venue_min_matches": 5,
-  "generated_at_utc": "2026-11-13T08:34:48Z",
-  "match_count": 457480,
-  "max_match_id": 458455,
+  "generated_at_utc": "2026-11-28T10:04:48Z",
+  "match_count": 457857,
+  "max_match_id": 459194,
   "scope": "Global simulated player stats for the curated country, franchise/domestic, international-veteran, and saved-team pool; no server or user identifiers are exported.",
   "player_scope": {
     "version": "curated-country35-franchise-legends-custom-v1",
@@ -56,112 +56,112 @@
       "label": "Batting by phase",
       "description": "Runs, balls, average, strike rate and boundaries by phase",
       "file": "batting_phase.csv",
-      "rows": 186702
+      "rows": 186726
     },
     {
       "id": "bowl_phase",
       "label": "Bowling by phase",
       "description": "Overs, runs, wickets, economy, average and strike rate by phase",
       "file": "bowling_phase.csv",
-      "rows": 63603
+      "rows": 63614
     },
     {
       "id": "bat_phase_type",
       "label": "Phase × pace / spin",
       "description": "Batting split by phase and opposing pace/spin type",
       "file": "batting_phase_vs_bowling_type.csv",
-      "rows": 371140
+      "rows": 371192
     },
     {
       "id": "bat_type",
       "label": "Batting vs pace / spin",
       "description": "Batting splits against pace and spin",
       "file": "batting_vs_bowling_type.csv",
-      "rows": 126845
+      "rows": 126861
     },
     {
       "id": "bowl_hand",
       "label": "Bowling vs handedness",
       "description": "Bowling splits against left- and right-handed batters",
       "file": "bowling_vs_batter_hand.csv",
-      "rows": 43647
+      "rows": 43656
     },
     {
       "id": "bat_position",
       "label": "Batting position",
       "description": "Batting records grouped by lineup position",
       "file": "batting_position.csv",
-      "rows": 621787
+      "rows": 621815
     },
     {
       "id": "bat_team",
       "label": "Batting by team",
       "description": "Player batting record for each team represented in saved matches",
       "file": "batting_by_team.csv",
-      "rows": 63894
+      "rows": 63902
     },
     {
       "id": "bowl_team",
       "label": "Bowling by team",
       "description": "Player bowling record for each team represented in saved matches",
       "file": "bowling_by_team.csv",
-      "rows": 22154
+      "rows": 22158
     },
     {
       "id": "bat_opp",
       "label": "Batting vs opposition",
       "description": "Player batting record against each opponent",
       "file": "batting_vs_opposition.csv",
-      "rows": 106143
+      "rows": 106244
     },
     {
       "id": "bowl_opp",
       "label": "Bowling vs opposition",
       "description": "Player bowling record against each opponent",
       "file": "bowling_vs_opposition.csv",
-      "rows": 41414
+      "rows": 41467
     },
     {
       "id": "bat_venue",
       "label": "Batting by venue",
       "description": "Player batting record at each venue (minimum 5 matches)",
       "file": "batting_by_venue.csv",
-      "rows": 554997
+      "rows": 555219
     },
     {
       "id": "bowl_venue",
       "label": "Bowling by venue",
       "description": "Player bowling record at each venue (minimum 5 matches)",
       "file": "bowling_by_venue.csv",
-      "rows": 182522
+      "rows": 182660
     },
     {
       "id": "bat_pitch",
       "label": "Batting by pitch",
       "description": "Player batting record by the selected pitch profile",
       "file": "batting_by_pitch.csv",
-      "rows": 65784
+      "rows": 65826
     },
     {
       "id": "bowl_pitch",
       "label": "Bowling by pitch",
       "description": "Player bowling record by the selected pitch profile",
       "file": "bowling_by_pitch.csv",
-      "rows": 23222
+      "rows": 23248
     },
     {
       "id": "bat_innings_context",
       "label": "Batting by innings",
       "description": "Player batting record in each innings number",
       "file": "batting_by_innings.csv",
-      "rows": 166594
+      "rows": 166612
     },
     {
       "id": "bowl_innings_context",
       "label": "Bowling by innings",
       "description": "Player bowling record in each innings number",
       "file": "bowling_by_innings.csv",
-      "rows": 56380
+      "rows": 56389
     },
     {
       "id": "bat_form",
